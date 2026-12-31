@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "kpiVariacion",
   "position": {
-    "x": 704,
+    "x": 948,
     "y": 128,
-    "z": 6,
-    "width": 388,
+    "z": 7,
+    "width": 316,
     "height": 120,
-    "tabOrder": 6
+    "tabOrder": 7
   },
   "visual": {
     "visualType": "card",
@@ -40,7 +40,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "30D"
+                  "Value": "28D"
                 }
               }
             },
@@ -135,7 +135,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'📈 Variación vs año anterior'"
+                  "Value": "'📈 Variación (mismo periodo)'"
                 }
               }
             },

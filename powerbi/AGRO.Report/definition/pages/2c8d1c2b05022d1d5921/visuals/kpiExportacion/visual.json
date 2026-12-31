@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "kpiExportacion",
   "position": {
-    "x": 300,
+    "x": 616,
     "y": 128,
-    "z": 5,
-    "width": 388,
+    "z": 6,
+    "width": 316,
     "height": 120,
-    "tabOrder": 5
+    "tabOrder": 6
   },
   "visual": {
     "visualType": "card",
@@ -40,7 +40,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "30D"
+                  "Value": "28D"
                 }
               }
             },
@@ -130,7 +130,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'💵 Exportación (millones US$ FOB)'"
+                  "Value": "'💵 Exportación (millones US$)'"
                 }
               }
             },

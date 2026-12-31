@@ -15,6 +15,7 @@ ignore = ["S608"]  # SQL armado con constantes propias, nunca con datos de usuar
 
 [tool.ruff.lint.per-file-ignores]
 "tests/*" = ["S101"]
+"powerbi/*" = ["E501"]  # contienen DAX y JSON de Power BI como texto
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

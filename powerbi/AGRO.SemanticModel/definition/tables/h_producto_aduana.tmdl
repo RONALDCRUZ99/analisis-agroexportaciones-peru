@@ -1,0 +1,50 @@
+table h_producto_aduana
+	lineageTag: b8f57d57-05bf-474e-b340-4f71e64a22bf
+
+	column anio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: fa2e7ae6-b45c-4a18-a4d5-f4650f750ba3
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column aduana
+		dataType: string
+		isHidden
+		lineageTag: 857c3b63-b732-4651-a65d-7d5d6ef1a1cc
+		summarizeBy: none
+		sourceColumn: aduana
+
+		annotation SummarizationSetBy = Automatic
+
+	column codigo
+		dataType: string
+		isHidden
+		lineageTag: d64a7a3d-930f-4f07-a304-76676186cb82
+		summarizeBy: none
+		sourceColumn: codigo
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_fob
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 1e47546f-f3f8-4d89-a7f3-5b60d4c0a5b6
+		summarizeBy: none
+		sourceColumn: valor_fob
+
+		annotation SummarizationSetBy = Automatic
+
+	partition h_producto_aduana = m
+		mode: import
+		source =
+				fnCargar("h_producto_aduana", {{"anio", Int64.Type}, {"aduana", type text}, {"codigo", type text}, {"valor_fob", type number}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

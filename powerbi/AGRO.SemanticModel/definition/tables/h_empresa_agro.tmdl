@@ -1,0 +1,50 @@
+table h_empresa_agro
+	lineageTag: e30c173b-bd22-4d97-ae02-96b675f7af6c
+
+	column anio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5de2ad9e-3b6c-43fe-aeb4-2f67436609d0
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_empresa
+		dataType: string
+		isHidden
+		lineageTag: c5520dee-7763-4300-bb5d-4069b5fd7ab9
+		summarizeBy: none
+		sourceColumn: id_empresa
+
+		annotation SummarizationSetBy = Automatic
+
+	column rango
+		dataType: int64
+		formatString: 0
+		lineageTag: 65f22662-6e57-4042-af03-ae241f0707b8
+		summarizeBy: none
+		sourceColumn: rango
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_fob
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 9e4536a8-bdb8-47e4-958e-cbe800fef609
+		summarizeBy: none
+		sourceColumn: valor_fob
+
+		annotation SummarizationSetBy = Automatic
+
+	partition h_empresa_agro = m
+		mode: import
+		source =
+				fnCargar("h_empresa_agro", {{"anio", Int64.Type}, {"id_empresa", type text}, {"rango", Int64.Type}, {"valor_fob", type number}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

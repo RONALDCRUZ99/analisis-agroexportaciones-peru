@@ -4,10 +4,10 @@
   "position": {
     "x": 300,
     "y": 264,
-    "z": 9,
+    "z": 10,
     "width": 800,
     "height": 390,
-    "tabOrder": 9
+    "tabOrder": 10
   },
   "visual": {
     "visualType": "lineChart",
@@ -88,19 +88,6 @@
       }
     },
     "objects": {
-      "lineStyles": [
-        {
-          "properties": {
-            "strokeWidth": {
-              "expr": {
-                "Literal": {
-                  "Value": "3L"
-                }
-              }
-            }
-          }
-        }
-      ],
       "legend": [
         {
           "properties": {
@@ -115,6 +102,19 @@
               "expr": {
                 "Literal": {
                   "Value": "'Top'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "lineStyles": [
+        {
+          "properties": {
+            "strokeWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "3L"
                 }
               }
             }

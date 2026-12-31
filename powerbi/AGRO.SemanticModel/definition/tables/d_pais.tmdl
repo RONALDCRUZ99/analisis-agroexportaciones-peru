@@ -1,0 +1,20 @@
+table d_pais
+	lineageTag: 2bb5beb6-dfc1-4beb-8096-3b12f9818656
+
+	column pais
+		dataType: string
+		lineageTag: c82342b4-a3d2-4708-8d63-344a941e4d06
+		summarizeBy: none
+		sourceColumn: pais
+
+		annotation SummarizationSetBy = Automatic
+
+	partition d_pais = m
+		mode: import
+		source =
+				fnCargar("d_pais", {{"pais", type text}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

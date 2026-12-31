@@ -1,0 +1,55 @@
+table d_empresa
+	lineageTag: 202b6b67-1a03-4848-9771-35211edc42a7
+
+	column id_empresa
+		dataType: string
+		isHidden
+		lineageTag: 8cd5eb65-702c-4469-81bc-b8dd8af27b7b
+		summarizeBy: none
+		sourceColumn: id_empresa
+
+		annotation SummarizationSetBy = Automatic
+
+	column empresa
+		dataType: string
+		lineageTag: 1a18f868-a9f1-4871-903b-4b3ece8ba54b
+		summarizeBy: none
+		sourceColumn: empresa
+
+		annotation SummarizationSetBy = Automatic
+
+	column variantes
+		dataType: string
+		isHidden
+		lineageTag: 6c62a70a-2dd9-4130-9604-36f34377a0f6
+		summarizeBy: none
+		sourceColumn: variantes
+
+		annotation SummarizationSetBy = Automatic
+
+	column regla
+		dataType: string
+		isHidden
+		lineageTag: bef4fe90-f0b8-4124-94f6-0ee18d1d6642
+		summarizeBy: none
+		sourceColumn: regla
+
+		annotation SummarizationSetBy = Automatic
+
+	column es_agro
+		dataType: boolean
+		lineageTag: a75cd9c3-24b6-4d00-bc0d-b8ddca793e09
+		summarizeBy: none
+		sourceColumn: es_agro
+
+		annotation SummarizationSetBy = Automatic
+
+	partition d_empresa = m
+		mode: import
+		source =
+				fnCargar("d_empresa", {{"id_empresa", type text}, {"empresa", type text}, {"variantes", type text}, {"regla", type text}, {"es_agro", type logical}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

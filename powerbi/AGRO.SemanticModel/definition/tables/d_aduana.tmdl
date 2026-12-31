@@ -1,0 +1,28 @@
+table d_aduana
+	lineageTag: 5ccb0fb5-0435-41c6-b787-088908978ee0
+
+	column aduana
+		dataType: string
+		lineageTag: 603b5d81-cfaa-47b8-b62e-95b6a60fd772
+		summarizeBy: none
+		sourceColumn: aduana
+
+		annotation SummarizationSetBy = Automatic
+
+	column es_paita
+		dataType: boolean
+		lineageTag: 7e2a6192-34a8-4385-a526-e52774e43e9c
+		summarizeBy: none
+		sourceColumn: es_paita
+
+		annotation SummarizationSetBy = Automatic
+
+	partition d_aduana = m
+		mode: import
+		source =
+				fnCargar("d_aduana", {{"aduana", type text}, {"es_paita", type logical}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

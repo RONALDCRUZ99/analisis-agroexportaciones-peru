@@ -9,7 +9,7 @@ model Model
 
 annotation __PBI_TimeIntelligenceEnabled = 0
 
-annotation PBI_QueryOrder = ["fnCargar","d_cultivo","d_producto","h_producto_mensual","h_producto_peso","h_agro_mensual"]
+annotation PBI_QueryOrder = ["fnCargar", "d_cultivo", "d_producto", "h_producto_mensual", "h_producto_peso", "h_agro_mensual", "d_empresa", "d_pais", "d_aduana", "h_empresa_agro", "h_empresa_pais", "h_producto_pais", "h_producto_aduana", "h_aduana"]
 
 annotation PBI_ProTooling = ["DevMode"]
 
@@ -21,6 +21,14 @@ ref table h_agro_mensual
 ref table d_anio
 ref table d_mes
 ref table _Medidas
+ref table d_empresa
+ref table d_pais
+ref table d_aduana
+ref table h_empresa_agro
+ref table h_empresa_pais
+ref table h_producto_pais
+ref table h_producto_aduana
+ref table h_aduana
 
 ref cultureInfo es-PE
 

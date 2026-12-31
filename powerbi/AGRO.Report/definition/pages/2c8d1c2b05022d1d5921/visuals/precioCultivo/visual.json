@@ -4,10 +4,10 @@
   "position": {
     "x": 936,
     "y": 670,
-    "z": 12,
+    "z": 13,
     "width": 964,
     "height": 390,
-    "tabOrder": 12
+    "tabOrder": 13
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -70,6 +70,26 @@
       }
     },
     "objects": {
+      "legend": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
+                }
+              }
+            }
+          }
+        }
+      ],
       "labels": [
         {
           "properties": {
@@ -159,7 +179,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'🏷️ Precio promedio por kilo (US$/kg) del año elegido'"
+                  "Value": "'🏷️ Precio por kilo (US$/kg) · años cerrados'"
                 }
               }
             },

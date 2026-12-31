@@ -29,3 +29,55 @@ relationship baf924a1-10a3-4999-ac7d-0387b738ac8f
 relationship 2e7bedb5-825f-4d97-9595-de0bfad0e041
 	fromColumn: h_agro_mensual.mes
 	toColumn: d_mes.mes
+
+relationship 15a0d0ea-0330-4eb4-b743-64285361fdcc
+	fromColumn: h_empresa_agro.id_empresa
+	toColumn: d_empresa.id_empresa
+
+relationship d100799d-b923-4d07-a27a-6fc3e82ce4a1
+	fromColumn: h_empresa_agro.anio
+	toColumn: d_anio.anio
+
+relationship 8b0bcca3-af33-46e8-b7c3-d9ff60a4aa5f
+	fromColumn: h_empresa_pais.id_empresa
+	toColumn: d_empresa.id_empresa
+
+relationship 9a01aa53-23b8-4e81-9f6c-12ca030893ba
+	fromColumn: h_empresa_pais.pais
+	toColumn: d_pais.pais
+
+relationship 3c92a44a-b445-4b3b-82ef-e898758e89da
+	fromColumn: h_empresa_pais.anio
+	toColumn: d_anio.anio
+
+relationship 3147e695-7dd2-4441-b480-df867e0b0757
+	fromColumn: h_producto_pais.codigo
+	toColumn: d_producto.codigo
+
+relationship 6b07f87d-4414-47f9-be0a-661c988bd548
+	fromColumn: h_producto_pais.pais
+	toColumn: d_pais.pais
+
+relationship 4ac358ce-06da-4aec-9072-c2e78f8b2684
+	fromColumn: h_producto_pais.anio
+	toColumn: d_anio.anio
+
+relationship 11731914-cf50-4799-b4a6-af71adb4ad10
+	fromColumn: h_producto_aduana.codigo
+	toColumn: d_producto.codigo
+
+relationship 66e066c5-d0ab-422a-aed9-cb87a6424f0a
+	fromColumn: h_producto_aduana.aduana
+	toColumn: d_aduana.aduana
+
+relationship aa417071-b1d9-40b0-a942-14c3eb1dd4c5
+	fromColumn: h_producto_aduana.anio
+	toColumn: d_anio.anio
+
+relationship e8d9dccb-59cf-477c-9971-f50e9bdd2a7b
+	fromColumn: h_aduana.aduana
+	toColumn: d_aduana.aduana
+
+relationship 5f16bd6e-f9e6-4bde-bc6a-7e19fc0f46d9
+	fromColumn: h_aduana.anio
+	toColumn: d_anio.anio

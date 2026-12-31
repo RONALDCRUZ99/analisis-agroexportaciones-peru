@@ -1,0 +1,50 @@
+table h_producto_pais
+	lineageTag: 9710d23c-40d6-4e50-bca5-3921c0b58408
+
+	column anio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: af1e8e08-4192-416d-a273-ed1ac876fb6f
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column pais
+		dataType: string
+		isHidden
+		lineageTag: 6d4b982f-3e41-4f0c-924b-6324b1d65fa0
+		summarizeBy: none
+		sourceColumn: pais
+
+		annotation SummarizationSetBy = Automatic
+
+	column codigo
+		dataType: string
+		isHidden
+		lineageTag: 9973b42b-059a-46fc-9dc0-4aa1e3e2b224
+		summarizeBy: none
+		sourceColumn: codigo
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_fob
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: 0e449f96-920c-439c-92d3-f7b99436d718
+		summarizeBy: none
+		sourceColumn: valor_fob
+
+		annotation SummarizationSetBy = Automatic
+
+	partition h_producto_pais = m
+		mode: import
+		source =
+				fnCargar("h_producto_pais", {{"anio", Int64.Type}, {"pais", type text}, {"codigo", type text}, {"valor_fob", type number}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

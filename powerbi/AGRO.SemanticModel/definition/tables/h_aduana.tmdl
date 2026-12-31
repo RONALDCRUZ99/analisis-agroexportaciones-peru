@@ -1,0 +1,57 @@
+table h_aduana
+	lineageTag: c9262b44-0e20-44c5-9b89-95ca88464c23
+
+	column anio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: ce035e6d-f974-4e0d-8069-69556b8682f9
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column aduana
+		dataType: string
+		isHidden
+		lineageTag: a2935626-d84e-4c3c-ab8b-3e04b2889130
+		summarizeBy: none
+		sourceColumn: aduana
+
+		annotation SummarizationSetBy = Automatic
+
+	column trimestre
+		dataType: int64
+		formatString: 0
+		lineageTag: d2b60f51-438b-48bf-9887-e15c035edf95
+		summarizeBy: none
+		sourceColumn: trimestre
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_fob
+		dataType: double
+		isHidden
+		formatString: #,0
+		lineageTag: a8c624e7-346e-4ae2-8a32-71669a3bcac7
+		summarizeBy: none
+		sourceColumn: valor_fob
+
+		annotation SummarizationSetBy = Automatic
+
+	column Trimestre = IF ( [trimestre] = 0, "Año", "T" & [trimestre] )
+		dataType: string
+		lineageTag: 04885bfc-f965-4b7c-9d4b-bbd756247249
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition h_aduana = m
+		mode: import
+		source =
+				fnCargar("h_aduana", {{"anio", Int64.Type}, {"aduana", type text}, {"trimestre", Int64.Type}, {"valor_fob", type number}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

@@ -136,6 +136,11 @@
         }
       ]
     },
+    "syncGroup": {
+      "groupName": "cultivo",
+      "fieldChanges": true,
+      "filterChanges": true
+    },
     "visualContainerObjects": {
       "background": [
         {
