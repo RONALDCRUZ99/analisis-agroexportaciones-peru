@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T04:12:22+00:00",
+  "generado": "2026-12-31T04:17:21+00:00",
   "reglas": {
     "Q01_cuadre": {
       "descripcion": "Suma de filas (incl. RESTO) = Total de SUNAT, por cuadro, edición, grupo y año",
@@ -259,6 +259,18 @@
         "distintos": 9,
         "casos": [
           {
+            "anio": 2016,
+            "empresa": "FIORELA INVERSIONES PERUANAS E.I.R.L.",
+            "edicion_anio": 33081941,
+            "edicion_siguiente": 16543260
+          },
+          {
+            "anio": 2024,
+            "empresa": "CORPORACION PESQUERA INCA S.A.C.",
+            "edicion_anio": 422651756,
+            "edicion_siguiente": 367833657
+          },
+          {
             "anio": 2011,
             "empresa": "CIA.INDUSTRIAL NUEVO MUNDO S.A.",
             "edicion_anio": 23653031,
@@ -277,10 +289,16 @@
             "edicion_siguiente": 6042089
           },
           {
-            "anio": 2016,
-            "empresa": "FIORELA INVERSIONES PERUANAS E.I.R.L.",
-            "edicion_anio": 33081941,
-            "edicion_siguiente": 16543260
+            "anio": 2015,
+            "empresa": "AGRICOLA SAN JOSE S.A.",
+            "edicion_anio": 32641232,
+            "edicion_siguiente": 15242545
+          },
+          {
+            "anio": 2020,
+            "empresa": "CORPORACION PESQUERA INCA S.A.C.",
+            "edicion_anio": 223664425,
+            "edicion_siguiente": 284303511
           },
           {
             "anio": 2010,
@@ -293,24 +311,6 @@
             "empresa": "FERREYCORP S.A.A.",
             "edicion_anio": 11568754,
             "edicion_siguiente": 3544518
-          },
-          {
-            "anio": 2024,
-            "empresa": "CORPORACION PESQUERA INCA S.A.C.",
-            "edicion_anio": 422651756,
-            "edicion_siguiente": 367833657
-          },
-          {
-            "anio": 2015,
-            "empresa": "AGRICOLA SAN JOSE S.A.",
-            "edicion_anio": 32641232,
-            "edicion_siguiente": 15242545
-          },
-          {
-            "anio": 2020,
-            "empresa": "CORPORACION PESQUERA INCA S.A.C.",
-            "edicion_anio": 223664425,
-            "edicion_siguiente": 284303511
           }
         ]
       },

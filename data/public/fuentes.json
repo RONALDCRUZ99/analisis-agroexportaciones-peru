@@ -8,7 +8,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2015/cdro_17.xlsx",
       "bytes": 13675,
       "sha256": "5ad7ebb10e6890250f0baf797a07aabce3d76404c2cf5394cebf0c1ae7477ebd",
-      "descargado": "2026-12-31T02:47:20+00:00"
+      "descargado": "2026-12-31T04:14:43+00:00"
     },
     "sunat_anuario/2015/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -18,7 +18,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2015/cdro_18.xlsx",
       "bytes": 23559,
       "sha256": "c987a773a41960451bf9f186a1c358b8a384846763801bfbf08a92d80869ef94",
-      "descargado": "2026-12-31T02:47:21+00:00"
+      "descargado": "2026-12-31T04:14:44+00:00"
     },
     "sunat_anuario/2015/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -28,7 +28,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2015/cdro_19.xlsx",
       "bytes": 26705,
       "sha256": "7efb46cb4cb22c91cd74832e6c48e9f0225850e13ac927fff9fcff267f206298",
-      "descargado": "2026-12-31T02:47:22+00:00"
+      "descargado": "2026-12-31T04:14:45+00:00"
     },
     "sunat_anuario/2015/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -38,7 +38,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2015/cdro_23.xlsx",
       "bytes": 59648,
       "sha256": "87334239dbbe5bb5d7996534936c45537f9708f05683fdaff7bb239d68835fce",
-      "descargado": "2026-12-31T02:47:23+00:00"
+      "descargado": "2026-12-31T04:14:47+00:00"
     },
     "sunat_anuario/2015/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -48,7 +48,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2015/cdro_24.xlsx",
       "bytes": 136439,
       "sha256": "61a52db07247094d9c3b307e9a4ceb1ab3338ffb50a5c515757d115dcd64cab7",
-      "descargado": "2026-12-31T02:47:25+00:00"
+      "descargado": "2026-12-31T04:14:48+00:00"
     },
     "sunat_anuario/2015/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -58,7 +58,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2015/cdro_25.xlsx",
       "bytes": 35289,
       "sha256": "f2f4845eb53d864250c42d59f825946de5e733bd4cbe3cb863049fab38bbc4bf",
-      "descargado": "2026-12-31T02:47:26+00:00"
+      "descargado": "2026-12-31T04:14:49+00:00"
     },
     "sunat_anuario/2015/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -68,7 +68,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2015/cdro_27.xlsx",
       "bytes": 20727,
       "sha256": "8bbfbaf718fcbba2c7b27a63cae315866f2a3089bf156db6ce0a3927201fe438",
-      "descargado": "2026-12-31T02:47:27+00:00"
+      "descargado": "2026-12-31T04:14:51+00:00"
     },
     "sunat_anuario/2015/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -78,7 +78,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2015/cdro_30.xlsx",
       "bytes": 46472,
       "sha256": "3528cdff2b024a74151f60a30f678f4ddbe06919f36701603298ca2e3ee4e478",
-      "descargado": "2026-12-31T02:47:28+00:00"
+      "descargado": "2026-12-31T04:14:52+00:00"
     },
     "sunat_anuario/2016/sectores.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -88,7 +88,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2016/cdro_17.xlsx",
       "bytes": 13662,
       "sha256": "d744823950d830fcb74dd68d648112e9de0f026a983f71b0dd9ec8d392c26df1",
-      "descargado": "2026-12-31T02:47:30+00:00"
+      "descargado": "2026-12-31T04:14:56+00:00"
     },
     "sunat_anuario/2016/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -98,7 +98,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2016/cdro_18.xlsx",
       "bytes": 23566,
       "sha256": "2db81b03b05535a99e0f02605de95ff350425757ab7b79519d02a25b96bddbba",
-      "descargado": "2026-12-31T02:47:31+00:00"
+      "descargado": "2026-12-31T04:14:58+00:00"
     },
     "sunat_anuario/2016/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -108,7 +108,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2016/cdro_19.xlsx",
       "bytes": 26691,
       "sha256": "d472cbd73f93d8fd946ba89c77700c4e64e64186819032450de7f7f6568de0f6",
-      "descargado": "2026-12-31T02:47:32+00:00"
+      "descargado": "2026-12-31T04:14:59+00:00"
     },
     "sunat_anuario/2016/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -118,7 +118,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2016/cdro_23.xlsx",
       "bytes": 59622,
       "sha256": "edfe6edbaf24742e60c77bad956c00335671fbadf1549ee62b14f9e7252f0b5c",
-      "descargado": "2026-12-31T02:47:33+00:00"
+      "descargado": "2026-12-31T04:15:00+00:00"
     },
     "sunat_anuario/2016/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -128,7 +128,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2016/cdro_24.xlsx",
       "bytes": 136006,
       "sha256": "1b443fd0850dc1dbd1e735ae23bb17b8b86f686a035bb522372c37625a49486a",
-      "descargado": "2026-12-31T02:47:34+00:00"
+      "descargado": "2026-12-31T04:15:02+00:00"
     },
     "sunat_anuario/2016/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -138,7 +138,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2016/cdro_25.xlsx",
       "bytes": 35269,
       "sha256": "bda35e09bc4613391b33c281bab4b43ec8ca29adb6f4df4eec9e4532929a72e5",
-      "descargado": "2026-12-31T02:47:36+00:00"
+      "descargado": "2026-12-31T04:15:03+00:00"
     },
     "sunat_anuario/2016/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -148,7 +148,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2016/cdro_27.xlsx",
       "bytes": 20652,
       "sha256": "0e3571683033893429d85d307b477a28da77b7876f4c6bbc404d98f537ed11a7",
-      "descargado": "2026-12-31T02:47:37+00:00"
+      "descargado": "2026-12-31T04:15:05+00:00"
     },
     "sunat_anuario/2016/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -158,7 +158,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2016/cdro_30.xlsx",
       "bytes": 46046,
       "sha256": "e6ab7c294a476d22ae6ecf32e4e9c5ac3dee8a8f0ba7942163a37d2ce3d9edcc",
-      "descargado": "2026-12-31T02:47:38+00:00"
+      "descargado": "2026-12-31T04:15:06+00:00"
     },
     "sunat_anuario/2017/sectores.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -168,7 +168,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2017/cdro_17.xlsx",
       "bytes": 13656,
       "sha256": "a62a8e91f51fe8c05fad168bf3068e3fecd5c2c666d05720ba9bd7365612fb8b",
-      "descargado": "2026-12-31T02:47:39+00:00"
+      "descargado": "2026-12-31T04:15:10+00:00"
     },
     "sunat_anuario/2017/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -178,7 +178,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2017/cdro_18.xlsx",
       "bytes": 23496,
       "sha256": "97554f2e89bbbbcbe4b462ae3108cfcb563e3730bc4a06fa56c3971cd289ff61",
-      "descargado": "2026-12-31T02:47:41+00:00"
+      "descargado": "2026-12-31T04:15:12+00:00"
     },
     "sunat_anuario/2017/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -188,7 +188,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2017/cdro_19.xlsx",
       "bytes": 26578,
       "sha256": "3b83fb84194b82eaeb10c359d33a5b860be6143500e610c9282792ce0daec131",
-      "descargado": "2026-12-31T02:47:42+00:00"
+      "descargado": "2026-12-31T04:15:13+00:00"
     },
     "sunat_anuario/2017/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -198,7 +198,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2017/cdro_23.xlsx",
       "bytes": 59215,
       "sha256": "9d81f0efb6b0f6d35c3bf3a15b17f1081ef27d2fa61b477d55d931d015a8f0ae",
-      "descargado": "2026-12-31T02:47:43+00:00"
+      "descargado": "2026-12-31T04:15:14+00:00"
     },
     "sunat_anuario/2017/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -208,7 +208,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2017/cdro_24.xlsx",
       "bytes": 138002,
       "sha256": "2da841907110b3f12780219c6ba6d6aa2b39b70f2861c30136b69df26225f204",
-      "descargado": "2026-12-31T02:47:44+00:00"
+      "descargado": "2026-12-31T04:15:16+00:00"
     },
     "sunat_anuario/2017/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -218,7 +218,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2017/cdro_25.xlsx",
       "bytes": 35139,
       "sha256": "98d0439ff7486959aaa319aeadda34f0bc98a0d8d262b13fd7442a0a70ac15c7",
-      "descargado": "2026-12-31T02:47:45+00:00"
+      "descargado": "2026-12-31T04:15:18+00:00"
     },
     "sunat_anuario/2017/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -228,7 +228,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2017/cdro_27.xlsx",
       "bytes": 20597,
       "sha256": "782d3a3a853df83e4e137df1400c48ef1d18c4c0e5c0e1898c28fefa11aa7702",
-      "descargado": "2026-12-31T02:47:47+00:00"
+      "descargado": "2026-12-31T04:15:19+00:00"
     },
     "sunat_anuario/2017/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -238,7 +238,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2017/cdro_30.xlsx",
       "bytes": 46186,
       "sha256": "11cc27627bd7f652cc931cb06ca99d82975b585e4c161b17d7246d5d5a7b0cde",
-      "descargado": "2026-12-31T02:47:48+00:00"
+      "descargado": "2026-12-31T04:15:20+00:00"
     },
     "sunat_anuario/2018/sectores.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -248,7 +248,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2018/cdro_17.xlsx",
       "bytes": 13660,
       "sha256": "ebbbd21c940890126a8180d6b5c17865ca6429bb5feb803157726cdcf1464a34",
-      "descargado": "2026-12-31T02:47:49+00:00"
+      "descargado": "2026-12-31T04:15:25+00:00"
     },
     "sunat_anuario/2018/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -258,7 +258,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2018/cdro_18.xlsx",
       "bytes": 23543,
       "sha256": "cbf8ac124c00c0f484306546a782d227199f739145ddf6adc6b05ed639497940",
-      "descargado": "2026-12-31T02:47:50+00:00"
+      "descargado": "2026-12-31T04:15:26+00:00"
     },
     "sunat_anuario/2018/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -268,7 +268,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2018/cdro_19.xlsx",
       "bytes": 26651,
       "sha256": "210a13916ee976115edf963df8e112c81be24c8b1ffca6c530a3154077e6b8a9",
-      "descargado": "2026-12-31T02:47:52+00:00"
+      "descargado": "2026-12-31T04:15:27+00:00"
     },
     "sunat_anuario/2018/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -278,7 +278,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2018/cdro_23.xlsx",
       "bytes": 59709,
       "sha256": "e33b456bfd6706900afcde0b46f837eadb81d506bfc866c3d4aec8987d318c96",
-      "descargado": "2026-12-31T02:47:53+00:00"
+      "descargado": "2026-12-31T04:15:29+00:00"
     },
     "sunat_anuario/2018/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -288,7 +288,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2018/cdro_24.xlsx",
       "bytes": 140553,
       "sha256": "c52bffdfe89c458fa1e92e5db141c4b397deb39aeebc66ad4acf49d077848d73",
-      "descargado": "2026-12-31T02:47:55+00:00"
+      "descargado": "2026-12-31T04:15:31+00:00"
     },
     "sunat_anuario/2018/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -298,7 +298,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2018/cdro_25.xlsx",
       "bytes": 35220,
       "sha256": "627d08c3383bd62c09c47b65ff29611685ef97a826921e7e9879e0ef5e7b2748",
-      "descargado": "2026-12-31T02:47:56+00:00"
+      "descargado": "2026-12-31T04:15:32+00:00"
     },
     "sunat_anuario/2018/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -308,7 +308,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2018/cdro_27.xlsx",
       "bytes": 20609,
       "sha256": "6154a1234cd632b2b9d49adab85237a53c5a60a5a2c0bebae274b527c59fa94d",
-      "descargado": "2026-12-31T02:47:57+00:00"
+      "descargado": "2026-12-31T04:15:33+00:00"
     },
     "sunat_anuario/2018/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -318,7 +318,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2018/cdro_30.xlsx",
       "bytes": 46383,
       "sha256": "ea7c280ee3d9cc27a7628069047738466fba8523a8bd8cf2b57ddc5009c33fcf",
-      "descargado": "2026-12-31T02:47:59+00:00"
+      "descargado": "2026-12-31T04:15:35+00:00"
     },
     "sunat_anuario/2019/sectores.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -328,7 +328,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2019/cdro_17.xlsx",
       "bytes": 13694,
       "sha256": "0751b96c6577c6691705c412e67d9007db5bfff44558b624571d3751e8a4fff3",
-      "descargado": "2026-12-31T02:48:00+00:00"
+      "descargado": "2026-12-31T04:15:40+00:00"
     },
     "sunat_anuario/2019/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -338,7 +338,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2019/cdro_18.xlsx",
       "bytes": 23541,
       "sha256": "16d60e2525953de16dec70acff81e0e4d4bbd514818306f00c56b86a6adcbcd6",
-      "descargado": "2026-12-31T02:48:02+00:00"
+      "descargado": "2026-12-31T04:15:41+00:00"
     },
     "sunat_anuario/2019/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -348,7 +348,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2019/cdro_19.xlsx",
       "bytes": 26579,
       "sha256": "60d697413ffaec73159d3a99d48cb0fd646672e461aa6dea531b16a81d99cc03",
-      "descargado": "2026-12-31T02:48:03+00:00"
+      "descargado": "2026-12-31T04:15:42+00:00"
     },
     "sunat_anuario/2019/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -358,7 +358,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2019/cdro_23.xlsx",
       "bytes": 59707,
       "sha256": "fa326e9ad8466bfe420e7a0aa38b700e1f1648ab26818f0a65196315ed381abf",
-      "descargado": "2026-12-31T02:48:05+00:00"
+      "descargado": "2026-12-31T04:15:43+00:00"
     },
     "sunat_anuario/2019/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -368,7 +368,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2019/cdro_24.xlsx",
       "bytes": 141680,
       "sha256": "8ca151686cbe2800063a061ec0d4d5cd8c461b8c00356046f70eb1988d44dc39",
-      "descargado": "2026-12-31T02:48:07+00:00"
+      "descargado": "2026-12-31T04:15:45+00:00"
     },
     "sunat_anuario/2019/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -378,7 +378,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2019/cdro_25.xlsx",
       "bytes": 35322,
       "sha256": "d6256d7e5a493bddc17f8c491f58b2e71d8af5147bc2b3336c01c3263eafed1d",
-      "descargado": "2026-12-31T02:48:08+00:00"
+      "descargado": "2026-12-31T04:15:46+00:00"
     },
     "sunat_anuario/2019/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -388,7 +388,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2019/cdro_27.xlsx",
       "bytes": 20761,
       "sha256": "6769ca21f5f48dc9488be160434e22f0803b4aaec49cfac968502177b6a52055",
-      "descargado": "2026-12-31T02:48:10+00:00"
+      "descargado": "2026-12-31T04:15:47+00:00"
     },
     "sunat_anuario/2019/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -398,7 +398,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2019/cdro_30.xlsx",
       "bytes": 46441,
       "sha256": "a44c6b68113bf3950cab7c32fa590e06c8a3046470518241036ecd62ceec2e05",
-      "descargado": "2026-12-31T02:48:11+00:00"
+      "descargado": "2026-12-31T04:15:48+00:00"
     },
     "sunat_anuario/2020/sectores.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -408,7 +408,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2020/cdro_17.xlsx",
       "bytes": 13701,
       "sha256": "3e945fe3734d5f6040e761c5ed47d64a2bf9a255a155a322bdd34c3b255e4f47",
-      "descargado": "2026-12-31T02:48:13+00:00"
+      "descargado": "2026-12-31T04:15:52+00:00"
     },
     "sunat_anuario/2020/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -418,7 +418,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2020/cdro_18.xlsx",
       "bytes": 23561,
       "sha256": "94e08569a03a31c7b2b31fd53f5433911249cc32f8cb7d06af9dcb568af493c7",
-      "descargado": "2026-12-31T02:48:14+00:00"
+      "descargado": "2026-12-31T04:15:53+00:00"
     },
     "sunat_anuario/2020/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -428,7 +428,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2020/cdro_19.xlsx",
       "bytes": 26571,
       "sha256": "743989050211477dd9063c37c09f5a4c39da99cdf009bcdf1e6ea1e7ccc22526",
-      "descargado": "2026-12-31T02:48:15+00:00"
+      "descargado": "2026-12-31T04:15:54+00:00"
     },
     "sunat_anuario/2020/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -438,7 +438,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2020/cdro_23.xlsx",
       "bytes": 59705,
       "sha256": "54ba4d5903c3b15a971841f653849baaae2bc13dc7d581e4b749a5024d21ac68",
-      "descargado": "2026-12-31T02:48:17+00:00"
+      "descargado": "2026-12-31T04:15:55+00:00"
     },
     "sunat_anuario/2020/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -448,7 +448,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2020/cdro_24.xlsx",
       "bytes": 139423,
       "sha256": "83422e933f40726ab9680b8df811f260cad54a1c9eee227376c3f5ece6c547f6",
-      "descargado": "2026-12-31T02:48:19+00:00"
+      "descargado": "2026-12-31T04:15:57+00:00"
     },
     "sunat_anuario/2020/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -458,7 +458,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2020/cdro_25.xlsx",
       "bytes": 107371,
       "sha256": "88d8f16697d4252d2518b7c66a840eb1b07dd7ff5314a8029e15fd0fdfc955ea",
-      "descargado": "2026-12-31T02:48:21+00:00"
+      "descargado": "2026-12-31T04:15:58+00:00"
     },
     "sunat_anuario/2020/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -468,7 +468,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2020/cdro_27.xlsx",
       "bytes": 20688,
       "sha256": "db5e0374a54db7ce585d6808f9293c16b9f8264ddd9ebd93b5d32d5843f0a552",
-      "descargado": "2026-12-31T02:48:23+00:00"
+      "descargado": "2026-12-31T04:15:59+00:00"
     },
     "sunat_anuario/2020/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -478,7 +478,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2020/cdro_30.xlsx",
       "bytes": 46501,
       "sha256": "6a760ef185ab8493d48687c87d0b8d71e4490863b081537a8985f5701b348edb",
-      "descargado": "2026-12-31T02:48:25+00:00"
+      "descargado": "2026-12-31T04:16:00+00:00"
     },
     "sunat_anuario/2021/sectores.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -488,7 +488,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2021/cdro_17.xlsx",
       "bytes": 13649,
       "sha256": "c5dab66d41edb25a9605df74adbced6db225b3a4404931933e9f4a276c5b5f56",
-      "descargado": "2026-12-31T02:48:29+00:00"
+      "descargado": "2026-12-31T04:16:04+00:00"
     },
     "sunat_anuario/2021/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -498,7 +498,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2021/cdro_18.xlsx",
       "bytes": 23534,
       "sha256": "1f1da708c5be77d42d374f5dad2f04fafeb030e08dd9f97a0aad6a74ba97732b",
-      "descargado": "2026-12-31T02:48:30+00:00"
+      "descargado": "2026-12-31T04:16:05+00:00"
     },
     "sunat_anuario/2021/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -508,7 +508,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2021/cdro_19.xlsx",
       "bytes": 26450,
       "sha256": "867262242f07999e342f8b03ffe68f5605608f997d6524b5dfd6ca45622da419",
-      "descargado": "2026-12-31T02:48:32+00:00"
+      "descargado": "2026-12-31T04:16:06+00:00"
     },
     "sunat_anuario/2021/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -518,7 +518,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2021/cdro_23.xlsx",
       "bytes": 59645,
       "sha256": "9c8479e01bf4dcf3f7ba5b022bfd08f995e0d2a05655f701bb2fe121ef927da1",
-      "descargado": "2026-12-31T02:48:33+00:00"
+      "descargado": "2026-12-31T04:16:07+00:00"
     },
     "sunat_anuario/2021/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -528,7 +528,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2021/cdro_24.xlsx",
       "bytes": 135619,
       "sha256": "fd304fed2f95726ccd46e90b5010bd4ea14d90440a100f151682aa0e9b6e6583",
-      "descargado": "2026-12-31T02:48:35+00:00"
+      "descargado": "2026-12-31T04:16:08+00:00"
     },
     "sunat_anuario/2021/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -538,7 +538,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2021/cdro_25.xlsx",
       "bytes": 105081,
       "sha256": "c4ad6417918ee4e620265aaa09a15e1f1b354a121b22d41395e51ad02ef657b2",
-      "descargado": "2026-12-31T02:48:37+00:00"
+      "descargado": "2026-12-31T04:16:09+00:00"
     },
     "sunat_anuario/2021/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -548,7 +548,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2021/cdro_27.xlsx",
       "bytes": 20631,
       "sha256": "db7d27808fd7fa962b320415667dfa972b966019d187d76ff2328effb8f5e999",
-      "descargado": "2026-12-31T02:48:38+00:00"
+      "descargado": "2026-12-31T04:16:11+00:00"
     },
     "sunat_anuario/2021/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -558,7 +558,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2021/cdro_30.xlsx",
       "bytes": 46245,
       "sha256": "bcdba644605cf023764e318a1024c38b9f746c8be18a84daf4bb227fa24547da",
-      "descargado": "2026-12-31T02:48:39+00:00"
+      "descargado": "2026-12-31T04:16:12+00:00"
     },
     "sunat_anuario/2022/sectores.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -568,7 +568,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2022/cdro_17.xlsx",
       "bytes": 13676,
       "sha256": "7527582dee598a7047db991d27dc13d607a43965a96c9c0302e6e4676884000e",
-      "descargado": "2026-12-31T02:48:41+00:00"
+      "descargado": "2026-12-31T04:16:15+00:00"
     },
     "sunat_anuario/2022/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -578,7 +578,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2022/cdro_18.xlsx",
       "bytes": 23554,
       "sha256": "3b4d279da9e0c11d652d0ba97bcd69f50c605a37b874bb50eb2e1310b44eba33",
-      "descargado": "2026-12-31T02:48:42+00:00"
+      "descargado": "2026-12-31T04:16:16+00:00"
     },
     "sunat_anuario/2022/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -588,7 +588,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2022/cdro_19.xlsx",
       "bytes": 26751,
       "sha256": "c8776de7462d6dcfbd95806857b6bc08bec0c305e1ef9fd8cca378400a04b656",
-      "descargado": "2026-12-31T02:48:44+00:00"
+      "descargado": "2026-12-31T04:16:18+00:00"
     },
     "sunat_anuario/2022/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -598,7 +598,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2022/cdro_23.xlsx",
       "bytes": 59399,
       "sha256": "667bad5b48b3aaca07c8f62ba9e955187fe682e3c87f3ea235163b5aaa92f577",
-      "descargado": "2026-12-31T02:48:45+00:00"
+      "descargado": "2026-12-31T04:16:19+00:00"
     },
     "sunat_anuario/2022/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -608,7 +608,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2022/cdro_24.xlsx",
       "bytes": 133127,
       "sha256": "6e50411518a6c84c27278cdfc7d766a3e1e60d8f2f60db1a7845ceb991299aac",
-      "descargado": "2026-12-31T02:48:47+00:00"
+      "descargado": "2026-12-31T04:16:20+00:00"
     },
     "sunat_anuario/2022/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -618,7 +618,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2022/cdro_25.xlsx",
       "bytes": 103498,
       "sha256": "d3635d5f452b28504e1f462e04c08c7825f54cec9e19552f940b7dd8622bba7b",
-      "descargado": "2026-12-31T02:48:49+00:00"
+      "descargado": "2026-12-31T04:16:21+00:00"
     },
     "sunat_anuario/2022/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -628,7 +628,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2022/cdro_27.xlsx",
       "bytes": 20640,
       "sha256": "1543192fcfff0e141e03f4abde4f76667963e2044d024cf049210ef52cf06ab0",
-      "descargado": "2026-12-31T02:48:50+00:00"
+      "descargado": "2026-12-31T04:16:22+00:00"
     },
     "sunat_anuario/2022/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -638,7 +638,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2022/cdro_30.xlsx",
       "bytes": 46386,
       "sha256": "f2ff3f4c4c120acf755465f7206e1974781e23f3fcdc052bbf53e697e262b014",
-      "descargado": "2026-12-31T02:48:52+00:00"
+      "descargado": "2026-12-31T04:16:23+00:00"
     },
     "sunat_anuario/2023/sectores.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -648,7 +648,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2023/cdro_17.xlsx",
       "bytes": 13660,
       "sha256": "d87adc3755fc5d9122b51a2aca5390a50031aa944259007b9041ee77a775ee73",
-      "descargado": "2026-12-31T02:48:53+00:00"
+      "descargado": "2026-12-31T04:16:27+00:00"
     },
     "sunat_anuario/2023/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -658,7 +658,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2023/cdro_18.xlsx",
       "bytes": 23436,
       "sha256": "70cf037e6d39294001f1b3a2ea8b8d3fab508d62e9833f788d39fcaf43c58c2c",
-      "descargado": "2026-12-31T02:48:54+00:00"
+      "descargado": "2026-12-31T04:16:28+00:00"
     },
     "sunat_anuario/2023/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -668,7 +668,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2023/cdro_19.xlsx",
       "bytes": 26730,
       "sha256": "007af51bbbb78e370761b42e635f91336b74c9bb2df629d1abbcb4bd2e258395",
-      "descargado": "2026-12-31T02:48:56+00:00"
+      "descargado": "2026-12-31T04:16:29+00:00"
     },
     "sunat_anuario/2023/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -678,7 +678,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2023/cdro_23.xlsx",
       "bytes": 59934,
       "sha256": "60ef3ae668652ee45d6a6efe395b13a1cef079a82e55cbb5c03ef27104fa7144",
-      "descargado": "2026-12-31T02:48:57+00:00"
+      "descargado": "2026-12-31T04:16:30+00:00"
     },
     "sunat_anuario/2023/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -688,7 +688,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2023/cdro_24.xlsx",
       "bytes": 136205,
       "sha256": "d4194c931f521bce6800c3f88a8dc7ce747ea11bbbbf96a5da257f4e9a08c303",
-      "descargado": "2026-12-31T02:49:03+00:00"
+      "descargado": "2026-12-31T04:16:32+00:00"
     },
     "sunat_anuario/2023/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -698,7 +698,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2023/cdro_25.xlsx",
       "bytes": 105057,
       "sha256": "5f77937f605bd47338da0967703ad0eda7b9ff2915977a928565ca9f6eebbe08",
-      "descargado": "2026-12-31T02:49:06+00:00"
+      "descargado": "2026-12-31T04:16:33+00:00"
     },
     "sunat_anuario/2023/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -708,7 +708,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2023/cdro_27.xlsx",
       "bytes": 20730,
       "sha256": "1362c5b8f65edbfa4dd85d91231fe8468c5dbbd456bcf3420a66a3c9010ac34f",
-      "descargado": "2026-12-31T02:49:07+00:00"
+      "descargado": "2026-12-31T04:16:34+00:00"
     },
     "sunat_anuario/2023/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -718,7 +718,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2023/cdro_30.xlsx",
       "bytes": 46667,
       "sha256": "acd286606579517bf9dc89ae4a9d77005e535b9fd61ed6792b6adfed01f5813b",
-      "descargado": "2026-12-31T02:49:09+00:00"
+      "descargado": "2026-12-31T04:16:35+00:00"
     },
     "sunat_anuario/2024/sectores.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -728,7 +728,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2024/cdro_17.xlsx",
       "bytes": 13627,
       "sha256": "822c6e516faa903445cd2c29abb5f2a134bc6684ab51049d8094014d8cf8e0ce",
-      "descargado": "2026-12-31T02:49:10+00:00"
+      "descargado": "2026-12-31T04:16:39+00:00"
     },
     "sunat_anuario/2024/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -738,7 +738,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2024/cdro_18.xlsx",
       "bytes": 23368,
       "sha256": "69b96f96cf78ee4336c2e2f7bbcb3951587ca661ad3e931cd88cd4aa2e38744c",
-      "descargado": "2026-12-31T02:49:11+00:00"
+      "descargado": "2026-12-31T04:16:40+00:00"
     },
     "sunat_anuario/2024/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -748,7 +748,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2024/cdro_19.xlsx",
       "bytes": 26477,
       "sha256": "86f301846c53faf058a6bfd9fa740b0e6825fc5b434463ce3fb21c2324e02a29",
-      "descargado": "2026-12-31T02:49:13+00:00"
+      "descargado": "2026-12-31T04:16:41+00:00"
     },
     "sunat_anuario/2024/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -758,7 +758,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2024/cdro_23.xlsx",
       "bytes": 59791,
       "sha256": "708f0804158681bfac49dc22c046bd3242e3273f99255620f0092e7becb5ec9b",
-      "descargado": "2026-12-31T02:49:14+00:00"
+      "descargado": "2026-12-31T04:16:42+00:00"
     },
     "sunat_anuario/2024/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -768,7 +768,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2024/cdro_24.xlsx",
       "bytes": 138535,
       "sha256": "5bb81d24e531bd3da282edf05c9264372f65490568b54bd24c856b8a847d221f",
-      "descargado": "2026-12-31T02:49:17+00:00"
+      "descargado": "2026-12-31T04:16:43+00:00"
     },
     "sunat_anuario/2024/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -778,7 +778,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2024/cdro_25.xlsx",
       "bytes": 107909,
       "sha256": "03c7acdd34711082f0055c3f9c58341c303e108eb1ead2665cbf9a3dcd3b3e0c",
-      "descargado": "2026-12-31T02:49:19+00:00"
+      "descargado": "2026-12-31T04:16:44+00:00"
     },
     "sunat_anuario/2024/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -788,7 +788,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2024/cdro_27.xlsx",
       "bytes": 20771,
       "sha256": "9245e1947cd63ae310114a7300ae25fe74a918fa7189c1ab7a614ab3583dbd3f",
-      "descargado": "2026-12-31T02:49:20+00:00"
+      "descargado": "2026-12-31T04:16:46+00:00"
     },
     "sunat_anuario/2024/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -798,7 +798,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2024/cdro_30.xlsx",
       "bytes": 46352,
       "sha256": "ff03c8e394076f0109fc7c6751af510279662bfa5e72b0da5ed845c0fb50b569",
-      "descargado": "2026-12-31T02:49:21+00:00"
+      "descargado": "2026-12-31T04:16:47+00:00"
     },
     "sunat_anuario/2025/sectores.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -808,7 +808,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2025/cdro_17.xlsx",
       "bytes": 13638,
       "sha256": "81e12bae70410cefbb6dd795bf650bc5efcfb2cb6a5922e7f9c0490ce6b906d2",
-      "descargado": "2026-12-31T02:49:24+00:00"
+      "descargado": "2026-12-31T04:16:50+00:00"
     },
     "sunat_anuario/2025/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -818,7 +818,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2025/cdro_18.xlsx",
       "bytes": 23453,
       "sha256": "d5479c1110641d86341a68c8a9c62636f5ddf0bbd70a735a2907caa8de0266cf",
-      "descargado": "2026-12-31T02:49:25+00:00"
+      "descargado": "2026-12-31T04:16:51+00:00"
     },
     "sunat_anuario/2025/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -828,7 +828,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2025/cdro_19.xlsx",
       "bytes": 26620,
       "sha256": "9ef640f64ef4979fe91a589490f1efcfa570443df24a8d1ea3b8133bac7d33e0",
-      "descargado": "2026-12-31T02:49:27+00:00"
+      "descargado": "2026-12-31T04:16:53+00:00"
     },
     "sunat_anuario/2025/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -838,7 +838,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2025/cdro_23.xlsx",
       "bytes": 59655,
       "sha256": "41811cfc7e058e8ad4b730818dba5de0d22673ab3943688c2559e355d6a18718",
-      "descargado": "2026-12-31T02:49:29+00:00"
+      "descargado": "2026-12-31T04:16:54+00:00"
     },
     "sunat_anuario/2025/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -848,7 +848,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2025/cdro_24.xlsx",
       "bytes": 136775,
       "sha256": "b5fbaa582c69c9159e2c5f78aacee77f13198173e79e84b3976b83b939b21d4f",
-      "descargado": "2026-12-31T02:49:31+00:00"
+      "descargado": "2026-12-31T04:16:55+00:00"
     },
     "sunat_anuario/2025/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -858,7 +858,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2025/cdro_25.xlsx",
       "bytes": 107980,
       "sha256": "4fcf9a9e17d9c9fcfd90ec467e433102ce740b6624566762b7737cb176fd4aa1",
-      "descargado": "2026-12-31T02:49:32+00:00"
+      "descargado": "2026-12-31T04:16:56+00:00"
     },
     "sunat_anuario/2025/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -868,7 +868,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2025/cdro_27.xlsx",
       "bytes": 20674,
       "sha256": "561d255792261dc0666a4a39b955948810551dff6d28c4a5ffc1ad8e5790a777",
-      "descargado": "2026-12-31T02:49:34+00:00"
+      "descargado": "2026-12-31T04:16:57+00:00"
     },
     "sunat_anuario/2025/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -878,7 +878,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2025/cdro_30.xlsx",
       "bytes": 46699,
       "sha256": "358103cd768a8df67031f8ea7fa002f1e03cefd650d454b43128f60d26e74c7a",
-      "descargado": "2026-12-31T02:49:35+00:00"
+      "descargado": "2026-12-31T04:16:58+00:00"
     },
     "sunat_anuario/2010/sectores.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -888,7 +888,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_17.xlsx",
       "bytes": 13659,
       "sha256": "d42d6ed442acf56f45c09e386528f1b2f5d76c4c1616f5db76fbeb663313246f",
-      "descargado": "2026-12-31T03:43:33+00:00"
+      "descargado": "2026-12-31T04:13:45+00:00"
     },
     "sunat_anuario/2010/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -898,7 +898,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_18.xlsx",
       "bytes": 23445,
       "sha256": "689de5f99924f157b9272ed75a7c9d75ff1e4f24dcec9b5862a2a1e3c5d96fa8",
-      "descargado": "2026-12-31T03:43:36+00:00"
+      "descargado": "2026-12-31T04:13:46+00:00"
     },
     "sunat_anuario/2010/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -908,7 +908,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_19.xlsx",
       "bytes": 26620,
       "sha256": "a15fafcc5d20c3fc2657962e0a528528e406fbcb393c5bb896179d7b2f63a958",
-      "descargado": "2026-12-31T03:43:39+00:00"
+      "descargado": "2026-12-31T04:13:47+00:00"
     },
     "sunat_anuario/2010/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -918,7 +918,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_23.xlsx",
       "bytes": 59711,
       "sha256": "9e84b0617d8e7f3c8a34736a7a290a9714eb6c6344f7b617a8414d40171dba8c",
-      "descargado": "2026-12-31T03:43:45+00:00"
+      "descargado": "2026-12-31T04:13:48+00:00"
     },
     "sunat_anuario/2010/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -928,7 +928,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_24.xlsx",
       "bytes": 129027,
       "sha256": "2d8797ef8a9ad740b96fd0c4ac8d957a6365ff8c17e67adf5df532cf3cb424c7",
-      "descargado": "2026-12-31T03:43:56+00:00"
+      "descargado": "2026-12-31T04:13:50+00:00"
     },
     "sunat_anuario/2010/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -938,7 +938,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_25.xlsx",
       "bytes": 35097,
       "sha256": "452e8ce878d3a8ee4af037295f33b6ebc90da6dd96641040251551d54a43b187",
-      "descargado": "2026-12-31T03:44:23+00:00"
+      "descargado": "2026-12-31T04:13:51+00:00"
     },
     "sunat_anuario/2010/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -948,7 +948,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_27.xlsx",
       "bytes": 20636,
       "sha256": "e2b811b9b58ccb7b080b932811b95907d95f1a2f0f6611d985b78c029a411cb8",
-      "descargado": "2026-12-31T03:44:28+00:00"
+      "descargado": "2026-12-31T04:13:52+00:00"
     },
     "sunat_anuario/2010/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -958,7 +958,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_30.xlsx",
       "bytes": 46051,
       "sha256": "4ff6eb5baafb6c5d30407df97c5dc1b683257d82cd54c7aaaea9c3615ac9e84c",
-      "descargado": "2026-12-31T03:44:31+00:00"
+      "descargado": "2026-12-31T04:13:53+00:00"
     },
     "sunat_anuario/2010/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -968,7 +968,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_33.xlsx",
       "bytes": 68092,
       "sha256": "655a50ba2a4cdac88b800763e47065fcab2c4884c61913401c9fa64af1938296",
-      "descargado": "2026-12-31T03:44:33+00:00"
+      "descargado": "2026-12-31T04:13:54+00:00"
     },
     "sunat_anuario/2010/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -978,7 +978,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_34.xlsx",
       "bytes": 28402,
       "sha256": "23b141f3e343ff7b095a3f90c648160acf4b9c8edffec098a9d2f0274f328629",
-      "descargado": "2026-12-31T03:44:35+00:00"
+      "descargado": "2026-12-31T04:13:55+00:00"
     },
     "sunat_anuario/2011/sectores.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -988,7 +988,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_17.xlsx",
       "bytes": 13644,
       "sha256": "8a867af5adf7e1183b4c8ccf4936dfb564e24937dde8fdaf68ac6d3166c0a8df",
-      "descargado": "2026-12-31T03:44:37+00:00"
+      "descargado": "2026-12-31T04:13:57+00:00"
     },
     "sunat_anuario/2011/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -998,7 +998,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_18.xlsx",
       "bytes": 23420,
       "sha256": "12aabb363873a5ab1092eb415a069d64962201e20bd9f24901f3e96484697b38",
-      "descargado": "2026-12-31T03:44:38+00:00"
+      "descargado": "2026-12-31T04:13:58+00:00"
     },
     "sunat_anuario/2011/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1008,7 +1008,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_19.xlsx",
       "bytes": 26628,
       "sha256": "887670e4971630c71ab44bb009de246d3a1d489a3f4a120a0f339d3a1c494946",
-      "descargado": "2026-12-31T03:44:39+00:00"
+      "descargado": "2026-12-31T04:13:59+00:00"
     },
     "sunat_anuario/2011/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1018,7 +1018,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_23.xlsx",
       "bytes": 59578,
       "sha256": "ed8b7029e203437ae0176e11bdbc91ee1a18830b567e109db5166e66d4a5a6cb",
-      "descargado": "2026-12-31T03:44:41+00:00"
+      "descargado": "2026-12-31T04:14:00+00:00"
     },
     "sunat_anuario/2011/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1028,7 +1028,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_24.xlsx",
       "bytes": 133912,
       "sha256": "bfe8999c4294aed72f793dc0869b351b727f75270c1ad4e4b05e3f20e7a0d54c",
-      "descargado": "2026-12-31T03:44:44+00:00"
+      "descargado": "2026-12-31T04:14:01+00:00"
     },
     "sunat_anuario/2011/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1038,7 +1038,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_25.xlsx",
       "bytes": 35205,
       "sha256": "32fee12081c2e744ac467455aaacfade64176d7b26d77c5945610cbefd3996cf",
-      "descargado": "2026-12-31T03:44:46+00:00"
+      "descargado": "2026-12-31T04:14:02+00:00"
     },
     "sunat_anuario/2011/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1048,7 +1048,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_27.xlsx",
       "bytes": 20647,
       "sha256": "26efdc17b4fb69b70f4578df8fca3104da75b7779919f722087e632cbfaa67ef",
-      "descargado": "2026-12-31T03:44:47+00:00"
+      "descargado": "2026-12-31T04:14:04+00:00"
     },
     "sunat_anuario/2011/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1058,7 +1058,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_30.xlsx",
       "bytes": 46045,
       "sha256": "a3ee52a703eb09759545f0b05317405d129f4569f43ef8d02a86a34a9fc1d4dd",
-      "descargado": "2026-12-31T03:44:49+00:00"
+      "descargado": "2026-12-31T04:14:05+00:00"
     },
     "sunat_anuario/2011/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1068,7 +1068,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_33.xlsx",
       "bytes": 67868,
       "sha256": "8e3b126e34ac8e39b4c0b40778de984852f239e74f15794fc693925dc17d3048",
-      "descargado": "2026-12-31T03:44:51+00:00"
+      "descargado": "2026-12-31T04:14:06+00:00"
     },
     "sunat_anuario/2011/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1078,7 +1078,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_34.xlsx",
       "bytes": 29263,
       "sha256": "768fe0141e359153ad824ecf6b1658d12d0e445bfe771e7efcb267d618e938b2",
-      "descargado": "2026-12-31T03:44:52+00:00"
+      "descargado": "2026-12-31T04:14:07+00:00"
     },
     "sunat_anuario/2012/sectores.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1088,7 +1088,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_17.xlsx",
       "bytes": 13665,
       "sha256": "8a6cb6fc0d8bdf4922c24b7cfdaac6f4b9e71896814f39831f0355577c10a039",
-      "descargado": "2026-12-31T03:44:58+00:00"
+      "descargado": "2026-12-31T04:14:08+00:00"
     },
     "sunat_anuario/2012/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1098,7 +1098,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_18.xlsx",
       "bytes": 23526,
       "sha256": "be16da0349b78d01c3d62d66421ecf894bc2ed45e27c4c23abb95c77e438f926",
-      "descargado": "2026-12-31T03:45:02+00:00"
+      "descargado": "2026-12-31T04:14:09+00:00"
     },
     "sunat_anuario/2012/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1108,7 +1108,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_19.xlsx",
       "bytes": 26670,
       "sha256": "b616e41a7ae7db38ef6edfe3ed790ca411ba932707abaa7877c1c10253d11b58",
-      "descargado": "2026-12-31T03:45:05+00:00"
+      "descargado": "2026-12-31T04:14:11+00:00"
     },
     "sunat_anuario/2012/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1118,7 +1118,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_23.xlsx",
       "bytes": 59415,
       "sha256": "47b67b0344d6de7833b71b1990db589991adb83dfca908b2f6c1898267d31490",
-      "descargado": "2026-12-31T03:45:07+00:00"
+      "descargado": "2026-12-31T04:14:12+00:00"
     },
     "sunat_anuario/2012/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1128,7 +1128,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_24.xlsx",
       "bytes": 134882,
       "sha256": "f5d1079c2a3d232e62c6a9c820ac50a0461cec5bc164ae6a044b275fb8313e18",
-      "descargado": "2026-12-31T03:45:13+00:00"
+      "descargado": "2026-12-31T04:14:13+00:00"
     },
     "sunat_anuario/2012/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1138,7 +1138,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_25.xlsx",
       "bytes": 35292,
       "sha256": "d291d5bf41136e624c70c9dc1db9ec2b6fd84194c98f40f24004b9033ef51b72",
-      "descargado": "2026-12-31T03:45:15+00:00"
+      "descargado": "2026-12-31T04:14:14+00:00"
     },
     "sunat_anuario/2012/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1148,7 +1148,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_27.xlsx",
       "bytes": 20761,
       "sha256": "33a0a5ada7f230d6b9ffbe7d9cf6f06d517597b3109dfecdf64c0990d12ac473",
-      "descargado": "2026-12-31T03:45:18+00:00"
+      "descargado": "2026-12-31T04:14:15+00:00"
     },
     "sunat_anuario/2012/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1158,7 +1158,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_30.xlsx",
       "bytes": 46432,
       "sha256": "a32cc40e3b47778725bf1400df13efcba02e70b1d1bdc6d867f24c87ab746402",
-      "descargado": "2026-12-31T03:45:20+00:00"
+      "descargado": "2026-12-31T04:14:16+00:00"
     },
     "sunat_anuario/2012/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1168,7 +1168,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_33.xlsx",
       "bytes": 64998,
       "sha256": "1594dbbaa12e95469ac32a2ab92eeee207ac6ba73e945a14d0705458d60424da",
-      "descargado": "2026-12-31T03:45:23+00:00"
+      "descargado": "2026-12-31T04:14:17+00:00"
     },
     "sunat_anuario/2012/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1178,7 +1178,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_34.xlsx",
       "bytes": 29080,
       "sha256": "385ab518ddfdf33d8418410140555d3fe311cf891366cd43dd8c981b5f043806",
-      "descargado": "2026-12-31T03:45:26+00:00"
+      "descargado": "2026-12-31T04:14:19+00:00"
     },
     "sunat_anuario/2013/sectores.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1188,7 +1188,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_17.xlsx",
       "bytes": 13678,
       "sha256": "44724a2ca065d4636f5fa1e0b4290b15a5a380a345aaa4d400dcb4508fd37512",
-      "descargado": "2026-12-31T03:45:28+00:00"
+      "descargado": "2026-12-31T04:14:20+00:00"
     },
     "sunat_anuario/2013/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1198,7 +1198,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_18.xlsx",
       "bytes": 23558,
       "sha256": "07ed27782585b7d17d5fcd23be2a441b01f9f758bef3f10c57e5a68642042851",
-      "descargado": "2026-12-31T03:45:30+00:00"
+      "descargado": "2026-12-31T04:14:21+00:00"
     },
     "sunat_anuario/2013/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1208,7 +1208,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_19.xlsx",
       "bytes": 26780,
       "sha256": "10b2a0886fd1734dc4204f073c1df0e4b85dcf7586d854876471097b7a64b989",
-      "descargado": "2026-12-31T03:45:33+00:00"
+      "descargado": "2026-12-31T04:14:22+00:00"
     },
     "sunat_anuario/2013/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1218,7 +1218,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_23.xlsx",
       "bytes": 59719,
       "sha256": "d6e5cc3ea12ffb5138ed059e7cf31ec94f2787ade5b3d5b65a40e590991345ac",
-      "descargado": "2026-12-31T03:45:35+00:00"
+      "descargado": "2026-12-31T04:14:23+00:00"
     },
     "sunat_anuario/2013/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1228,7 +1228,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_24.xlsx",
       "bytes": 135913,
       "sha256": "025f35396758ad9670b38b09ede5229a5a0b78827d5fe53a5b733cdfe99f0a92",
-      "descargado": "2026-12-31T03:45:37+00:00"
+      "descargado": "2026-12-31T04:14:25+00:00"
     },
     "sunat_anuario/2013/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1238,7 +1238,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_25.xlsx",
       "bytes": 35009,
       "sha256": "6c9f39f1a79c915527dfad72d76c707f9dd14b3dec8c5036f96dfe18d28d9749",
-      "descargado": "2026-12-31T03:45:39+00:00"
+      "descargado": "2026-12-31T04:14:26+00:00"
     },
     "sunat_anuario/2013/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1248,7 +1248,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_27.xlsx",
       "bytes": 20741,
       "sha256": "dc7422fe4ae0f65c41f31ff169192aa1910be9f61f8bace4cfa6533353ee059f",
-      "descargado": "2026-12-31T03:45:41+00:00"
+      "descargado": "2026-12-31T04:14:27+00:00"
     },
     "sunat_anuario/2013/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1258,7 +1258,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_30.xlsx",
       "bytes": 46037,
       "sha256": "f919c63881fd84af1385fa695c0bbe54fb154873164479dd8c58d2dc147c7621",
-      "descargado": "2026-12-31T03:45:42+00:00"
+      "descargado": "2026-12-31T04:14:28+00:00"
     },
     "sunat_anuario/2013/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1268,7 +1268,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_33.xlsx",
       "bytes": 68005,
       "sha256": "ae47173e331dd54765e894251547fbfbee37b91e351f8208cc5a4b5e6a55ecb6",
-      "descargado": "2026-12-31T03:45:45+00:00"
+      "descargado": "2026-12-31T04:14:29+00:00"
     },
     "sunat_anuario/2013/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1278,7 +1278,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_34.xlsx",
       "bytes": 28168,
       "sha256": "48067cc63eb49bad2394df56180c5292044e5996f8b4b54ddcff164b57df4513",
-      "descargado": "2026-12-31T03:45:46+00:00"
+      "descargado": "2026-12-31T04:14:30+00:00"
     },
     "sunat_anuario/2014/sectores.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1288,7 +1288,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_17.xlsx",
       "bytes": 13697,
       "sha256": "3fae41c995746eed0eb7b6bc7c0d1f0431ecb1328d05b969a08a7a8d91b4e03d",
-      "descargado": "2026-12-31T03:45:47+00:00"
+      "descargado": "2026-12-31T04:14:32+00:00"
     },
     "sunat_anuario/2014/empresas_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1298,7 +1298,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_18.xlsx",
       "bytes": 23517,
       "sha256": "76d29fc5713db8198061983f879d546a55fb5a892d161ef0aba16541a6898760",
-      "descargado": "2026-12-31T03:45:49+00:00"
+      "descargado": "2026-12-31T04:14:33+00:00"
     },
     "sunat_anuario/2014/productos_sector.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1308,7 +1308,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_19.xlsx",
       "bytes": 26714,
       "sha256": "7725b1d26868597dac5d755b975a615c9f889a3380b1ac65dece0e88e8a44c46",
-      "descargado": "2026-12-31T03:45:51+00:00"
+      "descargado": "2026-12-31T04:14:34+00:00"
     },
     "sunat_anuario/2014/productos_nt.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1318,7 +1318,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_23.xlsx",
       "bytes": 60117,
       "sha256": "9af6c9a6ecd83b1f5a2a568cdcf5b1c9445d2665bfcdbd485b120db3cec2c6ba",
-      "descargado": "2026-12-31T03:45:52+00:00"
+      "descargado": "2026-12-31T04:14:35+00:00"
     },
     "sunat_anuario/2014/subpartidas_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1328,7 +1328,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_24.xlsx",
       "bytes": 136700,
       "sha256": "5f1439410a3b05e035e24df9c8c27c8e31ba16611042f614943ee3789160cfbf",
-      "descargado": "2026-12-31T03:45:54+00:00"
+      "descargado": "2026-12-31T04:14:36+00:00"
     },
     "sunat_anuario/2014/exportadores_nt_pais.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1338,7 +1338,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_25.xlsx",
       "bytes": 35047,
       "sha256": "a5ca0cb058877514232efb8df4dd2cbd0cb1d7bfaf1a377ed8a665d42526172e",
-      "descargado": "2026-12-31T03:45:55+00:00"
+      "descargado": "2026-12-31T04:14:37+00:00"
     },
     "sunat_anuario/2014/paises.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1348,7 +1348,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_27.xlsx",
       "bytes": 20668,
       "sha256": "7c09d37ae01c5e6af8d13731735473b1c9edad764916d2e00adb274f2d4df98d",
-      "descargado": "2026-12-31T03:45:57+00:00"
+      "descargado": "2026-12-31T04:14:38+00:00"
     },
     "sunat_anuario/2014/empresas_500.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1358,7 +1358,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_30.xlsx",
       "bytes": 46280,
       "sha256": "0f7316e06c84c617886d27c8df6933e9cc79b9b3d133260f1ad1fdb3e13dee15",
-      "descargado": "2026-12-31T03:45:58+00:00"
+      "descargado": "2026-12-31T04:14:40+00:00"
     },
     "sunat_anuario/2014/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1368,7 +1368,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_33.xlsx",
       "bytes": 68598,
       "sha256": "b47b69e67346b355c02b109e4a32382d8fd76da2d492cf193cff3511ee69c1eb",
-      "descargado": "2026-12-31T03:46:00+00:00"
+      "descargado": "2026-12-31T04:14:41+00:00"
     },
     "sunat_anuario/2014/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1378,7 +1378,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_34.xlsx",
       "bytes": 28572,
       "sha256": "8817052282461301cdffadd4f89acb6812187bf8362329462b47732a3f5a195b",
-      "descargado": "2026-12-31T03:46:02+00:00"
+      "descargado": "2026-12-31T04:14:42+00:00"
     },
     "sunat_anuario/2015/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1388,7 +1388,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2015/cdro_33.xlsx",
       "bytes": 68392,
       "sha256": "1f98990d5634d92fa3556d0b73c15dd66e3a9df08e4a18903c432bb4745694f2",
-      "descargado": "2026-12-31T03:46:04+00:00"
+      "descargado": "2026-12-31T04:14:54+00:00"
     },
     "sunat_anuario/2015/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1398,7 +1398,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2015/cdro_34.xlsx",
       "bytes": 28550,
       "sha256": "e80abbecbb2273c1fc77bd165dc98acd7a9204d40c4ecdd6f5b1609cb04f78ab",
-      "descargado": "2026-12-31T03:46:06+00:00"
+      "descargado": "2026-12-31T04:14:55+00:00"
     },
     "sunat_anuario/2016/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1408,7 +1408,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2016/cdro_33.xlsx",
       "bytes": 68700,
       "sha256": "06a2bda500ac1ed21c3bc76635c1a6f76a1ed31ffd9ba8fd83ce5d4e1c275321",
-      "descargado": "2026-12-31T03:46:08+00:00"
+      "descargado": "2026-12-31T04:15:08+00:00"
     },
     "sunat_anuario/2016/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1418,7 +1418,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2016/cdro_34.xlsx",
       "bytes": 28203,
       "sha256": "0efacbadd5554c3b2e30540b2e972feac4de330f4cb5c7bcd6d3c68edf03a3ed",
-      "descargado": "2026-12-31T03:46:09+00:00"
+      "descargado": "2026-12-31T04:15:09+00:00"
     },
     "sunat_anuario/2017/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1428,7 +1428,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2017/cdro_33.xlsx",
       "bytes": 69725,
       "sha256": "fb5a1ec900286c55ebb8bf5c1ed20b539f836e0d741207e908f7f7c46e7d7782",
-      "descargado": "2026-12-31T03:46:12+00:00"
+      "descargado": "2026-12-31T04:15:22+00:00"
     },
     "sunat_anuario/2017/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1438,7 +1438,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2017/cdro_34.xlsx",
       "bytes": 28376,
       "sha256": "7a7a61a4285287113d65d7e8c42877860c9918cd743a33470ec10f587144d292",
-      "descargado": "2026-12-31T03:46:13+00:00"
+      "descargado": "2026-12-31T04:15:23+00:00"
     },
     "sunat_anuario/2018/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1448,7 +1448,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2018/cdro_33.xlsx",
       "bytes": 70117,
       "sha256": "e783bd4b4efc8e060e3913754a6f98b1b708a942522aaf0b288dc810c82db481",
-      "descargado": "2026-12-31T03:46:16+00:00"
+      "descargado": "2026-12-31T04:15:36+00:00"
     },
     "sunat_anuario/2018/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1458,7 +1458,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2018/cdro_34.xlsx",
       "bytes": 28982,
       "sha256": "e5b4d2a495cb24d2862f6290c514acbee39d57683d057beb64442fc7fa0386f2",
-      "descargado": "2026-12-31T03:46:17+00:00"
+      "descargado": "2026-12-31T04:15:38+00:00"
     },
     "sunat_anuario/2019/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1468,7 +1468,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2019/cdro_33.xlsx",
       "bytes": 69908,
       "sha256": "3c9180522d077cf7a222b07892b5b115e1aa93a488d5cde0fb19d2ae9586a47c",
-      "descargado": "2026-12-31T03:46:21+00:00"
+      "descargado": "2026-12-31T04:15:49+00:00"
     },
     "sunat_anuario/2019/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1478,7 +1478,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2019/cdro_34.xlsx",
       "bytes": 29372,
       "sha256": "c1eeb30d93097d1ddb1843b0c57c402059f1f11d9338b9a61d826d7c70071928",
-      "descargado": "2026-12-31T03:46:24+00:00"
+      "descargado": "2026-12-31T04:15:51+00:00"
     },
     "sunat_anuario/2020/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1488,7 +1488,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2020/cdro_33.xlsx",
       "bytes": 69644,
       "sha256": "6efba46e328fe58c489590833c00df09286cc2603b8d3d9777101c15ecb6d1cc",
-      "descargado": "2026-12-31T03:46:27+00:00"
+      "descargado": "2026-12-31T04:16:01+00:00"
     },
     "sunat_anuario/2020/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1498,7 +1498,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2020/cdro_34.xlsx",
       "bytes": 28944,
       "sha256": "d97f02f01bdd7e973b43afdd56d0aff0ed90ba6b1748b2639eb1817c015010a9",
-      "descargado": "2026-12-31T03:46:29+00:00"
+      "descargado": "2026-12-31T04:16:02+00:00"
     },
     "sunat_anuario/2021/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1508,7 +1508,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2021/cdro_33.xlsx",
       "bytes": 70280,
       "sha256": "1493e6ac458b453d4341528aea924b2671633ed376b6ca3d74969a5678dab17f",
-      "descargado": "2026-12-31T03:46:32+00:00"
+      "descargado": "2026-12-31T04:16:13+00:00"
     },
     "sunat_anuario/2021/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1518,7 +1518,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2021/cdro_34.xlsx",
       "bytes": 27985,
       "sha256": "9cf49f531ff4cc66c4aa7081a1d0d3db1db6b427ecab89c9b03fc6fb393eb488",
-      "descargado": "2026-12-31T03:46:33+00:00"
+      "descargado": "2026-12-31T04:16:14+00:00"
     },
     "sunat_anuario/2022/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1528,7 +1528,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2022/cdro_33.xlsx",
       "bytes": 70351,
       "sha256": "3c87e02642d5aa9800f9ee24e963eff0673594831d985222cc48a558e8c0dd8e",
-      "descargado": "2026-12-31T03:46:36+00:00"
+      "descargado": "2026-12-31T04:16:25+00:00"
     },
     "sunat_anuario/2022/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1538,7 +1538,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2022/cdro_34.xlsx",
       "bytes": 27685,
       "sha256": "71ffb4ecaf5e57346faf85c68c3f48c9982c9f3054860859b896b88ec76b5ae5",
-      "descargado": "2026-12-31T03:46:38+00:00"
+      "descargado": "2026-12-31T04:16:26+00:00"
     },
     "sunat_anuario/2023/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1548,7 +1548,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2023/cdro_33.xlsx",
       "bytes": 68567,
       "sha256": "b4fa0cb8229bab21091f313c3d48e93550478bcc102731ad0fbf5afa41f41a85",
-      "descargado": "2026-12-31T03:46:40+00:00"
+      "descargado": "2026-12-31T04:16:36+00:00"
     },
     "sunat_anuario/2023/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1558,7 +1558,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2023/cdro_34.xlsx",
       "bytes": 27558,
       "sha256": "0f1973a45d6b835426fb9adfacf8478a9a3f792584b35deb2354ef90ed660b5c",
-      "descargado": "2026-12-31T03:46:41+00:00"
+      "descargado": "2026-12-31T04:16:37+00:00"
     },
     "sunat_anuario/2024/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1568,7 +1568,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2024/cdro_33.xlsx",
       "bytes": 70310,
       "sha256": "d46f8bcec201f7d1bebee0480c587f4b0bfcfd0386af949264d8cb3877f5838a",
-      "descargado": "2026-12-31T03:46:43+00:00"
+      "descargado": "2026-12-31T04:16:48+00:00"
     },
     "sunat_anuario/2024/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1578,7 +1578,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2024/cdro_34.xlsx",
       "bytes": 28282,
       "sha256": "6dbae1dcd8cfecfc9e01d1e8b2b27556c752452ac6e7e09d6f4c3159e5d9faff",
-      "descargado": "2026-12-31T03:46:45+00:00"
+      "descargado": "2026-12-31T04:16:49+00:00"
     },
     "sunat_anuario/2025/aduanas.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1588,7 +1588,7 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2025/cdro_33.xlsx",
       "bytes": 69769,
       "sha256": "dd9be9c17e86cd7d82fca27ea04ae9130126c213822e977f752e8c897ec9a458",
-      "descargado": "2026-12-31T03:46:47+00:00"
+      "descargado": "2026-12-31T04:17:00+00:00"
     },
     "sunat_anuario/2025/productos_aduana.xlsx": {
       "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
@@ -1598,8 +1598,22 @@
       "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2025/cdro_34.xlsx",
       "bytes": 28684,
       "sha256": "4b3348409130f39b8b42098bc090f2fcd63055cab22426852312334948e1bf52",
-      "descargado": "2026-12-31T03:46:48+00:00"
+      "descargado": "2026-12-31T04:17:01+00:00"
+    },
+    "sunat_mensual/cdro_G7.xlsx": {
+      "fuente": "SUNAT, cuadro G7",
+      "url": "https://www.sunat.gob.pe/estadisticasestudios/nota_tributaria/cdro_G7.xlsx",
+      "bytes": 1917085,
+      "sha256": "e10e4fb4d64d07be9b4bbd742cab7551f779ee2eab77e65fc994230b58ccea34",
+      "descargado": "2026-12-31T04:17:05+00:00"
+    },
+    "sunat_mensual/cdro_G9.xlsx": {
+      "fuente": "SUNAT, cuadro G9",
+      "url": "https://www.sunat.gob.pe/estadisticasestudios/nota_tributaria/cdro_G9.xlsx",
+      "bytes": 6924324,
+      "sha256": "bf861c7b1db0136e3ad0f9f1610e9f3a5cbd7508f180af6eab5adbbc7a0d6001",
+      "descargado": "2026-12-31T04:17:14+00:00"
     }
   },
-  "actualizado": "2026-12-31T03:46:49+00:00"
+  "actualizado": "2026-12-31T04:17:14+00:00"
 }
