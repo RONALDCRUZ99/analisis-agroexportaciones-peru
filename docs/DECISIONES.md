@@ -40,3 +40,11 @@ agrega otra que la corrige.
 - **Personas naturales:** SUNAT ya publica «Ley 29733 Protección de datos personales» en lugar del nombre: código
   `PN`, fuera de los rankings.
 - **Verificación:** 99,85 % de consistencia entre ediciones (Q04). Detalle en [EMPRESAS.md](EMPRESAS.md).
+
+## D-007 · Productos por cultivo y presentación (2026-12-30)
+
+- **Decisión:** cada subpartida se clasifica por prefijo del Sistema Armonizado (el más largo gana) en un
+  **cultivo** (uva, arándano, palta, mango…) y una **presentación** (fresco, congelado, conserva…). Así el mango
+  fresco, congelado y en conserva suman al cultivo «Mango». Lo no listado cae en «Otros agro (cap. XX)».
+- **Alcance agro:** capítulos 01–24 sin pesca ni derivados (03, 1604, 1605, 2301) ni algas. Validación: cubre
+  entre el 96,2 % y el 99,9 % del total agropecuario no tradicional que publica SUNAT (2010–2025).

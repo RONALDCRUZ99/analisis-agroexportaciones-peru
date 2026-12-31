@@ -87,3 +87,21 @@ def test_grupos_encadena_equivalencias():
     g.unir("VIRU", "VIRU GROUP PERU")
     assert g.raiz("SOCIEDAD AGRICOLA VIRU") == g.raiz("VIRU GROUP PERU")
     assert g.raiz("CAMPOSOL") != g.raiz("VIRU")
+
+
+# --- Productos (D-007) ----------------------------------------------------------------------------------
+@pytest.mark.parametrize("codigo, cultivo, presentacion", [
+    ("0804502000", "Mango", "Fresco"),
+    ("0811909100", "Mango", "Congelado"),             # el prefijo más largo gana sobre «0811»
+    ("2008993000", "Mango", "Conserva y preparado"),
+    ("0806200000", "Uva", "Seco"),                    # pasas
+    ("2009892000", "Maracuyá", "Jugo"),
+])
+def test_clasificar_por_cultivo_y_presentacion(codigo, cultivo, presentacion):
+    from etl.productos import clasificar
+    assert clasificar(codigo) == (cultivo, presentacion)
+
+
+def test_alcance_agro_excluye_pesca():
+    from etl.productos import es_agro
+    assert es_agro("0806100000") and not es_agro("0307430000") and not es_agro("2301201100")
