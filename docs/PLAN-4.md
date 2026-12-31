@@ -10,6 +10,6 @@
 | 4.2 | [METODOLOGIA.md](METODOLOGIA.md): fuentes, ETL, calidad, modelo, medidas, diseño y límites | ✅ |
 | 4.3 | Tablero web estático (Next.js, [`web/`](../web/README.md)) con las 5 páginas del Power BI + fichas + metodología, leyendo la capa oro | ✅ |
 | 4.4 | Prueba de paridad (`web/scripts/paridad.ts`): 132 comprobaciones contra un cálculo independiente sobre los CSV y las cifras de control; corre en cada compilación | ✅ |
-| 4.4b | Despliegue en Vercel (pendiente de confirmación del usuario) | |
+| 4.4b | Despliegue en Vercel: https://analisis-agroexportaciones-peru-mgy.vercel.app | ✅ |
 | 4.5 | Versión en GitHub con el `.pbix`, el PDF exportado y las capturas (tras la revisión 3.11) | |
-| 4.6 | Caso en el portafolio (rcruzh.com), enlazado a los artículos de KPI y de la agroexportadora | |
+| 4.6 | Caso en el portafolio: https://www.rcruzh.com/proyectos/agroexportaciones-peru (enlaza los artículos de KPI y de la agroexportadora) | ✅ |

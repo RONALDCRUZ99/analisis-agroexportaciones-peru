@@ -3,6 +3,8 @@
 Analítica con datos públicos del comercio exterior agrario del Perú, con foco en Piura: qué productos crecen, a
 qué mercados vendemos, qué empresas lideran y cómo se mueven precios y campañas.
 
+**Tablero en línea:** https://analisis-agroexportaciones-peru-mgy.vercel.app · **Caso:** https://www.rcruzh.com/proyectos/agroexportaciones-peru
+
 **Estado:** ✅ [Plan 0](docs/PLAN-0.md) preguntas y fuentes · ✅ [Plan 1](docs/PLAN-1.md) ETL · ✅ [Plan 2](docs/PLAN-2.md) análisis → [hallazgos](docs/HALLAZGOS.md) · 🔄 [Plan 3](docs/PLAN-3.md) Power BI (5 páginas; ranking por cultivo con fuentes secundarias, D-010) ([guía](docs/POWERBI.md)) · 🔄 [Plan 4](docs/PLAN-4.md) publicación web y documentación · decisiones en [docs/DECISIONES.md](docs/DECISIONES.md)
 
 ## Documentación
