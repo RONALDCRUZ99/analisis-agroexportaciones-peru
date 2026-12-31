@@ -129,6 +129,11 @@ una de ellas en una edición; y un posible puente falso entre dos cooperativas c
 
 if __name__ == "__main__":
     res = evaluar()
+    anterior = PUBLIC / "calidad.json"
+    if anterior.exists():
+        previo = json.loads(anterior.read_text(encoding="utf-8"))
+        if previo.get("reglas") == res["reglas"]:
+            res["generado"] = previo["generado"]  # mismos resultados: no generar un cambio solo por la fecha
     (PUBLIC / "calidad.json").write_text(json.dumps(res, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (RAIZ / "docs" / "CALIDAD.md").write_text(informe(res), encoding="utf-8")
     for k, v in res["reglas"].items():
