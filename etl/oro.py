@@ -78,8 +78,8 @@ def construir() -> dict[str, int]:
                    WHERE NOT EXISTS (SELECT 1 FROM d_empresa WHERE id_empresa = 'RESTO')""")
     con.execute("CREATE TABLE d_pais AS SELECT DISTINCT pais FROM mapa_pais ORDER BY 1")
     con.execute("""CREATE TABLE d_aduana AS
-        SELECT DISTINCT aduana, aduana = 'PAITA' es_paita FROM (SELECT aduana FROM h_aduana UNION SELECT aduana FROM h_producto_aduana)
-        ORDER BY 1""")
+        SELECT DISTINCT aduana, aduana = 'PAITA' es_paita
+        FROM (SELECT aduana FROM h_aduana UNION SELECT aduana FROM h_producto_aduana) ORDER BY 1""")
     # Orden del filtro: los 4 principales primero; luego secundarios por valor del último año (mayor primero).
     con.execute(f"""CREATE TABLE d_cultivo AS
         WITH v AS (SELECT p.cultivo, sum(h.valor_fob) FILTER (h.anio = (SELECT max(anio) FROM h_producto)) ultimo
