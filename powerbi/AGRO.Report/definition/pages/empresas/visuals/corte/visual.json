@@ -130,7 +130,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'📅 Datos anuales hasta'"
+                  "Value": "'Datos anuales hasta'"
                 }
               }
             },

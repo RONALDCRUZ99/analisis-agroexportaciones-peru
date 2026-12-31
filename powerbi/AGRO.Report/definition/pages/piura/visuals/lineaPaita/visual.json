@@ -180,7 +180,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'📊 Cultivos exportados por Paita (millones US$)'"
+                  "Value": "'Cultivos exportados por Paita (millones US$)'"
                 }
               }
             },

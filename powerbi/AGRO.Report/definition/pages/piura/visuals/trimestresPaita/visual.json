@@ -179,7 +179,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'🗓️ Paita por trimestre del año elegido (millones US$, todo)'"
+                  "Value": "'Paita por trimestre del año elegido (millones US$, todo)'"
                 }
               }
             },

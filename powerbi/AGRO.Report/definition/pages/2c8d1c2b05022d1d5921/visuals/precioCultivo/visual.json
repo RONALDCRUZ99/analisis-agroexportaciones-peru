@@ -179,7 +179,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'🏷️ Precio por kilo (US$/kg) · años cerrados'"
+                  "Value": "'Precio por kilo (US$/kg) · años cerrados'"
                 }
               }
             },

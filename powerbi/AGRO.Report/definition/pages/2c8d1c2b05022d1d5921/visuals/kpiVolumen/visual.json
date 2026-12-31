@@ -130,7 +130,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'⚖️ Volumen'"
+                  "Value": "'Volumen'"
                 }
               }
             },

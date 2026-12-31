@@ -130,7 +130,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'🏷️ Precio promedio'"
+                  "Value": "'Precio promedio'"
                 }
               }
             },

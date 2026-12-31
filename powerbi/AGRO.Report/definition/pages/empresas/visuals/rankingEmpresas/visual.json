@@ -179,7 +179,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'🏆 Las 10 mayores del año (millones US$)'"
+                  "Value": "'Las 10 mayores del año (millones US$)'"
                 }
               }
             },

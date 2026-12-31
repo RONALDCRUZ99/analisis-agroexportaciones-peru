@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "cabecera",
   "position": {
-    "x": 20,
+    "x": 116,
     "y": 16,
     "z": 1,
-    "width": 1460,
+    "width": 1364,
     "height": 96,
     "tabOrder": 1
   },
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "🌱  Agroexportaciones del Perú",
+                    "value": "Agroexportaciones del Perú",
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontSize": "26pt",
@@ -82,7 +82,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             }

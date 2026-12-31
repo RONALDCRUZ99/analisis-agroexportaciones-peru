@@ -55,6 +55,91 @@
           "name": "AgroPeru.json",
           "path": "AgroPeru.json",
           "type": "CustomTheme"
+        },
+        {
+          "name": "icono-balanza-6d4c41.svg",
+          "path": "icono-balanza-6d4c41.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-barco-1b5e20.svg",
+          "path": "icono-barco-1b5e20.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-campana-6d4c41.svg",
+          "path": "icono-campana-6d4c41.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-destino-b07d00.svg",
+          "path": "icono-destino-b07d00.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-empresa-ffffff-solo.svg",
+          "path": "icono-empresa-ffffff-solo.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-etiqueta-b07d00.svg",
+          "path": "icono-etiqueta-b07d00.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-globo-00838f.svg",
+          "path": "icono-globo-00838f.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-globo-ffffff-solo.svg",
+          "path": "icono-globo-ffffff-solo.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-hoja-ffffff-solo.svg",
+          "path": "icono-hoja-ffffff-solo.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-medalla-b07d00.svg",
+          "path": "icono-medalla-b07d00.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-monedas-1b5e20.svg",
+          "path": "icono-monedas-1b5e20.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-objetivo-2e7d32.svg",
+          "path": "icono-objetivo-2e7d32.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-puerto-00838f.svg",
+          "path": "icono-puerto-00838f.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-puerto-ffffff-solo.svg",
+          "path": "icono-puerto-ffffff-solo.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-registro-1b5e20.svg",
+          "path": "icono-registro-1b5e20.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-tendencia-2e7d32.svg",
+          "path": "icono-tendencia-2e7d32.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-uva-6a1b9a.svg",
+          "path": "icono-uva-6a1b9a.svg",
+          "type": "Image"
         }
       ]
     }

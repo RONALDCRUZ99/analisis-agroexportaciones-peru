@@ -180,7 +180,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'📊 Evolución anual por cultivo (millones US$)'"
+                  "Value": "'Evolución anual por cultivo (millones US$)'"
                 }
               }
             },

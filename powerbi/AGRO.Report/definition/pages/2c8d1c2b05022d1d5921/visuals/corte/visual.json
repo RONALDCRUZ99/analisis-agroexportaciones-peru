@@ -130,7 +130,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'📅 Datos SUNAT hasta'"
+                  "Value": "'Datos SUNAT hasta'"
                 }
               }
             },

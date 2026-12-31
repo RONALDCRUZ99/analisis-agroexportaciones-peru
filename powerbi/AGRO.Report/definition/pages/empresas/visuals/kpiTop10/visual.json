@@ -130,7 +130,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'🎯 Peso de las 10 mayores'"
+                  "Value": "'Peso de las 10 mayores'"
                 }
               }
             },

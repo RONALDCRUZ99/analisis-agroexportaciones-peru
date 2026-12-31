@@ -162,7 +162,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'📉 Peso de las 10 mayores en el agro (concentración)'"
+                  "Value": "'Peso de las 10 mayores en el agro (concentración)'"
                 }
               }
             },

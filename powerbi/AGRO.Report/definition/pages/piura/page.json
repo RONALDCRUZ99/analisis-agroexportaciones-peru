@@ -10,6 +10,11 @@
       "source": "filtroAnio",
       "target": "lineaPaita",
       "type": "NoFilter"
+    },
+    {
+      "source": "filtroAnio",
+      "target": "pesoPaita",
+      "type": "NoFilter"
     }
   ]
 }

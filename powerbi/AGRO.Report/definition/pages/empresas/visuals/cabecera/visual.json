@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "cabecera",
   "position": {
-    "x": 20,
+    "x": 116,
     "y": 16,
     "z": 1,
-    "width": 1460,
+    "width": 1364,
     "height": 96,
     "tabOrder": 1
   },
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "🏢  Empresas agroexportadoras",
+                    "value": "Empresas agroexportadoras",
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontSize": "26pt",
@@ -31,7 +31,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Ranking del sector agropecuario no tradicional · SUNAT, anuario",
+                    "value": "Ranking agropecuario no tradicional · SUNAT, anuario · SUNAT no publica qué cultivo exporta cada empresa",
                     "textStyle": {
                       "fontSize": "12pt",
                       "color": "#E8F5E9"
@@ -82,7 +82,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             }

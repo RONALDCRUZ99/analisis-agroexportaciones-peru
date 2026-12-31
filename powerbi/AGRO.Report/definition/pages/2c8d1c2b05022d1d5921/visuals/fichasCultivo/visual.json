@@ -146,7 +146,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'🧺 Fichas del periodo elegido'"
+                  "Value": "'Fichas del periodo elegido'"
                 }
               }
             },

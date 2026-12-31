@@ -130,7 +130,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'🌐 Países de destino'"
+                  "Value": "'Países de destino'"
                 }
               }
             },

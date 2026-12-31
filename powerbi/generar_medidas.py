@@ -13,11 +13,10 @@ from __future__ import annotations
 import uuid
 from pathlib import Path
 
+from iconos import DE_CULTIVO, glifo
+
 DESTINO = Path(__file__).parent / "AGRO.SemanticModel" / "definition" / "tables" / "_Medidas.tmdl"
-ICONOS = {"Uva": "🍇", "Arándano": "🫐", "Palta": "🥑", "Mango": "🥭", "Cacao": "🍫", "Café": "☕", "Banano": "🍌",
-          "Espárrago": "🌱", "Limón": "🍋", "Mandarina": "🍊", "Naranja": "🍊", "Fresa": "🍓", "Quinua": "🌾",
-          "Alcachofa": "🥬", "Cebolla": "🧅", "Ajo": "🧄", "Páprika y pimiento": "🌶", "Maíz": "🌽",
-          "Papaya y melón": "🍈", "Castaña": "🌰"}
+ICONOS = {c: glifo(n) for c, n in DE_CULTIVO.items()}  # trazos de iconos.py (estilo rcruzh.com)
 COLORES = {"Uva": "#6A1B9A", "Arándano": "#283593", "Palta": "#558B2F", "Mango": "#D99A00", "Cacao": "#5D4037",
            "Café": "#6D4C41", "Banano": "#C79100"}
 
@@ -70,7 +69,7 @@ RETURN
 RETURN
     IF ( ISBLANK ( v ), BLANK (), IF ( v >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( v ), "0.0%" ) )""", None, "3 Formato", False),
     ("SVG Cultivo", f"""VAR cultivo = SELECTEDVALUE ( d_cultivo[cultivo] )
-VAR icono = {_switch("cultivo", ICONOS, "🌿")}
+VAR icono = {_switch("cultivo", ICONOS, glifo("hoja"))}
 VAR color = {_switch("cultivo", COLORES, "#2E7D32")}
 VAR fob = [Exportación millones US$]
 VAR variacion = [Variación %]
@@ -80,9 +79,10 @@ VAR svg =
     "<svg xmlns='http://www.w3.org/2000/svg' width='440' height='84' viewBox='0 0 440 84'>"
         & "<rect x='1' y='1' width='438' height='82' rx='12' fill='#FFFFFF' stroke='#E8E4D8'/>"
         & "<rect x='1' y='1' width='9' height='82' rx='4' fill='" & color & "'/>"
-        & "<text x='22' y='56' font-size='34'>" & icono & "</text>"
-        & "<text x='76' y='36' font-family='Segoe UI' font-size='18' font-weight='700' fill='#1B3A1B'>" & cultivo & "</text>"
-        & "<text x='76' y='62' font-family='Segoe UI' font-size='13' fill='#5D6B4E'>" & precio & " · " & FORMAT ( [Participación %], "0.0%" ) & " del agro</text>"
+        & "<rect x='16' y='18' width='48' height='48' rx='12' fill='" & color & "' fill-opacity='0.12'/>"
+        & "<g transform='translate(22 24) scale(1.5)' fill='none' stroke='" & color & "' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'>" & icono & "</g>"
+        & "<text x='80' y='36' font-family='Segoe UI' font-size='18' font-weight='700' fill='#1B3A1B'>" & cultivo & "</text>"
+        & "<text x='80' y='62' font-family='Segoe UI' font-size='13' fill='#5D6B4E'>" & precio & " · " & FORMAT ( [Participación %], "0.0%" ) & " del agro</text>"
         & "<text x='424' y='38' text-anchor='end' font-family='Segoe UI' font-size='22' font-weight='700' fill='" & color & "'>" & FORMAT ( fob, "#,0.0" ) & " M</text>"
         & "<text x='424' y='62' text-anchor='end' font-family='Segoe UI' font-size='13' font-weight='600' fill='" & color_var & "'>" & IF ( ISBLANK ( variacion ), "", IF ( variacion >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( variacion ), "0.0%" ) ) & "</text>"
         & "</svg>"

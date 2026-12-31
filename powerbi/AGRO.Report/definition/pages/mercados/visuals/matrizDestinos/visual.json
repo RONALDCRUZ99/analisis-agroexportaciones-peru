@@ -6,7 +6,7 @@
     "y": 264,
     "z": 9,
     "width": 784,
-    "height": 600,
+    "height": 390,
     "tabOrder": 9
   },
   "visual": {
@@ -145,7 +145,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'🧮 Destino × cultivo (millones US$)'"
+                  "Value": "'Destino × cultivo (millones US$)'"
                 }
               }
             },

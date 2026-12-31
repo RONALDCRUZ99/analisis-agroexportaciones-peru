@@ -1,20 +1,20 @@
 table _Medidas
-	lineageTag: b8584f76-e420-4bfb-8f93-73fdd314ddce
+	lineageTag: 59b86733-0b7d-43bf-bd2b-06f28190e47e
 
 	measure 'Exportación US$' = SUM ( h_producto_mensual[valor_fob] )
 		formatString: #,0
 		displayFolder: 1 Valor
-		lineageTag: 35816e56-7d1c-41eb-8a8b-c2fa29bfca0d
+		lineageTag: db94b68b-0712-4661-a24f-bd2f6024b83d
 
 	measure 'Exportación millones US$' = DIVIDE ( [Exportación US$], 1e6 )
 		formatString: #,0.0
 		displayFolder: 1 Valor
-		lineageTag: 314eb66d-67c8-4cb8-95a1-9e206c48a461
+		lineageTag: bd5a9ad3-1e39-4aa6-a38e-0522b7a76183
 
 	measure 'Exportación mensual millones US$' = [Exportación millones US$]
 		formatString: #,0.0
 		displayFolder: 1 Valor
-		lineageTag: 3e9c9ca5-4fe5-4b2c-afae-f5fa32577994
+		lineageTag: d5ad21b9-5e99-44b0-806e-d1375b73ab2d
 
 	measure 'Último mes del año' =
 			VAR anio = MAX ( d_anio[anio] )
@@ -22,7 +22,7 @@ table _Medidas
 			    CALCULATE ( MAX ( h_producto_mensual[mes] ), ALL ( h_producto_mensual ), h_producto_mensual[anio] = anio )
 		formatString: 0
 		displayFolder: 1 Valor
-		lineageTag: 0edfa4b6-7a30-469b-becd-7d0047c3d9b7
+		lineageTag: fcd426d6-8022-4003-aa9e-ea746cdcca96
 
 	measure 'Periodo' =
 			VAR anio = MAX ( d_anio[anio] )
@@ -30,7 +30,7 @@ table _Medidas
 			RETURN
 			    IF ( ISBLANK ( mes ), BLANK (), IF ( mes = 12, "Año " & anio, "Ene–" & FORMAT ( DATE ( anio, mes, 1 ), "mmm" ) & " " & anio ) )
 		displayFolder: 1 Valor
-		lineageTag: 45e8c348-2739-4098-bb88-aa92d63d8d37
+		lineageTag: e5976e57-56ec-4f5b-a6ca-ddb7e5841e67
 
 	measure 'Exportación año anterior' =
 			VAR anio = MAX ( d_anio[anio] )
@@ -39,22 +39,22 @@ table _Medidas
 			    CALCULATE ( [Exportación US$], FILTER ( ALL ( d_anio ), d_anio[anio] = anio - 1 ), FILTER ( ALL ( d_mes ), d_mes[mes] <= mes ) )
 		formatString: #,0
 		displayFolder: 1 Valor
-		lineageTag: 45c8a1c3-9d27-4586-aa20-766dbbd6dca4
+		lineageTag: ecbd5d6e-6b06-4f24-af8a-8b0faa93a83e
 
 	measure 'Variación %' = DIVIDE ( [Exportación US$] - [Exportación año anterior], [Exportación año anterior] )
 		formatString: 0.0%
 		displayFolder: 1 Valor
-		lineageTag: 4abe5a63-a12d-4771-ad82-5152253b5b30
+		lineageTag: 6c689053-2caf-4c20-a98c-69cf96fba12e
 
 	measure 'Participación %' = DIVIDE ( [Exportación US$], CALCULATE ( [Exportación US$], ALL ( d_cultivo ), ALL ( d_producto ) ) )
 		formatString: 0.0%
 		displayFolder: 1 Valor
-		lineageTag: aa4d69a0-0117-4ce8-9441-674f160ee4c0
+		lineageTag: 2e61d9f4-f152-473e-b8ab-2abae4bc0703
 
 	measure 'Agro total BCRP millones US$' = SUM ( h_agro_mensual[valor_musd] )
 		formatString: #,0.0
 		displayFolder: 1 Valor
-		lineageTag: 093c8673-4cc2-4f7a-bcc7-1a20f1162813
+		lineageTag: 1630db10-bbeb-4cb5-99f6-a5b3ef8aa5e8
 
 	measure 'Último mes SUNAT' =
 			VAR anio = CALCULATE ( MAX ( h_producto_mensual[anio] ), ALL ( h_producto_mensual ) )
@@ -62,46 +62,46 @@ table _Medidas
 			RETURN
 			    FORMAT ( DATE ( anio, mes, 1 ), "mmmm yyyy" )
 		displayFolder: 1 Valor
-		lineageTag: ad19ea2d-18d0-443c-8327-b5343c14681e
+		lineageTag: 1db83495-aef5-4679-b901-1be616864e74
 
 	measure 'Peso toneladas' = DIVIDE ( SUM ( h_producto_peso[peso_kg] ), 1000 )
 		formatString: #,0
 		displayFolder: 2 Peso y precio
-		lineageTag: 3c14d146-a14a-4166-ad5d-f6131b3c5cd3
+		lineageTag: a7522254-4d56-42f4-b8d1-dccec6958b19
 
 	measure 'Precio US$/kg' = DIVIDE ( SUM ( h_producto_peso[valor_fob] ), SUM ( h_producto_peso[peso_kg] ) )
 		formatString: 0.00
 		displayFolder: 2 Peso y precio
-		lineageTag: 6d1edfed-96c8-4e36-9c43-368ffe0e5bca
+		lineageTag: a413f624-9afa-4973-9670-2540c084ba23
 
 	measure 'Volumen texto' =
 			VAR t = [Peso toneladas]
 			RETURN
 			    IF ( ISBLANK ( t ), "al cierre del año", FORMAT ( t / 1000, "#,0" ) & " mil t" )
 		displayFolder: 2 Peso y precio
-		lineageTag: be15463b-4f1d-462a-868f-3a0d2b50d0ad
+		lineageTag: 427d2055-0756-417b-aaa2-f498e6b9f2d1
 
 	measure 'Precio texto' =
 			VAR p = [Precio US$/kg]
 			RETURN
 			    IF ( ISBLANK ( p ), "al cierre del año", FORMAT ( p, "0.00" ) & " US$/kg" )
 		displayFolder: 2 Peso y precio
-		lineageTag: d7360dc4-6c3d-41d8-b84a-f81a7ae48407
+		lineageTag: 3c575a6c-8960-491f-8151-28f0e2d720c3
 
 	measure 'Color variación' = IF ( [Variación %] >= 0, "#2E7D32", "#C62828" )
 		displayFolder: 3 Formato
-		lineageTag: 690ce206-8736-473e-9fe8-c53f743c2604
+		lineageTag: 48c590d3-fed0-401f-8617-89feafe613ae
 
 	measure 'Variación texto' =
 			VAR v = [Variación %]
 			RETURN
 			    IF ( ISBLANK ( v ), BLANK (), IF ( v >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( v ), "0.0%" ) )
 		displayFolder: 3 Formato
-		lineageTag: 1a99ae76-1911-4bd1-b35c-0782428c0e18
+		lineageTag: 0aa338a5-2126-4c34-8959-a9277c23bb97
 
 	measure 'SVG Cultivo' =
 			VAR cultivo = SELECTEDVALUE ( d_cultivo[cultivo] )
-			VAR icono = SWITCH ( cultivo, "Uva", "🍇", "Arándano", "🫐", "Palta", "🥑", "Mango", "🥭", "Cacao", "🍫", "Café", "☕", "Banano", "🍌", "Espárrago", "🌱", "Limón", "🍋", "Mandarina", "🍊", "Naranja", "🍊", "Fresa", "🍓", "Quinua", "🌾", "Alcachofa", "🥬", "Cebolla", "🧅", "Ajo", "🧄", "Páprika y pimiento", "🌶", "Maíz", "🌽", "Papaya y melón", "🍈", "Castaña", "🌰", "🌿" )
+			VAR icono = SWITCH ( cultivo, "Uva", "<path d='M12 6.8V3M12 4.5c1.4-1.3 3.4-1.4 5-.3'/><circle cx='8' cy='9' r='1.9'/><circle cx='12' cy='9' r='1.9'/><circle cx='16' cy='9' r='1.9'/><circle cx='10' cy='12.8' r='1.9'/><circle cx='14' cy='12.8' r='1.9'/><circle cx='12' cy='16.6' r='1.9'/>", "Arándano", "<circle cx='12' cy='13.5' r='7'/><path d='M9 8.2 10 5.6l2 1.6 2-1.6 1 2.6'/><path d='M8.6 15.2a3.6 3.6 0 0 0 2.2 1.9'/>", "Palta", "<path d='M12 3c-2.6 0-4.1 3-5 6.5C6 13.3 5 14.8 5 16.6a7 7 0 0 0 14 0c0-1.8-1-3.3-2-7.1C16.1 6 14.6 3 12 3z'/><circle cx='12' cy='15.8' r='2.8'/>", "Mango", "<path d='M5.2 17.8C3.4 13.6 5.6 7.6 10.6 5.6c4.4-1.8 8.6.4 8.9 4.6.4 5.4-4.6 10.4-9.8 10.8-2.2.2-3.7-.9-4.5-3.2z'/><path d='M16.4 6.4c.2-1.6 1.4-2.8 3.2-3 .1 1.6-1.1 2.8-3.2 3'/>", "Cacao", "<path d='M12 2.5c3.4 2.5 5 6 5 9.5s-1.6 7-5 9.5c-3.4-2.5-5-6-5-9.5s1.6-7 5-9.5z'/><path d='M12 3v18M9.6 5.6c-.9 4-.9 8.8 0 12.8M14.4 5.6c.9 4 .9 8.8 0 12.8'/>", "Café", "<path d='M7.4 4.6c4-2.6 10 .4 11.6 5.4s-1 9.6-5 10.1S4.4 18 3.5 13.5 4.4 6.5 7.4 4.6z'/><path d='M7.6 5.2c2.6 3.4 1.6 6 4.1 8.6s5.1 3 5.6 6'/>", "Banano", "<path d='M4.5 6.5c.8 7.2 6.2 11.8 13.6 10.8 1.4-.2 2.4-.9 2.9-1.9-6 .4-11-3.1-13.6-9.4z'/><path d='M4.5 6.5 4 4.5M7.4 6c1.6 4.8 5.2 8 10.3 9'/>", "Limón", "<circle cx='12' cy='12' r='8.5'/><circle cx='12' cy='12' r='5.5'/><path d='M12 6.5v11M6.5 12h11M8.1 8.1l7.8 7.8M15.9 8.1l-7.8 7.8'/>", "Mandarina", "<circle cx='12' cy='12' r='8.5'/><circle cx='12' cy='12' r='5.5'/><path d='M12 6.5v11M6.5 12h11M8.1 8.1l7.8 7.8M15.9 8.1l-7.8 7.8'/>", "Naranja", "<circle cx='12' cy='12' r='8.5'/><circle cx='12' cy='12' r='5.5'/><path d='M12 6.5v11M6.5 12h11M8.1 8.1l7.8 7.8M15.9 8.1l-7.8 7.8'/>", "Espárrago", "<path d='M12 21V9M12 9c-1.6-1.4-1.6-4.6 0-6 1.6 1.4 1.6 4.6 0 6M9.6 12.5 12 14l2.4-1.5M9.8 16.5 12 18l2.2-1.5'/><path d='M7 21h10'/>", "<path d='M12 20v-8M12 12C12 8.5 9.5 6 5.5 6c0 3.5 2.5 6 6.5 6M12 10.5c0-3 2-5.5 6-5.5 0 3-2 5.5-6 5.5'/><path d='M5 20.5h14'/>" )
 			VAR color = SWITCH ( cultivo, "Uva", "#6A1B9A", "Arándano", "#283593", "Palta", "#558B2F", "Mango", "#D99A00", "Cacao", "#5D4037", "Café", "#6D4C41", "Banano", "#C79100", "#2E7D32" )
 			VAR fob = [Exportación millones US$]
 			VAR variacion = [Variación %]
@@ -111,42 +111,43 @@ table _Medidas
 			    "<svg xmlns='http://www.w3.org/2000/svg' width='440' height='84' viewBox='0 0 440 84'>"
 			        & "<rect x='1' y='1' width='438' height='82' rx='12' fill='#FFFFFF' stroke='#E8E4D8'/>"
 			        & "<rect x='1' y='1' width='9' height='82' rx='4' fill='" & color & "'/>"
-			        & "<text x='22' y='56' font-size='34'>" & icono & "</text>"
-			        & "<text x='76' y='36' font-family='Segoe UI' font-size='18' font-weight='700' fill='#1B3A1B'>" & cultivo & "</text>"
-			        & "<text x='76' y='62' font-family='Segoe UI' font-size='13' fill='#5D6B4E'>" & precio & " · " & FORMAT ( [Participación %], "0.0%" ) & " del agro</text>"
+			        & "<rect x='16' y='18' width='48' height='48' rx='12' fill='" & color & "' fill-opacity='0.12'/>"
+			        & "<g transform='translate(22 24) scale(1.5)' fill='none' stroke='" & color & "' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'>" & icono & "</g>"
+			        & "<text x='80' y='36' font-family='Segoe UI' font-size='18' font-weight='700' fill='#1B3A1B'>" & cultivo & "</text>"
+			        & "<text x='80' y='62' font-family='Segoe UI' font-size='13' fill='#5D6B4E'>" & precio & " · " & FORMAT ( [Participación %], "0.0%" ) & " del agro</text>"
 			        & "<text x='424' y='38' text-anchor='end' font-family='Segoe UI' font-size='22' font-weight='700' fill='" & color & "'>" & FORMAT ( fob, "#,0.0" ) & " M</text>"
 			        & "<text x='424' y='62' text-anchor='end' font-family='Segoe UI' font-size='13' font-weight='600' fill='" & color_var & "'>" & IF ( ISBLANK ( variacion ), "", IF ( variacion >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( variacion ), "0.0%" ) ) & "</text>"
 			        & "</svg>"
 			RETURN
 			    IF ( ISBLANK ( fob ), BLANK (), "data:image/svg+xml;utf8," & SUBSTITUTE ( SUBSTITUTE ( svg, "%", "%25" ), "#", "%23" ) )
 		displayFolder: 3 Formato
-		lineageTag: 7c7f3914-8bb3-4768-858b-a7cb9a3655c4
+		lineageTag: 9fcfc4e9-a5a3-4225-8f71-491373a8f8da
 		dataCategory: ImageUrl
 
 	measure 'Exportación empresa US$' = SUM ( h_empresa_agro[valor_fob] )
 		formatString: #,0
 		displayFolder: 4 Empresas
-		lineageTag: a5425364-6490-4feb-84f7-f9e1aaee13b4
+		lineageTag: 49c9bfd2-ef1d-40cc-a62e-5a116cdfe8e1
 
 	measure 'Exportación empresa millones US$' = DIVIDE ( [Exportación empresa US$], 1e6 )
 		formatString: #,0.0
 		displayFolder: 4 Empresas
-		lineageTag: 375521b7-9bf1-4ef3-a607-b9259e4ed837
+		lineageTag: e2c04d00-c588-43fb-aaa7-c9f64e4d1a56
 
 	measure 'Top 10 millones US$' = IF ( SELECTEDVALUE ( d_empresa[id_empresa] ) = "RESTO", BLANK (), [Exportación empresa millones US$] )
 		formatString: #,0.0
 		displayFolder: 4 Empresas
-		lineageTag: 702cd437-47ba-41d4-b2b9-54502bf719b5
+		lineageTag: 75226eee-1a59-4e52-9706-0f14ad2d65f0
 
 	measure 'Puesto' = MIN ( h_empresa_agro[rango] )
 		formatString: 0
 		displayFolder: 4 Empresas
-		lineageTag: f7042156-2f3d-4968-81cf-aff6c1d06d78
+		lineageTag: aa6547c7-56aa-45f8-8e92-4b4b9b1d5dd0
 
 	measure 'Participación empresa %' = DIVIDE ( [Exportación empresa US$], CALCULATE ( [Exportación empresa US$], ALL ( d_empresa ) ) )
 		formatString: 0.0%
 		displayFolder: 4 Empresas
-		lineageTag: d7a8a463-201a-4d04-91ab-387237893736
+		lineageTag: 880deed0-4a31-4627-96da-6f1bda92f1c0
 
 	measure 'Top 10 % del agro' =
 			DIVIDE (
@@ -155,56 +156,56 @@ table _Medidas
 			)
 		formatString: 0.0%
 		displayFolder: 4 Empresas
-		lineageTag: 0cd281b9-b430-4eeb-a81e-54ab1a42ac91
+		lineageTag: 22d34e12-99c1-4bb4-96ce-db89e3f76cb4
 
 	measure 'Líder del año' =
 			VAR lider = FILTER ( ALL ( d_empresa ), CALCULATE ( MIN ( h_empresa_agro[rango] ) ) = 1 )
 			RETURN
 			    MAXX ( lider, d_empresa[empresa] )
 		displayFolder: 4 Empresas
-		lineageTag: 10b43d6f-db86-4249-801b-ddf2b84342c4
+		lineageTag: 80e1a9a9-a7cf-4787-ba83-9ff1a0e64be5
 
 	measure 'Total agro empresas millones US$' = CALCULATE ( [Exportación empresa millones US$], ALL ( d_empresa ) )
 		formatString: #,0.0
 		displayFolder: 4 Empresas
-		lineageTag: a4883b5d-ead7-490a-b682-4f15e417850a
+		lineageTag: 7e5ca946-038f-4cc8-9209-f1bbf16968d1
 
 	measure 'Exportación empresa a destino millones US$' = DIVIDE ( SUM ( h_empresa_pais[valor_fob] ), 1e6 )
 		formatString: #,0.0
 		displayFolder: 4 Empresas
-		lineageTag: de728366-f9ea-4302-a8ee-899efc9586d6
+		lineageTag: bbeb8270-e495-4fdc-bd1e-1bf3c0defde0
 
 	measure 'Exportación a destino millones US$' = DIVIDE ( SUM ( h_producto_pais[valor_fob] ), 1e6 )
 		formatString: #,0.0
 		displayFolder: 5 Mercados
-		lineageTag: 96fb166c-e791-49a0-97b3-56a2f6d925d0
+		lineageTag: 99328342-0098-4fec-8938-87af7dc7b668
 
 	measure 'Participación destino %' = DIVIDE ( SUM ( h_producto_pais[valor_fob] ), CALCULATE ( SUM ( h_producto_pais[valor_fob] ), ALL ( d_pais ) ) )
 		formatString: 0.0%
 		displayFolder: 5 Mercados
-		lineageTag: 573eb58c-a25b-4ff8-b0d3-d28a1176c321
+		lineageTag: 2ddd8ca6-983d-495c-b1d0-d0b917037687
 
 	measure 'Países de destino' = CALCULATE ( DISTINCTCOUNT ( h_producto_pais[pais] ), h_producto_pais[valor_fob] > 0 )
 		formatString: 0
 		displayFolder: 5 Mercados
-		lineageTag: 687a4aa4-8faa-497a-8616-9a78b1ba2811
+		lineageTag: 05e92474-7097-43f3-b2f8-fa07987d50da
 
 	measure 'Principal destino' =
 			VAR top = TOPN ( 1, FILTER ( ALL ( d_pais ), [Exportación a destino millones US$] > 0 ), [Exportación a destino millones US$], DESC )
 			RETURN
 			    MAXX ( top, d_pais[pais] ) & " · " & FORMAT ( MAXX ( top, [Participación destino %] ), "0%" )
 		displayFolder: 5 Mercados
-		lineageTag: f047c382-01dd-4e57-b1f6-155038716214
+		lineageTag: 22bebeab-7229-498b-a71c-299307ff39d6
 
 	measure 'Paita total millones US$' = DIVIDE ( CALCULATE ( SUM ( h_aduana[valor_fob] ), d_aduana[aduana] = "PAITA", h_aduana[trimestre] = 0 ), 1e6 )
 		formatString: #,0.0
 		displayFolder: 6 Piura (Paita)
-		lineageTag: a478cb84-f254-4957-bd4d-7551bffb6903
+		lineageTag: ea2359b9-ffe9-4ebb-819c-e700d3232c1f
 
 	measure 'Paita trimestral millones US$' = DIVIDE ( CALCULATE ( SUM ( h_aduana[valor_fob] ), d_aduana[aduana] = "PAITA", h_aduana[trimestre] > 0 ), 1e6 )
 		formatString: #,0.0
 		displayFolder: 6 Piura (Paita)
-		lineageTag: 79c9754c-f9c8-4cce-b7d7-fd87b87a4640
+		lineageTag: ecb3369e-9eb7-4f38-b096-072cfdfdcb05
 
 	measure 'Peso de Paita en el Perú %' =
 			DIVIDE (
@@ -213,17 +214,17 @@ table _Medidas
 			)
 		formatString: 0.0%
 		displayFolder: 6 Piura (Paita)
-		lineageTag: 6890d153-5cef-4206-b258-6bfc428e9602
+		lineageTag: 51c75abf-89f0-4ede-8037-453a23d0da27
 
 	measure 'Paita agro millones US$' = DIVIDE ( CALCULATE ( SUM ( h_producto_aduana[valor_fob] ), d_aduana[aduana] = "PAITA" ), 1e6 )
 		formatString: #,0.0
 		displayFolder: 6 Piura (Paita)
-		lineageTag: f7d40fe3-de39-4246-8de5-5b8f1ec0a5e7
+		lineageTag: daac60a9-6e74-4271-948c-c32ed1af600a
 
 	column Medidas
 		dataType: string
 		isHidden
-		lineageTag: 0897a915-9fc8-4bac-b0b4-e850c5341dce
+		lineageTag: d8ea9b06-7ee6-4788-9793-0a65c0064a50
 		summarizeBy: none
 		isNameInferred
 		sourceColumn: [Medidas]

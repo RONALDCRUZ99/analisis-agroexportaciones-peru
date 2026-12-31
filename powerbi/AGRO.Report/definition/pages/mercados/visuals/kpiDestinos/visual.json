@@ -130,7 +130,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'🚢 Exportado a los destinos (millones US$)'"
+                  "Value": "'Exportado a los destinos (millones US$)'"
                 }
               }
             },
