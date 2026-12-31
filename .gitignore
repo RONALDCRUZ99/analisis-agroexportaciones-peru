@@ -1,0 +1,21 @@
+# Datos crudos (descargas tal cual llegan): fuera del repositorio, se regeneran con el ETL
+data/raw/
+data/interim/
+*.csv.gz
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+# Node / web
+node_modules/
+.next/
+.vercel/
+# Secretos
+.env
+.env.*
+!.env.example
+# Power BI: archivos temporales y de caché
+*.pbix.bak
+.pbi/cache/
