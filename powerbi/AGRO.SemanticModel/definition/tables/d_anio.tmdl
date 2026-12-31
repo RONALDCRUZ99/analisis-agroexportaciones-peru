@@ -1,0 +1,17 @@
+table d_anio
+	lineageTag: 71da3a30-49c8-4829-a8d8-e2f843268dc8
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: e0630bef-1c7f-49f4-bfa7-27667054256a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [anio]
+
+		annotation SummarizationSetBy = User
+
+	partition d_anio = calculated
+		mode: import
+		source = SELECTCOLUMNS ( GENERATESERIES ( 2005, YEAR ( TODAY () ), 1 ), "anio", [Value] )
+

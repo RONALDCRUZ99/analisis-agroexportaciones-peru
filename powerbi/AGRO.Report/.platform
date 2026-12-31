@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "AGRO"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3324e359-445c-4454-826b-7e7daaf47aca"
+  }
+}

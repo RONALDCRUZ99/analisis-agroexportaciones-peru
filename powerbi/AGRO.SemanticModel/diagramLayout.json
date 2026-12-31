@@ -1,0 +1,87 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 337.20951955991882,
+            "y": 429.42891856397955
+          },
+          "nodeIndex": "d_cultivo",
+          "nodeLineageTag": "8abc24c4-2fe5-4afb-b2a3-0b0ed94b09dc",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 337.05668510948942,
+            "y": 177.81563191558757
+          },
+          "nodeIndex": "d_producto",
+          "nodeLineageTag": "4b250a9c-8bb2-40ad-b3da-088ba4aa359f",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 571.20951955991882,
+            "y": 227.71445928198978
+          },
+          "nodeIndex": "h_agro_mensual",
+          "nodeLineageTag": "a1b08fbe-821c-4117-b90e-75874e1db2be",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 199.01051375913011
+          },
+          "nodeIndex": "h_producto_mensual",
+          "nodeLineageTag": "5f7a7cc8-2d50-4b60-b03a-1732cce71e6f",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 337.16866444818936,
+            "y": -50
+          },
+          "nodeIndex": "h_producto_peso",
+          "nodeLineageTag": "427cd09a-e027-4e31-801a-956c78942450",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}

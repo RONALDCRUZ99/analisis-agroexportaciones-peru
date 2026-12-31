@@ -19,3 +19,8 @@ node_modules/
 # Power BI: archivos temporales y de caché
 *.pbix.bak
 .pbi/cache/
+
+# Power BI: el proyecto (.pbip, texto) va a git; el .pbix binario y las cachés locales no
+*.pbix
+**/.pbi/cache.abf
+**/.pbi/localSettings.json

@@ -1,0 +1,52 @@
+table h_producto_peso
+	lineageTag: 427cd09a-e027-4e31-801a-956c78942450
+
+	column anio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 680487b3-6558-4286-8f2d-1cd8c4cb6f39
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column codigo
+		dataType: string
+		isHidden
+		lineageTag: 8b06f43b-01ae-4f38-93ad-6242e4e408d5
+		summarizeBy: none
+		sourceColumn: codigo
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_fob
+		dataType: double
+		lineageTag: a131c2a5-6273-431d-b966-58b32fd22c5b
+		summarizeBy: sum
+		sourceColumn: valor_fob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column peso_kg
+		dataType: double
+		lineageTag: fce476ae-1b2e-4c3b-970f-0a59fc55b28e
+		summarizeBy: sum
+		sourceColumn: peso_kg
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition h_producto_peso = m
+		mode: import
+		source =
+				// h_producto_peso
+				fnCargar("h_producto_peso", {{"anio", Int64.Type}, {"codigo", type text}, {"valor_fob", type number}, {"peso_kg", type number}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

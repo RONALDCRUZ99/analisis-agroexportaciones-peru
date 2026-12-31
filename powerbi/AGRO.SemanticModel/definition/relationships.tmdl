@@ -1,0 +1,31 @@
+relationship AutoDetected_0660a05f-713d-4492-9ba7-d30ea12938e1
+	fromColumn: d_producto.cultivo
+	toColumn: d_cultivo.cultivo
+
+relationship AutoDetected_7fc3ec31-35ce-4b0f-a600-bb30224f64fb
+	fromColumn: h_producto_mensual.codigo
+	toColumn: d_producto.codigo
+
+relationship AutoDetected_d256829f-a297-4386-a67f-1252f67ac1b5
+	fromColumn: h_producto_peso.codigo
+	toColumn: d_producto.codigo
+
+relationship ea4ba9f9-9b4c-4529-b513-202537f8fc0a
+	fromColumn: h_producto_mensual.anio
+	toColumn: d_anio.anio
+
+relationship c06676f6-f9ac-435b-9ae3-aaffe84877e7
+	fromColumn: h_producto_peso.anio
+	toColumn: d_anio.anio
+
+relationship 1f2328bd-3dbc-4b62-ab67-eed5f4e284c2
+	fromColumn: h_agro_mensual.anio
+	toColumn: d_anio.anio
+
+relationship baf924a1-10a3-4999-ac7d-0387b738ac8f
+	fromColumn: h_producto_mensual.mes
+	toColumn: d_mes.mes
+
+relationship 2e7bedb5-825f-4d97-9595-de0bfad0e041
+	fromColumn: h_agro_mensual.mes
+	toColumn: d_mes.mes

@@ -1,0 +1,52 @@
+table h_producto_mensual
+	lineageTag: 5f7a7cc8-2d50-4b60-b03a-1732cce71e6f
+
+	column anio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b1678a3e-0b0c-4b6c-a6e1-546cff652c0f
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column mes
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 97ca2c95-6633-4a9b-a3a4-799ce9ec1c9a
+		summarizeBy: none
+		sourceColumn: mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column codigo
+		dataType: string
+		isHidden
+		lineageTag: f2787815-b6c6-4ef1-a390-35d2c1d071f7
+		summarizeBy: none
+		sourceColumn: codigo
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_fob
+		dataType: double
+		lineageTag: 3c20ee20-f3bf-413f-8d71-53590ae12816
+		summarizeBy: sum
+		sourceColumn: valor_fob
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition h_producto_mensual = m
+		mode: import
+		source =
+				// h_producto_mensual
+				fnCargar("h_producto_mensual", {{"anio", Int64.Type}, {"mes", Int64.Type}, {"codigo", type text}, {"valor_fob", type number}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

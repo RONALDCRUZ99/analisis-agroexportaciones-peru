@@ -1,0 +1,140 @@
+table _Medidas
+	lineageTag: e95407f8-5520-4e36-ac57-62c481f2411b
+
+	measure 'Exportación US$' = SUM ( h_producto_peso[valor_fob] )
+		formatString: #,0
+		displayFolder: Anual
+		lineageTag: f36e3c71-43aa-46c0-a8b1-5828d97574ff
+
+	measure 'Exportación millones US$' = DIVIDE ( [Exportación US$], 1e6 )
+		formatString: #,0.0
+		displayFolder: Anual
+		lineageTag: 4058483e-7c0d-4534-aef7-4d2c114c2575
+
+	measure 'Peso toneladas' = DIVIDE ( SUM ( h_producto_peso[peso_kg] ), 1000 )
+		formatString: #,0
+		displayFolder: Anual
+		lineageTag: e2aedc9e-8ecb-4e7b-b619-87059b9eccaa
+
+	measure 'Precio US$/kg' = DIVIDE ( SUM ( h_producto_peso[valor_fob] ), SUM ( h_producto_peso[peso_kg] ) )
+		formatString: 0.00
+		displayFolder: Anual
+		lineageTag: 1e0046ac-7d51-4605-8cde-7e5575a38835
+
+	measure 'Exportación año anterior' =
+			VAR anio_actual = MAX ( d_anio[anio] )
+			RETURN
+			    CALCULATE ( [Exportación US$], FILTER ( ALL ( d_anio ), d_anio[anio] = anio_actual - 1 ) )
+		formatString: #,0
+		displayFolder: Anual
+		lineageTag: 500e90c4-e6be-431d-abaf-918a46163968
+
+	measure 'Variación %' = DIVIDE ( [Exportación US$] - [Exportación año anterior], [Exportación año anterior] )
+		formatString: 0.0%
+		displayFolder: Anual
+		lineageTag: 643efc1d-2a02-4edb-b567-66816fbfe5d8
+
+	measure 'Participación %' = DIVIDE ( [Exportación US$], CALCULATE ( [Exportación US$], ALL ( d_cultivo ), ALL ( d_producto ) ) )
+		formatString: 0.0%
+		displayFolder: Anual
+		lineageTag: 320ad487-1275-46b7-9f4f-6a5df13eb7ec
+
+	measure 'Exportación mensual US$' = SUM ( h_producto_mensual[valor_fob] )
+		formatString: #,0
+		displayFolder: Mensual
+		lineageTag: 7c134188-9584-48ee-8971-1dbb57e61a82
+
+	measure 'Exportación mensual millones US$' = DIVIDE ( [Exportación mensual US$], 1e6 )
+		formatString: #,0.0
+		displayFolder: Mensual
+		lineageTag: 76c4ba0a-4cd3-4a88-ac1f-a45ff023c42a
+
+	measure 'Agro total BCRP millones US$' = SUM ( h_agro_mensual[valor_musd] )
+		formatString: #,0.0
+		displayFolder: Mensual
+		lineageTag: bf5d1e2c-df85-4f97-b154-4d52e9e2896f
+
+	measure 'Último mes SUNAT' =
+			VAR ultimo_anio = CALCULATE ( MAX ( h_producto_mensual[anio] ), ALL ( h_producto_mensual ) )
+			VAR ultimo_mes = CALCULATE ( MAX ( h_producto_mensual[mes] ), ALL ( h_producto_mensual ), h_producto_mensual[anio] = ultimo_anio )
+			RETURN
+			    FORMAT ( DATE ( ultimo_anio, ultimo_mes, 1 ), "mmmm yyyy" )
+		displayFolder: Textos
+		lineageTag: 866cd622-7e6c-4d9f-bdf7-52e4332740d8
+
+	measure 'HTML Cabecera' =
+			VAR anio = MAX ( d_anio[anio] )
+			RETURN
+			    "<div style='font-family:Segoe UI,sans-serif;background:linear-gradient(120deg,#1B5E20,#2E7D32 55%,#7CB342);color:#fff;border-radius:16px;padding:18px 26px;display:flex;align-items:center;gap:18px'>"
+			        & "<div style='font-size:42px;line-height:1'>🌱</div>"
+			        & "<div style='flex:1'><div style='font-size:26px;font-weight:700;letter-spacing:.3px'>Agroexportaciones del Perú</div>"
+			        & "<div style='font-size:14px;opacity:.9'>Foco Piura · fuentes públicas: SUNAT y BCRP · año " & anio & "</div></div>"
+			        & "<div style='background:rgba(255,255,255,.16);border-radius:999px;padding:8px 16px;font-size:13px'>📅 Datos SUNAT hasta <b>" & [Último mes SUNAT] & "</b></div>"
+			        & "</div>"
+		displayFolder: HTML
+		lineageTag: bdcbe4fc-9f61-4246-a804-c6276c932e55
+
+	measure 'HTML KPIs' =
+			VAR anio = MAX ( d_anio[anio] )
+			VAR fob = [Exportación millones US$]
+			VAR variacion = [Variación %]
+			VAR toneladas = [Peso toneladas]
+			VAR precio = [Precio US$/kg]
+			VAR color_var = IF ( variacion >= 0, "#2E7D32", "#C62828" )
+			VAR flecha = IF ( variacion >= 0, "▲", "▼" )
+			VAR tarjeta = "<div style='flex:1;background:#fff;border-radius:14px;padding:14px 18px;box-shadow:0 2px 8px rgba(46,61,30,.12);border-top:5px solid "
+			RETURN
+			    "<div style='font-family:Segoe UI,sans-serif;display:flex;gap:14px'>"
+			        & tarjeta & "#2E7D32'><div style='font-size:13px;color:#5D6B4E'>💵 Exportación " & anio & "</div>"
+			        & "<div style='font-size:30px;font-weight:700;color:#1B3A1B'>" & FORMAT ( fob, "#,0.0" ) & "</div><div style='font-size:12px;color:#7A8770'>millones de US$ FOB</div></div>"
+			        & tarjeta & color_var & "'><div style='font-size:13px;color:#5D6B4E'>📈 Variación vs " & anio - 1 & "</div>"
+			        & "<div style='font-size:30px;font-weight:700;color:" & color_var & "'>" & flecha & " " & FORMAT ( ABS ( variacion ), "0.0%" ) & "</div><div style='font-size:12px;color:#7A8770'>frente al año anterior</div></div>"
+			        & tarjeta & "#8D6E63'><div style='font-size:13px;color:#5D6B4E'>⚖️ Volumen</div>"
+			        & "<div style='font-size:30px;font-weight:700;color:#4E342E'>" & FORMAT ( toneladas / 1000, "#,0" ) & "</div><div style='font-size:12px;color:#7A8770'>miles de toneladas</div></div>"
+			        & tarjeta & "#F2A900'><div style='font-size:13px;color:#5D6B4E'>🏷️ Precio promedio</div>"
+			        & "<div style='font-size:30px;font-weight:700;color:#8A6100'>" & FORMAT ( precio, "0.00" ) & "</div><div style='font-size:12px;color:#7A8770'>US$ por kilo</div></div>"
+			        & "</div>"
+		displayFolder: HTML
+		lineageTag: 4915d431-b967-44f8-a411-f2bb50e5cf90
+
+	measure 'HTML Cultivos' =
+			VAR filas =
+			    FILTER ( d_cultivo, [Exportación US$] > 0 )
+			RETURN
+			    "<div style='font-family:Segoe UI,sans-serif;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px'>"
+			        & CONCATENATEX (
+			            filas,
+			            VAR cultivo = d_cultivo[cultivo]
+			            VAR icono = SWITCH ( cultivo, "Uva", "🍇", "Arándano", "🫐", "Palta", "🥑", "Mango", "🥭", "Cacao", "🍫", "Café", "☕", "Banano", "🍌", "Espárrago", "🌱", "Limón", "🍋", "Mandarina", "🍊", "Naranja", "🍊", "Fresa", "🍓", "Quinua", "🌾", "Alcachofa", "🥬", "Cebolla", "🧅", "Ajo", "🧄", "Páprika y pimiento", "🌶️", "Maíz", "🌽", "Papaya y melón", "🍈", "Castaña", "🌰", "Jengibre", "🫚", "🌿" )
+			            VAR color = SWITCH ( cultivo, "Uva", "#6A1B9A", "Arándano", "#283593", "Palta", "#558B2F", "Mango", "#F2A900", "Cacao", "#5D4037", "Café", "#6D4C41", "Banano", "#F9A825", "#2E7D32" )
+			            VAR variacion = [Variación %]
+			            VAR color_var = IF ( variacion >= 0, "#2E7D32", "#C62828" )
+			            RETURN
+			                "<div style='background:#fff;border-radius:14px;padding:12px 14px;box-shadow:0 2px 8px rgba(46,61,30,.12);border-left:6px solid " & color & "'>"
+			                    & "<div style='display:flex;align-items:center;gap:8px'><span style='font-size:28px'>" & icono & "</span>"
+			                    & "<span style='font-size:16px;font-weight:700;color:#1B3A1B'>" & cultivo & "</span></div>"
+			                    & "<div style='font-size:24px;font-weight:700;color:" & color & ";margin-top:4px'>" & FORMAT ( [Exportación millones US$], "#,0.0" ) & " <span style='font-size:12px;color:#7A8770;font-weight:400'>M US$</span></div>"
+			                    & "<div style='font-size:12px;color:#5D6B4E;margin-top:2px'><span style='color:" & color_var & "'>" & IF ( variacion >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( variacion ), "0.0%" ) & "</span>"
+			                    & " · " & FORMAT ( [Precio US$/kg], "0.00" ) & " US$/kg · " & FORMAT ( [Participación %], "0.0%" ) & " del agro</div>"
+			                    & "</div>",
+			            "",
+			            d_cultivo[orden], ASC
+			        )
+			        & "</div>"
+		displayFolder: HTML
+		lineageTag: 8edf7037-d405-48ec-9a8f-388386708a77
+
+	column Medidas
+		dataType: string
+		isHidden
+		lineageTag: ea049719-b6cf-4fca-a8be-13b5fc9749c5
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Medidas]
+
+		annotation SummarizationSetBy = User
+
+	partition _Medidas = calculated
+		mode: import
+		source = ROW ( "Medidas", BLANK () )
+

@@ -1,0 +1,54 @@
+table h_agro_mensual
+	lineageTag: a1b08fbe-821c-4117-b90e-75874e1db2be
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 79639796-5590-4218-8faf-b3a42e6916c9
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column anio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 1d60d217-184d-4aa7-9069-ae109267c646
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column mes
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b7202e19-163e-478c-afad-6f481bffee77
+		summarizeBy: none
+		sourceColumn: mes
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_musd
+		dataType: double
+		lineageTag: 3f702501-09b6-4669-ab8e-9cf22870e4f1
+		summarizeBy: sum
+		sourceColumn: valor_musd
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition h_agro_mensual = m
+		mode: import
+		source =
+				// h_agro_mensual
+				fnCargar("h_agro_mensual", {{"fecha", type date}, {"anio", Int64.Type}, {"mes", Int64.Type}, {"valor_musd", type number}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

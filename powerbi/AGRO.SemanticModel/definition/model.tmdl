@@ -1,0 +1,26 @@
+model Model
+	culture: es-PE
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-ES
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["fnCargar","d_cultivo","d_producto","h_producto_mensual","h_producto_peso","h_agro_mensual"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table d_cultivo
+ref table d_producto
+ref table h_producto_mensual
+ref table h_producto_peso
+ref table h_agro_mensual
+ref table d_anio
+ref table d_mes
+ref table _Medidas
+
+ref cultureInfo es-PE
+

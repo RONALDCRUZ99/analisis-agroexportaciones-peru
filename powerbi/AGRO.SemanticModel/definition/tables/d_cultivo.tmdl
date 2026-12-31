@@ -1,0 +1,39 @@
+table d_cultivo
+	lineageTag: 8abc24c4-2fe5-4afb-b2a3-0b0ed94b09dc
+
+	column cultivo
+		dataType: string
+		sortByColumn: orden
+		lineageTag: 4e509b23-b7ce-4f3c-a25c-1804afefb93b
+		summarizeBy: none
+		sourceColumn: cultivo
+
+		annotation SummarizationSetBy = Automatic
+
+	column grupo
+		dataType: string
+		lineageTag: 940953e1-95a1-4f39-a94f-7ad5bb952aa7
+		summarizeBy: none
+		sourceColumn: grupo
+
+		annotation SummarizationSetBy = Automatic
+
+	column orden
+		dataType: int64
+		formatString: 0
+		lineageTag: becc2bc7-8387-46d4-857e-80dc56575133
+		summarizeBy: none
+		sourceColumn: orden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition d_cultivo = m
+		mode: import
+		source =
+				// d_cultivo
+				fnCargar("d_cultivo", {{"cultivo", type text}, {"grupo", type text}, {"orden", Int64.Type}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

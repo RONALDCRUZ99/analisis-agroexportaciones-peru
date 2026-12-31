@@ -1,0 +1,35 @@
+table d_mes
+	lineageTag: e3f519d2-e6e0-4e80-8ec3-618fc37fc852
+
+	column mes
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6fc34ca6-c822-4f8c-a17b-c8aa9ff0228f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [mes]
+
+		annotation SummarizationSetBy = User
+
+	column nombre_mes
+		dataType: string
+		lineageTag: e4040557-7f00-4e28-99e0-921bddebbd24
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [nombre_mes]
+		sortByColumn: mes
+
+		annotation SummarizationSetBy = User
+
+	partition d_mes = calculated
+		mode: import
+		source =
+				DATATABLE (
+				    "mes", INTEGER, "nombre_mes", STRING,
+				    {
+				        { 1, "Ene" }, { 2, "Feb" }, { 3, "Mar" }, { 4, "Abr" }, { 5, "May" }, { 6, "Jun" },
+				        { 7, "Jul" }, { 8, "Ago" }, { 9, "Set" }, { 10, "Oct" }, { 11, "Nov" }, { 12, "Dic" }
+				    }
+				)
+

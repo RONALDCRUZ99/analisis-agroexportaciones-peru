@@ -1,0 +1,53 @@
+table d_producto
+	lineageTag: 4b250a9c-8bb2-40ad-b3da-088ba4aa359f
+
+	column codigo
+		dataType: string
+		lineageTag: 0a11d3ff-fb97-4e11-a97d-0f0ca56625f1
+		summarizeBy: none
+		sourceColumn: codigo
+
+		annotation SummarizationSetBy = Automatic
+
+	column descripcion
+		dataType: string
+		lineageTag: ab9d518a-55b8-4295-a8b3-3a73dc2932b8
+		summarizeBy: none
+		sourceColumn: descripcion
+
+		annotation SummarizationSetBy = Automatic
+
+	column cultivo
+		dataType: string
+		lineageTag: acbece46-3724-42bc-8369-4d759d174946
+		summarizeBy: none
+		sourceColumn: cultivo
+
+		annotation SummarizationSetBy = Automatic
+
+	column presentacion
+		dataType: string
+		lineageTag: fb20a8f5-6d53-4f49-b178-7c5bc470ead2
+		summarizeBy: none
+		sourceColumn: presentacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column capitulo
+		dataType: string
+		lineageTag: 13ce7b2a-18ff-4fd5-981a-220a34b02292
+		summarizeBy: none
+		sourceColumn: capitulo
+
+		annotation SummarizationSetBy = Automatic
+
+	partition d_producto = m
+		mode: import
+		source =
+				// d_producto
+				fnCargar("d_producto", {{"codigo", type text}, {"descripcion", type text}, {"cultivo", type text}, {"presentacion", type text}, {"capitulo", type text}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+
