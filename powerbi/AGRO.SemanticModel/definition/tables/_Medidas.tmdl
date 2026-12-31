@@ -62,67 +62,39 @@ table _Medidas
 		displayFolder: Textos
 		lineageTag: 866cd622-7e6c-4d9f-bdf7-52e4332740d8
 
-	measure 'HTML Cabecera' =
-			VAR anio = MAX ( d_anio[anio] )
-			RETURN
-			    "<div style='font-family:Segoe UI,sans-serif;background:linear-gradient(120deg,#1B5E20,#2E7D32 55%,#7CB342);color:#fff;border-radius:16px;padding:18px 26px;display:flex;align-items:center;gap:18px'>"
-			        & "<div style='font-size:42px;line-height:1'>🌱</div>"
-			        & "<div style='flex:1'><div style='font-size:26px;font-weight:700;letter-spacing:.3px'>Agroexportaciones del Perú</div>"
-			        & "<div style='font-size:14px;opacity:.9'>Foco Piura · fuentes públicas: SUNAT y BCRP · año " & anio & "</div></div>"
-			        & "<div style='background:rgba(255,255,255,.16);border-radius:999px;padding:8px 16px;font-size:13px'>📅 Datos SUNAT hasta <b>" & [Último mes SUNAT] & "</b></div>"
-			        & "</div>"
-		displayFolder: HTML
-		lineageTag: bdcbe4fc-9f61-4246-a804-c6276c932e55
+	measure 'Color variación' = IF ( [Variación %] >= 0, "#2E7D32", "#C62828" )
+		displayFolder: Formato
+		lineageTag: 1a78e790-2e27-4776-b148-1648aed04c5e
 
-	measure 'HTML KPIs' =
-			VAR anio = MAX ( d_anio[anio] )
+	measure 'Variación texto' =
+			VAR v = [Variación %]
+			RETURN
+			    IF ( ISBLANK ( v ), BLANK (), IF ( v >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( v ), "0.0%" ) )
+		displayFolder: Formato
+		lineageTag: b33e89c1-732f-45f2-8e13-0c7bfca845fb
+
+	measure 'SVG Cultivo' =
+			VAR cultivo = SELECTEDVALUE ( d_cultivo[cultivo] )
+			VAR icono = SWITCH ( cultivo, "Uva", "🍇", "Arándano", "🫐", "Palta", "🥑", "Mango", "🥭", "Cacao", "🍫", "Café", "☕", "Banano", "🍌", "Espárrago", "🌱", "Limón", "🍋", "Mandarina", "🍊", "Naranja", "🍊", "Fresa", "🍓", "Quinua", "🌾", "Alcachofa", "🥬", "Cebolla", "🧅", "Ajo", "🧄", "Páprika y pimiento", "🌶", "Maíz", "🌽", "Papaya y melón", "🍈", "Castaña", "🌰", "🌿" )
+			VAR color = SWITCH ( cultivo, "Uva", "#6A1B9A", "Arándano", "#283593", "Palta", "#558B2F", "Mango", "#D99A00", "Cacao", "#5D4037", "Café", "#6D4C41", "Banano", "#C79100", "#2E7D32" )
 			VAR fob = [Exportación millones US$]
 			VAR variacion = [Variación %]
-			VAR toneladas = [Peso toneladas]
-			VAR precio = [Precio US$/kg]
 			VAR color_var = IF ( variacion >= 0, "#2E7D32", "#C62828" )
-			VAR flecha = IF ( variacion >= 0, "▲", "▼" )
-			VAR tarjeta = "<div style='flex:1;background:#fff;border-radius:14px;padding:14px 18px;box-shadow:0 2px 8px rgba(46,61,30,.12);border-top:5px solid "
+			VAR svg =
+			    "<svg xmlns='http://www.w3.org/2000/svg' width='440' height='84' viewBox='0 0 440 84'>"
+			        & "<rect x='1' y='1' width='438' height='82' rx='12' fill='#FFFFFF' stroke='#E8E4D8'/>"
+			        & "<rect x='1' y='1' width='9' height='82' rx='4' fill='" & color & "'/>"
+			        & "<text x='22' y='56' font-size='34'>" & icono & "</text>"
+			        & "<text x='76' y='36' font-family='Segoe UI' font-size='18' font-weight='700' fill='#1B3A1B'>" & cultivo & "</text>"
+			        & "<text x='76' y='62' font-family='Segoe UI' font-size='13' fill='#5D6B4E'>" & FORMAT ( [Precio US$/kg], "0.00" ) & " US$/kg · " & FORMAT ( [Participación %], "0.0%" ) & " del agro</text>"
+			        & "<text x='424' y='38' text-anchor='end' font-family='Segoe UI' font-size='22' font-weight='700' fill='" & color & "'>" & FORMAT ( fob, "#,0.0" ) & " M</text>"
+			        & "<text x='424' y='62' text-anchor='end' font-family='Segoe UI' font-size='13' font-weight='600' fill='" & color_var & "'>" & IF ( variacion >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( variacion ), "0.0%" ) & "</text>"
+			        & "</svg>"
 			RETURN
-			    "<div style='font-family:Segoe UI,sans-serif;display:flex;gap:14px'>"
-			        & tarjeta & "#2E7D32'><div style='font-size:13px;color:#5D6B4E'>💵 Exportación " & anio & "</div>"
-			        & "<div style='font-size:30px;font-weight:700;color:#1B3A1B'>" & FORMAT ( fob, "#,0.0" ) & "</div><div style='font-size:12px;color:#7A8770'>millones de US$ FOB</div></div>"
-			        & tarjeta & color_var & "'><div style='font-size:13px;color:#5D6B4E'>📈 Variación vs " & anio - 1 & "</div>"
-			        & "<div style='font-size:30px;font-weight:700;color:" & color_var & "'>" & flecha & " " & FORMAT ( ABS ( variacion ), "0.0%" ) & "</div><div style='font-size:12px;color:#7A8770'>frente al año anterior</div></div>"
-			        & tarjeta & "#8D6E63'><div style='font-size:13px;color:#5D6B4E'>⚖️ Volumen</div>"
-			        & "<div style='font-size:30px;font-weight:700;color:#4E342E'>" & FORMAT ( toneladas / 1000, "#,0" ) & "</div><div style='font-size:12px;color:#7A8770'>miles de toneladas</div></div>"
-			        & tarjeta & "#F2A900'><div style='font-size:13px;color:#5D6B4E'>🏷️ Precio promedio</div>"
-			        & "<div style='font-size:30px;font-weight:700;color:#8A6100'>" & FORMAT ( precio, "0.00" ) & "</div><div style='font-size:12px;color:#7A8770'>US$ por kilo</div></div>"
-			        & "</div>"
-		displayFolder: HTML
-		lineageTag: 4915d431-b967-44f8-a411-f2bb50e5cf90
-
-	measure 'HTML Cultivos' =
-			VAR filas =
-			    FILTER ( d_cultivo, [Exportación US$] > 0 )
-			RETURN
-			    "<div style='font-family:Segoe UI,sans-serif;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px'>"
-			        & CONCATENATEX (
-			            filas,
-			            VAR cultivo = d_cultivo[cultivo]
-			            VAR icono = SWITCH ( cultivo, "Uva", "🍇", "Arándano", "🫐", "Palta", "🥑", "Mango", "🥭", "Cacao", "🍫", "Café", "☕", "Banano", "🍌", "Espárrago", "🌱", "Limón", "🍋", "Mandarina", "🍊", "Naranja", "🍊", "Fresa", "🍓", "Quinua", "🌾", "Alcachofa", "🥬", "Cebolla", "🧅", "Ajo", "🧄", "Páprika y pimiento", "🌶️", "Maíz", "🌽", "Papaya y melón", "🍈", "Castaña", "🌰", "Jengibre", "🫚", "🌿" )
-			            VAR color = SWITCH ( cultivo, "Uva", "#6A1B9A", "Arándano", "#283593", "Palta", "#558B2F", "Mango", "#F2A900", "Cacao", "#5D4037", "Café", "#6D4C41", "Banano", "#F9A825", "#2E7D32" )
-			            VAR variacion = [Variación %]
-			            VAR color_var = IF ( variacion >= 0, "#2E7D32", "#C62828" )
-			            RETURN
-			                "<div style='background:#fff;border-radius:14px;padding:12px 14px;box-shadow:0 2px 8px rgba(46,61,30,.12);border-left:6px solid " & color & "'>"
-			                    & "<div style='display:flex;align-items:center;gap:8px'><span style='font-size:28px'>" & icono & "</span>"
-			                    & "<span style='font-size:16px;font-weight:700;color:#1B3A1B'>" & cultivo & "</span></div>"
-			                    & "<div style='font-size:24px;font-weight:700;color:" & color & ";margin-top:4px'>" & FORMAT ( [Exportación millones US$], "#,0.0" ) & " <span style='font-size:12px;color:#7A8770;font-weight:400'>M US$</span></div>"
-			                    & "<div style='font-size:12px;color:#5D6B4E;margin-top:2px'><span style='color:" & color_var & "'>" & IF ( variacion >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( variacion ), "0.0%" ) & "</span>"
-			                    & " · " & FORMAT ( [Precio US$/kg], "0.00" ) & " US$/kg · " & FORMAT ( [Participación %], "0.0%" ) & " del agro</div>"
-			                    & "</div>",
-			            "",
-			            d_cultivo[orden], ASC
-			        )
-			        & "</div>"
-		displayFolder: HTML
-		lineageTag: 8edf7037-d405-48ec-9a8f-388386708a77
+			    IF ( ISBLANK ( fob ), BLANK (), "data:image/svg+xml;utf8," & SUBSTITUTE ( SUBSTITUTE ( svg, "%", "%25" ), "#", "%23" ) )
+		displayFolder: Imágenes
+		lineageTag: 511fed11-755c-42f2-91f7-3e208af03cfc
+		dataCategory: ImageUrl
 
 	column Medidas
 		dataType: string
