@@ -37,7 +37,7 @@
 | **h_aduana** | año × aduana × trimestre | anio, aduana, trimestre, valor_fob | SUNAT, exportaciones por aduana (trimestre 0 = año) |
 | **h_producto_aduana** | año × aduana × subpartida | anio, aduana, codigo, valor_fob | SUNAT, principales productos por aduana (foco Piura: PAITA) |
 | **h_ranking_cultivo** | año × cultivo × empresa | fuente_id, anio, cultivo, puesto, puesto_anterior, empresa, id_empresa, valor_fob(_anterior), volumen_kg(_anterior), part_cultivo, total_cultivo_fob | **Fuente secundaria** ([D-010](DECISIONES.md)): Redagrícola / Fresh Fruit Perú, top 10 de 6 frutas frescas, 2023 vs 2022. `part_cultivo` = sobre el total de la misma fuente |
-| **h_top_fruta_fresca** | año × empresa | fuente_id, anio, puesto, empresa, valor_musd, producto_principal, part_producto_principal | **Fuente secundaria**: CIEN-ADEX, top 5 de fruta fresca 2024 y 2025 |
+| **h_top_fruta_fresca** | año × empresa | fuente_id, anio, puesto, empresa, empresa_fuente, id_empresa, valor_musd, producto_principal, part_producto_principal | **Fuente secundaria**: CIEN-ADEX, top 5 de fruta fresca 2024 y 2025. La fuente escribe distinto a la misma empresa cada año: `empresa` es el nombre unificado (normalización D-006, el del año más reciente) y `empresa_fuente` el original |
 | **h_region_fruta** | año × región | fuente_id, anio, puesto, region, valor_musd, volumen_mil_t, precision | **Fuente secundaria**: CIEN-ADEX, fruta fresca por región (top 3; 2025 redondeado a mil millones con 1 decimal) |
 | **d_fuente_secundaria** | fuente | fuente_id, titulo, editor, fecha_publicacion, url, paginas, base_de_datos | Cita completa de cada fuente secundaria |
 

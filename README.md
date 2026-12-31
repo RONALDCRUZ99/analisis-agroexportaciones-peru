@@ -7,6 +7,8 @@ qué mercados vendemos, qué empresas lideran y cómo se mueven precios y campa�
 
 ## Documentación
 
+- [Tablero web](web/README.md): las 5 páginas del Power BI en un sitio estático, con prueba de paridad de cifras
+
 - [Metodología](docs/METODOLOGIA.md): de la fuente al tablero (fuentes, ETL, calidad, modelo, diseño y límites)
 - [Fichas de indicadores](docs/INDICADORES.md): las 47 medidas con su tipo (KRI, RI…), fórmula y por qué se calculan así
 

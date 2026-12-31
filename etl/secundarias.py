@@ -96,9 +96,22 @@ def construir() -> dict[str, int]:
             "total_cultivo_fob": t["total_valor_fob"],
         })
 
+    # La fuente escribe distinto a la misma empresa cada año («Camposol S.A.C» / «Camposol S.A.»): se unifica con la
+    # normalización de D-006 y se muestra con el nombre del año más reciente; el original queda en empresa_fuente.
+    top = _leer("top_fruta_fresca.csv")
+    reciente: dict[str, str] = {}
+    for r in sorted(top, key=lambda r: int(r["anio"])):
+        reciente[normalizar(r["empresa"])] = r["empresa"]
+    top_fruta = [{
+        "fuente_id": r["fuente_id"], "anio": r["anio"], "puesto": r["puesto"],
+        "empresa": reciente[normalizar(r["empresa"])], "empresa_fuente": r["empresa"],
+        "id_empresa": padron.get(normalizar(r["empresa"]), ""), "valor_musd": r["valor_musd"],
+        "producto_principal": r["producto_principal"], "part_producto_principal": r["part_producto_principal"],
+    } for r in top]
+
     salidas = {
         "h_ranking_cultivo": filas,
-        "h_top_fruta_fresca": _leer("top_fruta_fresca.csv"),
+        "h_top_fruta_fresca": top_fruta,
         "h_region_fruta": _leer("region_fruta_fresca.csv"),
         "d_fuente_secundaria": _leer("fuentes.csv"),
     }

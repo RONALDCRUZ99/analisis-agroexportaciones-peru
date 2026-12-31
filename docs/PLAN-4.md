@@ -8,7 +8,8 @@
 |---|---|---|
 | 4.1 | Fichas de las 47 medidas (`powerbi/fichas.py`): tipo KRI/RI (Parmenter), forma, pregunta, fórmula, por qué, trampa y contrapeso → [INDICADORES.md](INDICADORES.md), descripción en Power BI y `data/public/indicadores.json` | ✅ |
 | 4.2 | [METODOLOGIA.md](METODOLOGIA.md): fuentes, ETL, calidad, modelo, medidas, diseño y límites | ✅ |
-| 4.3 | Tablero web estático (Next.js, `web/`) con las 5 páginas del Power BI, leyendo la capa oro | |
-| 4.4 | Prueba de paridad: el tablero web da las mismas cifras de control que Power BI | |
+| 4.3 | Tablero web estático (Next.js, [`web/`](../web/README.md)) con las 5 páginas del Power BI + fichas + metodología, leyendo la capa oro | ✅ |
+| 4.4 | Prueba de paridad (`web/scripts/paridad.ts`): 132 comprobaciones contra un cálculo independiente sobre los CSV y las cifras de control; corre en cada compilación | ✅ |
+| 4.4b | Despliegue en Vercel (pendiente de confirmación del usuario) | |
 | 4.5 | Versión en GitHub con el `.pbix`, el PDF exportado y las capturas (tras la revisión 3.11) | |
 | 4.6 | Caso en el portafolio (rcruzh.com), enlazado a los artículos de KPI y de la agroexportadora | |

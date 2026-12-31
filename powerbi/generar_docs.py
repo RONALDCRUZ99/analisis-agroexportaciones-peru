@@ -10,11 +10,13 @@ from collections import Counter
 from pathlib import Path
 
 from fichas import FICHAS, TIPOS
-from generar_medidas import MEDIDAS
+from generar_medidas import COLORES, MEDIDAS
+from iconos import DE_CULTIVO, GLIFOS
 
 RAIZ = Path(__file__).resolve().parent.parent
 MD = RAIZ / "docs" / "INDICADORES.md"
 JSON = RAIZ / "data" / "public" / "indicadores.json"
+ICONOS = RAIZ / "data" / "public" / "iconos.json"  # mismos trazos para el tablero web
 
 
 def registros() -> list[dict]:
@@ -85,4 +87,6 @@ if __name__ == "__main__":
     filas = registros()
     MD.write_text(markdown(filas), encoding="utf-8")
     JSON.write_text(json.dumps({"tipos": TIPOS, "medidas": filas}, ensure_ascii=False, indent=1), encoding="utf-8")
+    ICONOS.write_text(json.dumps({"glifos": GLIFOS, "de_cultivo": DE_CULTIVO, "colores_powerbi": COLORES},
+                                 ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"✓ {len(filas)} fichas → {MD.relative_to(RAIZ)} y {JSON.relative_to(RAIZ)}")

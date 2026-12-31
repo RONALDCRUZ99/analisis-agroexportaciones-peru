@@ -24,3 +24,9 @@ node_modules/
 *.pbix
 **/.pbi/cache.abf
 **/.pbi/localSettings.json
+# Tablero web: salida de la compilación y datos derivados (se regeneran con `npm run datos`)
+web/out/
+web/public/datos/
+web/next-env.d.ts
+web/tsconfig.tsbuildinfo
+web/src/lib/glifos.ts

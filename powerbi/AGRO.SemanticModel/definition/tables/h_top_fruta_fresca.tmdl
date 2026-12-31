@@ -36,6 +36,24 @@ table h_top_fruta_fresca
 
 		annotation SummarizationSetBy = Automatic
 
+	column empresa_fuente
+		dataType: string
+		isHidden
+		lineageTag: 3f6b1c52-8e0a-4d7e-9b21-6a4c2e7f9d10
+		summarizeBy: none
+		sourceColumn: empresa_fuente
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_empresa
+		dataType: string
+		isHidden
+		lineageTag: 8d2e4a17-5c3b-4f69-a0e8-1b7d9c3f2e54
+		summarizeBy: none
+		sourceColumn: id_empresa
+
+		annotation SummarizationSetBy = Automatic
+
 	column valor_musd
 		dataType: double
 		isHidden
@@ -65,7 +83,7 @@ table h_top_fruta_fresca
 	partition h_top_fruta_fresca = m
 		mode: import
 		source =
-				fnCargar("h_top_fruta_fresca", {{"fuente_id", type text}, {"anio", Int64.Type}, {"puesto", Int64.Type}, {"empresa", type text}, {"valor_musd", type number}, {"producto_principal", type text}, {"part_producto_principal", type number}})
+				fnCargar("h_top_fruta_fresca", {{"fuente_id", type text}, {"anio", Int64.Type}, {"puesto", Int64.Type}, {"empresa", type text}, {"empresa_fuente", type text}, {"id_empresa", type text}, {"valor_musd", type number}, {"producto_principal", type text}, {"part_producto_principal", type number}})
 
 	annotation PBI_NavigationStepName = Navegación
 

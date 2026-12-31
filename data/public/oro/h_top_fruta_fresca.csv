@@ -1,11 +1,11 @@
-fuente_id,anio,puesto,empresa,valor_musd,producto_principal,part_producto_principal
-ADEX-2025-03,2024,1,Camposol S.A.C,478.7,Arándano,0.717
-ADEX-2025-03,2024,2,Complejo Agroindustrial Beta S.A,246.1,Arándano,0.620
-ADEX-2025-03,2024,3,Hortifruit Perú S.A.C,212.5,Arándano,1.000
-ADEX-2025-03,2024,4,Sociedad Agrícola Rapel S.A.C,178.3,,
-ADEX-2025-03,2024,5,Agrovision Perú S.A.C,172.2,,
-ADEX-2026-03,2025,1,Camposol S.A.,444.6,Arándano,0.696
-ADEX-2026-03,2025,2,Complejo Agroindustrial Beta S.A.,266.3,Arándano,0.623
-ADEX-2026-03,2025,3,Agrícola Cerro Prieto S.A.,224.6,Arándano,0.675
-ADEX-2026-03,2025,4,Sociedad Agrícola Rapel S.A.,196.8,Uva,0.971
-ADEX-2026-03,2025,5,Hortifruit Perú S.A.C.,181.0,Arándano,1.000
+fuente_id,anio,puesto,empresa,empresa_fuente,id_empresa,valor_musd,producto_principal,part_producto_principal
+ADEX-2025-03,2024,1,Camposol S.A.,Camposol S.A.C,E00414,478.7,Arándano,0.717
+ADEX-2025-03,2024,2,Complejo Agroindustrial Beta S.A.,Complejo Agroindustrial Beta S.A,E00581,246.1,Arándano,0.620
+ADEX-2025-03,2024,3,Hortifruit Perú S.A.C.,Hortifruit Perú S.A.C,,212.5,Arándano,1.000
+ADEX-2025-03,2024,4,Sociedad Agrícola Rapel S.A.,Sociedad Agrícola Rapel S.A.C,E02222,178.3,,
+ADEX-2025-03,2024,5,Agrovision Perú S.A.C,Agrovision Perú S.A.C,E00157,172.2,,
+ADEX-2026-03,2025,1,Camposol S.A.,Camposol S.A.,E00414,444.6,Arándano,0.696
+ADEX-2026-03,2025,2,Complejo Agroindustrial Beta S.A.,Complejo Agroindustrial Beta S.A.,E00581,266.3,Arándano,0.623
+ADEX-2026-03,2025,3,Agrícola Cerro Prieto S.A.,Agrícola Cerro Prieto S.A.,E00048,224.6,Arándano,0.675
+ADEX-2026-03,2025,4,Sociedad Agrícola Rapel S.A.,Sociedad Agrícola Rapel S.A.,E02222,196.8,Uva,0.971
+ADEX-2026-03,2025,5,Hortifruit Perú S.A.C.,Hortifruit Perú S.A.C.,,181.0,Arándano,1.000
