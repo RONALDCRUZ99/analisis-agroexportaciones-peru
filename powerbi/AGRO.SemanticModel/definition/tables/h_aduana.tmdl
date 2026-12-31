@@ -39,7 +39,7 @@ table h_aduana
 
 		annotation SummarizationSetBy = Automatic
 
-	column Trimestre = IF ( [trimestre] = 0, "Año", "T" & [trimestre] )
+	column 'Trimestre texto' = IF ( [trimestre] = 0, "Año", "T" & [trimestre] )
 		dataType: string
 		lineageTag: 04885bfc-f965-4b7c-9d4b-bbd756247249
 		summarizeBy: none

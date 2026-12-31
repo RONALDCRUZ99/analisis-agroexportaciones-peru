@@ -246,8 +246,8 @@ def pagina_piura():
                  serie=proy(col("d_cultivo", "cultivo")), orden=col("d_anio", "anio")),
          grafico("trimestresPaita", 1316, 264, 584, 520, 9, "clusteredColumnChart",
                  "🗓️ Paita por trimestre del año elegido (millones US$, todo)",
-                 proy(col("h_aduana", "Trimestre"), "Trimestre"), proy(med("Paita trimestral millones US$")),
-                 orden=col("h_aduana", "Trimestre"), etiquetas=True, relleno="#F2A900"),
+                 proy(col("h_aduana", "Trimestre texto"), "Trimestre"), proy(med("Paita trimestral millones US$")),
+                 orden=col("h_aduana", "Trimestre texto"), etiquetas=True, relleno="#F2A900"),
          nota("notaPaita", 300, 800, 1600, 260, 10,
               "ℹ️ Paita no es igual a Piura: por esta aduana sale también café de Cajamarca y Amazonas, y parte de la fruta "
               "de Piura puede salir por otras aduanas. SUNAT lista solo los principales productos de cada aduana. El cuarto "

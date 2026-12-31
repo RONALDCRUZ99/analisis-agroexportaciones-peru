@@ -23,11 +23,11 @@
                       "Entity": "h_aduana"
                     }
                   },
-                  "Property": "Trimestre"
+                  "Property": "Trimestre texto"
                 }
               },
-              "queryRef": "h_aduana.Trimestre",
-              "nativeQueryRef": "Trimestre",
+              "queryRef": "h_aduana.Trimestre texto",
+              "nativeQueryRef": "Trimestre texto",
               "displayName": "Trimestre"
             }
           ]
@@ -61,7 +61,7 @@
                     "Entity": "h_aduana"
                   }
                 },
-                "Property": "Trimestre"
+                "Property": "Trimestre texto"
               }
             },
             "direction": "Ascending"
