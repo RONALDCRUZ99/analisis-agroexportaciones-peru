@@ -94,13 +94,13 @@ def generar() -> list[tuple]:
     PUBLIC.mkdir(parents=True, exist_ok=True)
     cultivos = sorted({x[2] for x in salida}, key=lambda c: (c.startswith("Otros"), c))
     with (PUBLIC / "cultivos.csv").open("w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["cultivo", "grupo", "orden"])
         orden = PRINCIPALES + [c for c in cultivos if c not in PRINCIPALES]
         for i, c in enumerate(orden, 1):
             w.writerow([c, "Principal" if c in PRINCIPALES else "Otros agro" if c.startswith("Otros") else "Secundario", i])
     with (PUBLIC / "productos.csv").open("w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["codigo", "descripcion", "cultivo", "presentacion", "capitulo"])
         w.writerows(salida)
     return salida

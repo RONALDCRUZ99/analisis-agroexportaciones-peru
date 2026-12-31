@@ -1,0 +1,5 @@
+# Saltos de línea iguales en Windows y en GitHub Actions (si no, cada ejecución reescribe los archivos enteros)
+* text=auto eol=lf
+*.xlsx binary
+*.png binary
+*.parquet binary

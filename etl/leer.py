@@ -137,7 +137,7 @@ def leer_todo() -> tuple[int, int]:
     for tabla, (esquema, filas) in esquemas.items():
         tmp = INTERIM / f"_{tabla}.csv"
         with tmp.open("w", encoding="utf-8", newline="") as f:
-            csv.writer(f).writerows(filas)
+            csv.writer(f, lineterminator="\n").writerows(filas)
         columnas = ", ".join(f"'{c.split()[0]}': '{c.split()[1]}'" for c in esquema.split(", "))
         opciones = "header=false, delim=',', quote='\"', escape='\"'"
         con.execute(f"CREATE TABLE {tabla} AS SELECT * FROM read_csv('{tmp.as_posix()}', {opciones}, columns={{{columnas}}})")

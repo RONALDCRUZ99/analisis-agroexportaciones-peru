@@ -85,7 +85,7 @@ def resolver() -> dict:
                     WHERE cuadro IN {CUADROS_EMPRESA} AND NOT es_resto""")
     todos = [n for (n,) in con.execute("SELECT DISTINCT nombre FROM e").fetchall()]
     protegidos = [n for n in todos if PERSONA_NATURAL in n]
-    nombres = [n for n in todos if PERSONA_NATURAL not in n]
+    nombres = sorted(n for n in todos if PERSONA_NATURAL not in n)  # orden fijo: mismos códigos en cada ejecución
     grupos = Grupos()
     regla: dict[str, set] = defaultdict(set)
 
@@ -119,8 +119,12 @@ def resolver() -> dict:
     for n in nombres:
         miembros[grupos.raiz(n)].append(n)
     filas, mapa = [], []
-    for i, variantes in enumerate(sorted(miembros.values(), key=lambda vs: max(vs, key=lambda n: reciente[n]))):
-        canonico = max(variantes, key=lambda n: reciente[n])
+    def clave_canonico(n: str) -> tuple:
+        return (*reciente[n], n)
+
+    grupos_ordenados = sorted(miembros.values(), key=lambda vs: min(vs))
+    for i, variantes in enumerate(grupos_ordenados):
+        canonico = max(variantes, key=clave_canonico)
         id_empresa = f"E{i + 1:05d}"
         reglas = sorted(set().union(*(regla[v] for v in variantes))) if len(variantes) > 1 else []
         filas.append((id_empresa, canonico, " | ".join(sorted(v for v in variantes if v != canonico)), "+".join(reglas)))
@@ -128,14 +132,14 @@ def resolver() -> dict:
 
     PUBLIC.mkdir(parents=True, exist_ok=True)
     with (PUBLIC / "empresas.csv").open("w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["id_empresa", "empresa", "variantes", "regla"])
         w.writerows(sorted(filas))
         w.writerow([ID_PN, "Persona natural (nombre protegido por SUNAT, Ley 29733)", "", "D-005"])
     with (INTERIM / "empresas_mapa.csv").open("w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["nombre", "id_empresa"])
-        w.writerows(mapa + [(n, ID_PN) for n in protegidos])
+        w.writerows(sorted(mapa) + sorted((n, ID_PN) for n in protegidos))
     return {"nombres": len(nombres), "empresas": len(filas), "puentes": puentes,
             "unidas": [f for f in filas if f[2]]}
 

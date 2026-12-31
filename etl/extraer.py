@@ -62,7 +62,7 @@ def elegir(lista: list[tuple[str, str]]) -> dict[str, tuple[str, str]]:
 
 def extraer(anios: list[int]) -> dict:
     manifiesto = json.loads(MANIFIESTO.read_text(encoding="utf-8")) if MANIFIESTO.exists() else {"archivos": {}}
-    faltan = []
+    faltan, cambios = [], 0
     for anio in anios:
         elegidos = elegir(enlaces(anio))
         faltan += [f"{anio}:{k}" for k in CUADROS if k not in elegidos]
@@ -78,6 +78,9 @@ def extraer(anios: list[int]) -> dict:
             r = SESION.get(url, timeout=120)
             r.raise_for_status()
             destino.write_bytes(r.content)
+            if previo and previo["sha256"] == _sha(r.content):
+                continue  # mismo archivo que el registrado (p. ej. descarga desde cero en GitHub Actions)
+            cambios += 1
             manifiesto["archivos"][rel] = {
                 "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
                 "edicion": anio, "clave": clave, "titulo": titulo, "url": url,
@@ -87,7 +90,8 @@ def extraer(anios: list[int]) -> dict:
             print(f"  {rel}  ({len(r.content) // 1024} KB) · {titulo}")
             time.sleep(PAUSA_S)
         print(f"✓ Edición {anio}: {len(elegidos)} de {len(CUADROS)} cuadros")
-    manifiesto["actualizado"] = datetime.now(UTC).isoformat(timespec="seconds")
+    if cambios or "actualizado" not in manifiesto:
+        manifiesto["actualizado"] = datetime.now(UTC).isoformat(timespec="seconds")
     MANIFIESTO.parent.mkdir(parents=True, exist_ok=True)
     MANIFIESTO.write_text(json.dumps(manifiesto, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if faltan:

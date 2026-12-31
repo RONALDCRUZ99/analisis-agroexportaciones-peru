@@ -41,7 +41,7 @@ if __name__ == "__main__":
     destino = PUBLIC / "oro" / "h_agro_mensual.csv"
     destino.parent.mkdir(parents=True, exist_ok=True)
     with destino.open("w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["fecha", "anio", "mes", "valor_musd"])
         w.writerows(filas)
     print(f"✓ {SERIE}: {len(filas)} meses, {filas[0][0]} a {filas[-1][0]} (último: {filas[-1][3]} millones US$)")

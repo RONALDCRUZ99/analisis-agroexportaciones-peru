@@ -111,23 +111,29 @@ def construir(descarga: bool = True) -> dict:
     manifiesto = PUBLIC / "fuentes.json"
     m = json.loads(manifiesto.read_text(encoding="utf-8"))
     if descarga:
+        cambios = 0
         for cuadro in ("G7", "G9"):
-            m["archivos"][f"sunat_mensual/cdro_{cuadro}.xlsx"] = {"fuente": f"SUNAT, cuadro {cuadro}", **descargar(cuadro)}
-        m["actualizado"] = datetime.now(UTC).isoformat(timespec="seconds")
+            clave = f"sunat_mensual/cdro_{cuadro}.xlsx"
+            nuevo = descargar(cuadro)
+            if m["archivos"].get(clave, {}).get("sha256") != nuevo["sha256"]:
+                m["archivos"][clave] = {"fuente": f"SUNAT, cuadro {cuadro}", **nuevo}
+                cambios += 1
+        if cambios:
+            m["actualizado"] = datetime.now(UTC).isoformat(timespec="seconds")
         manifiesto.write_text(json.dumps(m, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     g7 = [f for f in leer_g7() if es_agro(f[2])]
     g9 = [f for f in leer_g9() if es_agro(f[1])]
     ORO.mkdir(parents=True, exist_ok=True)
     with (ORO / "h_producto_mensual.csv").open("w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["anio", "mes", "codigo", "valor_fob"])
         w.writerows(sorted(g7))
     with (ORO / "h_producto_peso.csv").open("w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["anio", "codigo", "valor_fob", "peso_kg"])
         w.writerows(sorted((a, c, v, p) for a, c, _, _, _, v, p in g9))
     with (PUBLIC / "g9_catalogo.csv").open("w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator="\n")
         w.writerow(["codigo", "descripcion", "tipo", "sector"])
         ultimos = {}
         for _, c, d, t, s, _, _ in sorted(g9):
