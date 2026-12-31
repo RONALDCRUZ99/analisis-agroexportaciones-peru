@@ -46,12 +46,13 @@ def evaluar() -> dict:
     if mapa.exists():
         con.execute(f"CREATE VIEW m AS SELECT * FROM read_csv('{mapa.as_posix()}')")
         consulta = """
-            WITH v AS (SELECT m.id_empresa, x.edicion, x.anio, sum(x.valor_fob) val, string_agg(DISTINCT x.nombre, ' | ') n
+            WITH v AS (SELECT m.id_empresa, x.edicion, x.anio, sum(x.valor_fob) val,
+                              string_agg(DISTINCT x.nombre, ' | ' ORDER BY x.nombre) n
                        FROM a x JOIN m USING (nombre) WHERE x.cuadro = 'empresas_500' AND m.id_empresa <> 'PN' GROUP BY ALL)
             SELECT x.anio, x.n, x.val, y.val FROM v x JOIN v y ON x.id_empresa = y.id_empresa AND x.anio = y.anio
                    AND x.edicion = x.anio AND y.edicion = x.anio + 1 AND x.val > 0 AND y.val > 0"""
         pares = con.execute(consulta).fetchall()
-        dif = [(an, n, v1, v2) for an, n, v1, v2 in pares if abs(v1 - v2) > TOLERANCIA_USD]
+        dif = sorted((an, n, v1, v2) for an, n, v1, v2 in pares if abs(v1 - v2) > TOLERANCIA_USD)  # orden fijo
         consistencia = (len(pares), len(dif), dif)
 
     reglas = {
