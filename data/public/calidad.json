@@ -1,0 +1,250 @@
+{
+  "generado": "2026-12-31T03:09:10+00:00",
+  "reglas": {
+    "Q01_cuadre": {
+      "descripcion": "Suma de filas (incl. RESTO) = Total de SUNAT, por cuadro, edición, grupo y año",
+      "detalle": [
+        {
+          "cuadro": "empresas_500",
+          "grupos": 32,
+          "con_total": 32,
+          "no_cuadran": 0,
+          "max_dif_usd": 0.0001
+        },
+        {
+          "cuadro": "empresas_sector",
+          "grupos": 416,
+          "con_total": 416,
+          "no_cuadran": 0,
+          "max_dif_usd": 0.0
+        },
+        {
+          "cuadro": "exportadores_nt_pais",
+          "grupos": 2804,
+          "con_total": 2804,
+          "no_cuadran": 0,
+          "max_dif_usd": 0.0
+        },
+        {
+          "cuadro": "paises",
+          "grupos": 32,
+          "con_total": 32,
+          "no_cuadran": 0,
+          "max_dif_usd": 0.0001
+        },
+        {
+          "cuadro": "productos_nt",
+          "grupos": 32,
+          "con_total": 32,
+          "no_cuadran": 0,
+          "max_dif_usd": 0.0
+        },
+        {
+          "cuadro": "productos_sector",
+          "grupos": 416,
+          "con_total": 416,
+          "no_cuadran": 0,
+          "max_dif_usd": 0.0
+        },
+        {
+          "cuadro": "sectores",
+          "grupos": 160,
+          "con_total": 128,
+          "no_cuadran": 0,
+          "max_dif_usd": 0.0
+        },
+        {
+          "cuadro": "subpartidas_nt_pais",
+          "grupos": 6010,
+          "con_total": 6010,
+          "no_cuadran": 0,
+          "max_dif_usd": 0.0
+        }
+      ],
+      "aprobada": true
+    },
+    "Q02_revision": {
+      "descripcion": "Total del año igual en su edición y en la siguiente",
+      "detalle": [
+        {
+          "anio": 2010,
+          "edicion_mismo_anio": 35816815279,
+          "edicion_siguiente": 35816815279,
+          "revision_pct": 0.0
+        },
+        {
+          "anio": 2011,
+          "edicion_mismo_anio": 46360515981,
+          "edicion_siguiente": 46360515981,
+          "revision_pct": 0.0
+        },
+        {
+          "anio": 2012,
+          "edicion_mismo_anio": 46377508492,
+          "edicion_siguiente": 46377508492,
+          "revision_pct": 0.0
+        },
+        {
+          "anio": 2013,
+          "edicion_mismo_anio": 42605412145,
+          "edicion_siguiente": 42605412145,
+          "revision_pct": 0.0
+        },
+        {
+          "anio": 2014,
+          "edicion_mismo_anio": 38650626118,
+          "edicion_siguiente": 38650626118,
+          "revision_pct": 0.0
+        },
+        {
+          "anio": 2015,
+          "edicion_mismo_anio": 33665339559,
+          "edicion_siguiente": 33665339559,
+          "revision_pct": 0.0
+        },
+        {
+          "anio": 2016,
+          "edicion_mismo_anio": 36321324455,
+          "edicion_siguiente": 36321324455,
+          "revision_pct": 0.0
+        },
+        {
+          "anio": 2017,
+          "edicion_mismo_anio": 44376431925,
+          "edicion_siguiente": 44376431925,
+          "revision_pct": 0.0
+        },
+        {
+          "anio": 2018,
+          "edicion_mismo_anio": 48020379340,
+          "edicion_siguiente": 48020379340,
+          "revision_pct": 0.0
+        },
+        {
+          "anio": 2019,
+          "edicion_mismo_anio": 46472820198,
+          "edicion_siguiente": 46472820198,
+          "revision_pct": 0.0
+        },
+        {
+          "anio": 2020,
+          "edicion_mismo_anio": 41782767014,
+          "edicion_siguiente": 41782767014,
+          "revision_pct": 0.0
+        },
+        {
+          "anio": 2021,
+          "edicion_mismo_anio": 60882080062,
+          "edicion_siguiente": 60882080062,
+          "revision_pct": 0.0
+        },
+        {
+          "anio": 2022,
+          "edicion_mismo_anio": 63483634316,
+          "edicion_siguiente": 63483634316,
+          "revision_pct": 0.0
+        },
+        {
+          "anio": 2023,
+          "edicion_mismo_anio": 64288654932,
+          "edicion_siguiente": 64288654932,
+          "revision_pct": 0.0
+        },
+        {
+          "anio": 2024,
+          "edicion_mismo_anio": 74372036069,
+          "edicion_siguiente": 74372036069,
+          "revision_pct": 0.0
+        }
+      ],
+      "aprobada": true
+    },
+    "Q03_cobertura": {
+      "descripcion": "16 ediciones con 8 cuadros y 2 años cada una",
+      "detalle": [
+        {
+          "edicion": 2010,
+          "cuadros": 8,
+          "anios": 2
+        },
+        {
+          "edicion": 2011,
+          "cuadros": 8,
+          "anios": 2
+        },
+        {
+          "edicion": 2012,
+          "cuadros": 8,
+          "anios": 2
+        },
+        {
+          "edicion": 2013,
+          "cuadros": 8,
+          "anios": 2
+        },
+        {
+          "edicion": 2014,
+          "cuadros": 8,
+          "anios": 2
+        },
+        {
+          "edicion": 2015,
+          "cuadros": 8,
+          "anios": 2
+        },
+        {
+          "edicion": 2016,
+          "cuadros": 8,
+          "anios": 2
+        },
+        {
+          "edicion": 2017,
+          "cuadros": 8,
+          "anios": 2
+        },
+        {
+          "edicion": 2018,
+          "cuadros": 8,
+          "anios": 2
+        },
+        {
+          "edicion": 2019,
+          "cuadros": 8,
+          "anios": 2
+        },
+        {
+          "edicion": 2020,
+          "cuadros": 8,
+          "anios": 2
+        },
+        {
+          "edicion": 2021,
+          "cuadros": 8,
+          "anios": 2
+        },
+        {
+          "edicion": 2022,
+          "cuadros": 8,
+          "anios": 2
+        },
+        {
+          "edicion": 2023,
+          "cuadros": 8,
+          "anios": 2
+        },
+        {
+          "edicion": 2024,
+          "cuadros": 8,
+          "anios": 2
+        },
+        {
+          "edicion": 2025,
+          "cuadros": 8,
+          "anios": 2
+        }
+      ],
+      "aprobada": true
+    }
+  },
+  "aprobado": true
+}
