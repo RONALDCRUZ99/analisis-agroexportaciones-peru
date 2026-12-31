@@ -30,3 +30,13 @@ agrega otra que la corrige.
 
 - Las empresas son información pública. Si una persona natural (RUC 10) aparece como exportadora, se agrega como
   «persona natural» sin nombre (Ley 29733).
+
+## D-006 · Unificación de empresas por reglas objetivas (2026-12-30)
+
+- **Contexto:** SUNAT publica razón social, no RUC; los cambios de nombre parten la historia de una empresa
+  (Virú aparecía con US$ 0 en 2024).
+- **Decisión:** dos reglas automáticas y verificables: R1 mismo nombre normalizado; R2 puente entre ediciones
+  (mismo valor al centavo en el año repetido, con reemplazo real del nombre). Nombres solo parecidos no se unen.
+- **Personas naturales:** SUNAT ya publica «Ley 29733 Protección de datos personales» en lugar del nombre: código
+  `PN`, fuera de los rankings.
+- **Verificación:** 99,85 % de consistencia entre ediciones (Q04). Detalle en [EMPRESAS.md](EMPRESAS.md).

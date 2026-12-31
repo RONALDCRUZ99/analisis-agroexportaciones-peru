@@ -46,3 +46,10 @@ SUNAT no corrige las cifras totales. Lo que sí cambia son los **nombres de empr
 ## Q03 · Cobertura ✅
 
 16 ediciones con 8 cuadros y 2 años cada una: completa.
+
+## Q04 · Empresas entre ediciones (informativa)
+
+Con los nombres unificados ([EMPRESAS.md](EMPRESAS.md)), 6,042 pares empresa-año
+aparecen en dos ediciones; 9 no coinciden. Causas revisadas: razones sociales
+idénticas con RUC distintos que se suman (p. ej. dos «AGRICOLA SAN JOSE S.A.») y el corte del top 500, que deja fuera a
+una de ellas en una edición; y un posible puente falso entre dos cooperativas cafetaleras (en revisión).

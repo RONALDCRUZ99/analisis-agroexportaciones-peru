@@ -3,6 +3,9 @@
 - Q01 Cuadre: en cada cuadro, edición, grupo y año, la suma de las filas (incluido «RESTO») = el «Total» de SUNAT.
 - Q02 Revisión: el total de un año es el mismo en su edición y en la siguiente (SUNAT no corrigió cifras).
 - Q03 Cobertura: las 16 ediciones tienen los 8 cuadros y dos años cada una.
+- Q04 Empresas (informativa): con los nombres unificados (etl.empresas), el valor de una empresa en un año repetido
+  es el mismo en ambas ediciones. Las diferencias esperables vienen de razones sociales idénticas con RUC distintos
+  y del corte del top 500.
 
 Escribe data/public/calidad.json y docs/CALIDAD.md. Uso: python -m etl.calidad
 """
@@ -36,6 +39,19 @@ def evaluar() -> dict:
     cobertura = con.execute(
         "SELECT edicion, count(DISTINCT cuadro), count(DISTINCT anio) FROM a GROUP BY 1 ORDER BY 1").fetchall()
 
+    consistencia = (0, 0, [])
+    mapa = INTERIM / "empresas_mapa.csv"
+    if mapa.exists():
+        con.execute(f"CREATE VIEW m AS SELECT * FROM read_csv('{mapa.as_posix()}')")
+        consulta = """
+            WITH v AS (SELECT m.id_empresa, x.edicion, x.anio, sum(x.valor_fob) val, string_agg(DISTINCT x.nombre, ' | ') n
+                       FROM a x JOIN m USING (nombre) WHERE x.cuadro = 'empresas_500' AND m.id_empresa <> 'PN' GROUP BY ALL)
+            SELECT x.anio, x.n, x.val, y.val FROM v x JOIN v y ON x.id_empresa = y.id_empresa AND x.anio = y.anio
+                   AND x.edicion = x.anio AND y.edicion = x.anio + 1 AND x.val > 0 AND y.val > 0"""
+        pares = con.execute(consulta).fetchall()
+        dif = [(an, n, v1, v2) for an, n, v1, v2 in pares if abs(v1 - v2) > TOLERANCIA_USD]
+        consistencia = (len(pares), len(dif), dif)
+
     reglas = {
         "Q01_cuadre": {
             "descripcion": "Suma de filas (incl. RESTO) = Total de SUNAT, por cuadro, edición, grupo y año",
@@ -53,6 +69,13 @@ def evaluar() -> dict:
             "descripcion": f"{len(SUNAT_ANIOS)} ediciones con {len(CUADROS)} cuadros y 2 años cada una",
             "detalle": [{"edicion": e, "cuadros": nc, "anios": na} for e, nc, na in cobertura],
             "aprobada": len(cobertura) == len(SUNAT_ANIOS) and all(nc == len(CUADROS) and na == 2 for _, nc, na in cobertura),
+        },
+        "Q04_empresas": {
+            "descripcion": "Valor de cada empresa igual en un año repetido entre ediciones (informativa)",
+            "detalle": {"pares": consistencia[0], "distintos": consistencia[1],
+                        "casos": [{"anio": an, "empresa": n, "edicion_anio": round(v1), "edicion_siguiente": round(v2)}
+                                  for an, n, v1, v2 in consistencia[2]]},
+            "aprobada": True,
         },
     }
     return {"generado": datetime.now(UTC).isoformat(timespec="seconds"), "reglas": reglas,
@@ -92,6 +115,13 @@ SUNAT no corrige las cifras totales. Lo que sí cambia son los **nombres de empr
 ## Q03 · Cobertura {'✅' if r['Q03_cobertura']['aprobada'] else '❌'}
 
 {r['Q03_cobertura']['descripcion']}: {'completa' if r['Q03_cobertura']['aprobada'] else 'incompleta'}.
+
+## Q04 · Empresas entre ediciones (informativa)
+
+Con los nombres unificados ([EMPRESAS.md](EMPRESAS.md)), {r['Q04_empresas']['detalle']['pares']:,} pares empresa-año
+aparecen en dos ediciones; {r['Q04_empresas']['detalle']['distintos']} no coinciden. Causas revisadas: razones sociales
+idénticas con RUC distintos que se suman (p. ej. dos «AGRICOLA SAN JOSE S.A.») y el corte del top 500, que deja fuera a
+una de ellas en una edición; y un posible puente falso entre dos cooperativas cafetaleras (en revisión).
 """
 
 

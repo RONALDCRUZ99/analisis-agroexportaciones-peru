@@ -61,3 +61,29 @@ def test_elegir_toma_la_seccion_de_exportacion():
     enlaces = [("imp.xlsx", "Cuadro N°7: Principales 500 empresas exportadoras"),  # título repetido (caso hipotético)
                ("exp.xlsx", "Cuadro N°30: Principales 500 empresas exportadoras")]
     assert elegir(enlaces)["empresas_500"][0] == "exp.xlsx"
+
+
+# --- Resolución de empresas (D-006) ---------------------------------------------------------------------
+@pytest.mark.parametrize("a, b", [
+    ("CAMPOSOL S.A.", "CAMPOSOL S A"),
+    ("OLAM AGRO PER┌ S.A.C.", "OLAM AGRO PERÚ S.A.C."),                     # tilde mal codificada
+    ("CIA.INTERNACIONAL DEL CAFE S.A.C.", "COMPAÑIA INTERNACIONAL DEL CAFE SOCIEDAD ANONIMA CERRADA"),
+    ("DOE RUN PERU S.R.L.", "DOE RUN PERU S.R.L. EN LIQUIDACION EN MARCHA"),
+])
+def test_normalizar_une_variantes(a, b):
+    from etl.empresas import normalizar
+    assert normalizar(a) == normalizar(b)
+
+
+def test_normalizar_no_une_empresas_distintas():
+    from etl.empresas import normalizar
+    assert normalizar("CARTAVIO SOCIEDAD ANONIMA ABIERTA") != normalizar("CARTAVIO RUM COMPANY S.A.C.")
+
+
+def test_grupos_encadena_equivalencias():
+    from etl.empresas import Grupos
+    g = Grupos()
+    g.unir("SOCIEDAD AGRICOLA VIRU", "VIRU")
+    g.unir("VIRU", "VIRU GROUP PERU")
+    assert g.raiz("SOCIEDAD AGRICOLA VIRU") == g.raiz("VIRU GROUP PERU")
+    assert g.raiz("CAMPOSOL") != g.raiz("VIRU")
