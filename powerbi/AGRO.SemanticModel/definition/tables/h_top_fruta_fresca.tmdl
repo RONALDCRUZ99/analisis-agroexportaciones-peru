@@ -1,0 +1,73 @@
+table h_top_fruta_fresca
+	lineageTag: a2c46ee2-3d57-4de2-8dc2-9a1306c2a03a
+
+	column fuente_id
+		dataType: string
+		isHidden
+		lineageTag: e0cf7e9a-bcbb-408f-b6b6-1117c9867b6e
+		summarizeBy: none
+		sourceColumn: fuente_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: 66f932c1-cfb1-49d9-bf11-eefadabdbda0
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column puesto
+		dataType: int64
+		formatString: 0
+		lineageTag: 7207eab7-d98b-45df-9c4e-0992b9e80a20
+		summarizeBy: none
+		sourceColumn: puesto
+
+		annotation SummarizationSetBy = Automatic
+
+	column empresa
+		dataType: string
+		lineageTag: 1a03be46-5721-46cd-aa85-6aee65a41c5a
+		summarizeBy: none
+		sourceColumn: empresa
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_musd
+		dataType: double
+		isHidden
+		lineageTag: 5c1be20f-d18d-4e8f-a1a3-932a31b878a6
+		summarizeBy: none
+		sourceColumn: valor_musd
+
+		annotation SummarizationSetBy = Automatic
+
+	column producto_principal
+		dataType: string
+		lineageTag: df11ea5f-8262-4515-b4c1-8bcae0543c27
+		summarizeBy: none
+		sourceColumn: producto_principal
+
+		annotation SummarizationSetBy = Automatic
+
+	column part_producto_principal
+		dataType: double
+		isHidden
+		lineageTag: b5a79e42-72b5-4030-ad7d-07262389dc07
+		summarizeBy: none
+		sourceColumn: part_producto_principal
+
+		annotation SummarizationSetBy = Automatic
+
+	partition h_top_fruta_fresca = m
+		mode: import
+		source =
+				fnCargar("h_top_fruta_fresca", {{"fuente_id", type text}, {"anio", Int64.Type}, {"puesto", Int64.Type}, {"empresa", type text}, {"valor_musd", type number}, {"producto_principal", type text}, {"part_producto_principal", type number}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

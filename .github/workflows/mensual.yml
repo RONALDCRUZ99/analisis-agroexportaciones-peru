@@ -42,6 +42,7 @@ jobs:
           python -m etl.empresas
           python -m etl.productos
           python -m etl.oro
+          python -m etl.secundarias
 
       - name: Calidad y pruebas (si fallan, no se publica)
         run: |

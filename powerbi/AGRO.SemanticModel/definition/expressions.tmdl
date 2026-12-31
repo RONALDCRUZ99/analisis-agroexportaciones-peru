@@ -9,7 +9,9 @@ expression fnCargar =
 		        [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]
 		    ),
 		    ConEncabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
-		    ConTipos = Table.TransformColumnTypes(ConEncabezados, tipos, "en-US")
+		    // Celdas vacías → nulo (p. ej. «puesto_anterior» de una empresa nueva en el ranking)
+		    SinVacios = Table.ReplaceValue(ConEncabezados, "", null, Replacer.ReplaceValue, Table.ColumnNames(ConEncabezados)),
+		    ConTipos = Table.TransformColumnTypes(SinVacios, tipos, "en-US")
 		in
 		    ConTipos
 	lineageTag: 0e5b95c3-fa2e-4dad-b6ca-dbe9587f8af2

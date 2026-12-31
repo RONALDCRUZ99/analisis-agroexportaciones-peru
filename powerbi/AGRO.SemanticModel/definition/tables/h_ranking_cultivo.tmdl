@@ -1,0 +1,127 @@
+table h_ranking_cultivo
+	lineageTag: 8137ab50-25f8-4f94-b44d-9c9441546830
+
+	column fuente_id
+		dataType: string
+		isHidden
+		lineageTag: bca164af-655d-4ba8-bdd8-83a86de9d4ca
+		summarizeBy: none
+		sourceColumn: fuente_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: c55bfe99-3906-4568-a0ef-e4472916c101
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column cultivo
+		dataType: string
+		lineageTag: 25f5e3e5-695a-46d8-a258-3c0c40d1448b
+		summarizeBy: none
+		sourceColumn: cultivo
+
+		annotation SummarizationSetBy = Automatic
+
+	column puesto
+		dataType: int64
+		formatString: 0
+		lineageTag: f79088ef-6c43-4ed3-8a05-73d2dc7e73f9
+		summarizeBy: none
+		sourceColumn: puesto
+
+		annotation SummarizationSetBy = Automatic
+
+	column puesto_anterior
+		dataType: int64
+		formatString: 0
+		lineageTag: 42ff3b18-e834-4c38-9f5d-e3419eeea637
+		summarizeBy: none
+		sourceColumn: puesto_anterior
+
+		annotation SummarizationSetBy = Automatic
+
+	column empresa
+		dataType: string
+		lineageTag: 40ada6ea-5b92-4734-8941-e355eb55809a
+		summarizeBy: none
+		sourceColumn: empresa
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_empresa
+		dataType: string
+		isHidden
+		lineageTag: f8a2a62a-0f8a-489c-857d-6160545ca748
+		summarizeBy: none
+		sourceColumn: id_empresa
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_fob
+		dataType: double
+		isHidden
+		lineageTag: c44236cc-9ea8-4e75-b507-dd38eb105c75
+		summarizeBy: none
+		sourceColumn: valor_fob
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_fob_anterior
+		dataType: double
+		isHidden
+		lineageTag: 309f2169-bb26-4d18-becb-2ef31745cdaf
+		summarizeBy: none
+		sourceColumn: valor_fob_anterior
+
+		annotation SummarizationSetBy = Automatic
+
+	column volumen_kg
+		dataType: double
+		isHidden
+		lineageTag: 13ea1196-2e86-46df-963c-53921b15a048
+		summarizeBy: none
+		sourceColumn: volumen_kg
+
+		annotation SummarizationSetBy = Automatic
+
+	column volumen_kg_anterior
+		dataType: double
+		isHidden
+		lineageTag: 0c3d061c-8696-4954-918e-b285fa2bde86
+		summarizeBy: none
+		sourceColumn: volumen_kg_anterior
+
+		annotation SummarizationSetBy = Automatic
+
+	column part_cultivo
+		dataType: double
+		isHidden
+		lineageTag: f425e773-289a-4d0d-93ba-08bfaa9392eb
+		summarizeBy: none
+		sourceColumn: part_cultivo
+
+		annotation SummarizationSetBy = Automatic
+
+	column total_cultivo_fob
+		dataType: double
+		isHidden
+		lineageTag: 98c98017-e094-4b37-8ed3-061d45618cbd
+		summarizeBy: none
+		sourceColumn: total_cultivo_fob
+
+		annotation SummarizationSetBy = Automatic
+
+	partition h_ranking_cultivo = m
+		mode: import
+		source =
+				fnCargar("h_ranking_cultivo", {{"fuente_id", type text}, {"anio", Int64.Type}, {"cultivo", type text}, {"puesto", Int64.Type}, {"puesto_anterior", Int64.Type}, {"empresa", type text}, {"id_empresa", type text}, {"valor_fob", type number}, {"valor_fob_anterior", type number}, {"volumen_kg", type number}, {"volumen_kg_anterior", type number}, {"part_cultivo", type number}, {"total_cultivo_fob", type number}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

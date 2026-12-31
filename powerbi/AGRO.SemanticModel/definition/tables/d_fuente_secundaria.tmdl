@@ -1,0 +1,68 @@
+table d_fuente_secundaria
+	lineageTag: f77a1547-522d-4851-a305-b9906d2934eb
+
+	column fuente_id
+		dataType: string
+		lineageTag: b2fc3046-d52c-481e-b4fc-b508027b7840
+		summarizeBy: none
+		sourceColumn: fuente_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column titulo
+		dataType: string
+		lineageTag: 634f93f4-11f2-4d23-ad72-5e0a02508180
+		summarizeBy: none
+		sourceColumn: titulo
+
+		annotation SummarizationSetBy = Automatic
+
+	column editor
+		dataType: string
+		lineageTag: 1b08238d-adfd-4836-9590-72324308dc87
+		summarizeBy: none
+		sourceColumn: editor
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_publicacion
+		dataType: string
+		lineageTag: 91c2b2b3-9f25-4147-a1b0-0cbb29cc425f
+		summarizeBy: none
+		sourceColumn: fecha_publicacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column url
+		dataType: string
+		lineageTag: abd184ed-77ff-421b-95ef-81fe2e5e7f52
+		summarizeBy: none
+		sourceColumn: url
+
+		annotation SummarizationSetBy = Automatic
+
+	column paginas
+		dataType: string
+		lineageTag: c581fb95-c066-405f-b6e6-db4b7820b829
+		summarizeBy: none
+		sourceColumn: paginas
+
+		annotation SummarizationSetBy = Automatic
+
+	column base_de_datos
+		dataType: string
+		lineageTag: 63a7e056-e885-4c77-afea-2b0e4e82d2cb
+		summarizeBy: none
+		sourceColumn: base_de_datos
+
+		annotation SummarizationSetBy = Automatic
+
+	partition d_fuente_secundaria = m
+		mode: import
+		source =
+				fnCargar("d_fuente_secundaria", {{"fuente_id", type text}, {"titulo", type text}, {"editor", type text}, {"fecha_publicacion", type text}, {"url", type text}, {"paginas", type text}, {"base_de_datos", type text}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

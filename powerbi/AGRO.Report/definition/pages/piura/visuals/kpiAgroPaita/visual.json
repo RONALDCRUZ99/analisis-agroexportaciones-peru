@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
   "name": "kpiAgroPaita",
   "position": {
-    "x": 1372,
+    "x": 1116,
     "y": 128,
     "z": 7,
-    "width": 528,
+    "width": 392,
     "height": 120,
     "tabOrder": 7
   },

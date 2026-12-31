@@ -81,3 +81,7 @@ relationship e8d9dccb-59cf-477c-9971-f50e9bdd2a7b
 relationship 5f16bd6e-f9e6-4bde-bc6a-7e19fc0f46d9
 	fromColumn: h_aduana.anio
 	toColumn: d_anio.anio
+
+relationship 20dd3c50-4a55-4800-91e7-dd321af13217
+	fromColumn: h_region_fruta.anio
+	toColumn: d_anio.anio

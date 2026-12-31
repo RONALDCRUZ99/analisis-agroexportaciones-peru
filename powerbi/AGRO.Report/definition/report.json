@@ -67,6 +67,11 @@
           "type": "Image"
         },
         {
+          "name": "icono-campana-1b5e20.svg",
+          "path": "icono-campana-1b5e20.svg",
+          "type": "Image"
+        },
+        {
           "name": "icono-campana-6d4c41.svg",
           "path": "icono-campana-6d4c41.svg",
           "type": "Image"
@@ -97,6 +102,11 @@
           "type": "Image"
         },
         {
+          "name": "icono-hoja-6d4c41.svg",
+          "path": "icono-hoja-6d4c41.svg",
+          "type": "Image"
+        },
+        {
           "name": "icono-hoja-ffffff-solo.svg",
           "path": "icono-hoja-ffffff-solo.svg",
           "type": "Image"
@@ -104,6 +114,11 @@
         {
           "name": "icono-medalla-b07d00.svg",
           "path": "icono-medalla-b07d00.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-medalla-ffffff-solo.svg",
+          "path": "icono-medalla-ffffff-solo.svg",
           "type": "Image"
         },
         {
@@ -129,6 +144,11 @@
         {
           "name": "icono-registro-1b5e20.svg",
           "path": "icono-registro-1b5e20.svg",
+          "type": "Image"
+        },
+        {
+          "name": "icono-tendencia-00838f.svg",
+          "path": "icono-tendencia-00838f.svg",
           "type": "Image"
         },
         {

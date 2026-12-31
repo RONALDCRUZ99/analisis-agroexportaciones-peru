@@ -1,0 +1,75 @@
+table h_region_fruta
+	lineageTag: f5179538-9445-409f-b166-06735101a4c8
+
+	column fuente_id
+		dataType: string
+		isHidden
+		lineageTag: 9f32e7d5-1740-4a0a-9766-20dd29d17153
+		summarizeBy: none
+		sourceColumn: fuente_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column anio
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0ff45fc5-e4ee-46e7-95bb-e9526a1b6a01
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column puesto
+		dataType: int64
+		formatString: 0
+		lineageTag: 970f5ad8-9bd3-4b77-8800-96d1044561ba
+		summarizeBy: none
+		sourceColumn: puesto
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: 3a00d0f6-e060-4ccc-aa19-712ad37b793c
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_musd
+		dataType: double
+		isHidden
+		lineageTag: 85b3cafd-fa71-499d-8349-47e4cd397a2a
+		summarizeBy: none
+		sourceColumn: valor_musd
+
+		annotation SummarizationSetBy = Automatic
+
+	column volumen_mil_t
+		dataType: double
+		isHidden
+		lineageTag: c30ac498-5128-4682-b397-27e105ccbf99
+		summarizeBy: none
+		sourceColumn: volumen_mil_t
+
+		annotation SummarizationSetBy = Automatic
+
+	column precision
+		dataType: string
+		isHidden
+		lineageTag: 94843a14-6b5d-4f43-81cc-d2fc0131a112
+		summarizeBy: none
+		sourceColumn: precision
+
+		annotation SummarizationSetBy = Automatic
+
+	partition h_region_fruta = m
+		mode: import
+		source =
+				fnCargar("h_region_fruta", {{"fuente_id", type text}, {"anio", Int64.Type}, {"puesto", Int64.Type}, {"region", type text}, {"valor_musd", type number}, {"volumen_mil_t", type number}, {"precision", type text}})
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

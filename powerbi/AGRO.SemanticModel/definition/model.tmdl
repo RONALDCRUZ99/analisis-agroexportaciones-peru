@@ -9,7 +9,7 @@ model Model
 
 annotation __PBI_TimeIntelligenceEnabled = 0
 
-annotation PBI_QueryOrder = ["fnCargar", "d_cultivo", "d_producto", "h_producto_mensual", "h_producto_peso", "h_agro_mensual", "d_empresa", "d_pais", "d_aduana", "h_empresa_agro", "h_empresa_pais", "h_producto_pais", "h_producto_aduana", "h_aduana"]
+annotation PBI_QueryOrder = ["fnCargar", "d_cultivo", "d_producto", "h_producto_mensual", "h_producto_peso", "h_agro_mensual", "d_empresa", "d_pais", "d_aduana", "h_empresa_agro", "h_empresa_pais", "h_producto_pais", "h_producto_aduana", "h_aduana", "h_ranking_cultivo", "h_top_fruta_fresca", "h_region_fruta", "d_fuente_secundaria"]
 
 annotation PBI_ProTooling = ["DevMode"]
 
@@ -29,6 +29,10 @@ ref table h_empresa_pais
 ref table h_producto_pais
 ref table h_producto_aduana
 ref table h_aduana
+ref table h_ranking_cultivo
+ref table h_top_fruta_fresca
+ref table h_region_fruta
+ref table d_fuente_secundaria
 
 ref cultureInfo es-PE
 

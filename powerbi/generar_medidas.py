@@ -125,6 +125,49 @@ RETURN
 )""", "0.0%", "6 Piura (Paita)", False),
     ("Paita agro millones US$", """DIVIDE ( CALCULATE ( SUM ( h_producto_aduana[valor_fob] ), d_aduana[aduana] = "PAITA" ), 1e6 )""",
      "#,0.0", "6 Piura (Paita)", False),
+    # --- Ranking por cultivo (fuente secundaria, D-010: Redagrícola / CIEN-ADEX) ---
+    ("Ranking millones US$", "DIVIDE ( SUM ( h_ranking_cultivo[valor_fob] ), 1e6 )", "#,0.0", "7 Ranking por cultivo", False),
+    ("Ranking año anterior millones US$", "DIVIDE ( SUM ( h_ranking_cultivo[valor_fob_anterior] ), 1e6 )", "#,0.0",
+     "7 Ranking por cultivo", False),
+    ("Ranking variación %", """DIVIDE (
+    SUM ( h_ranking_cultivo[valor_fob] ) - SUM ( h_ranking_cultivo[valor_fob_anterior] ),
+    SUM ( h_ranking_cultivo[valor_fob_anterior] )
+)""", "0.0%", "7 Ranking por cultivo", False),
+    ("Ranking toneladas", "DIVIDE ( SUM ( h_ranking_cultivo[volumen_kg] ), 1000 )", "#,0", "7 Ranking por cultivo", False),
+    ("Ranking precio US$/kg", "DIVIDE ( SUM ( h_ranking_cultivo[valor_fob] ), SUM ( h_ranking_cultivo[volumen_kg] ) )",
+     "0.00", "7 Ranking por cultivo", False),
+    ("Ranking % del cultivo", "SUM ( h_ranking_cultivo[part_cultivo] )", "0.0%", "7 Ranking por cultivo", False),
+    ("Total del cultivo millones US$", "DIVIDE ( MAX ( h_ranking_cultivo[total_cultivo_fob] ), 1e6 )", "#,0.0",
+     "7 Ranking por cultivo", False),
+    ("Líder del cultivo", """VAR lider = CALCULATE ( MAX ( h_ranking_cultivo[empresa] ), h_ranking_cultivo[puesto] = 1 )
+VAR parte = CALCULATE ( SUM ( h_ranking_cultivo[part_cultivo] ), h_ranking_cultivo[puesto] = 1 )
+RETURN
+    IF ( HASONEVALUE ( h_ranking_cultivo[cultivo] ), lider & " · " & FORMAT ( parte, "0%" ), "elige un cultivo" )""",
+     None, "7 Ranking por cultivo", False),
+    ("Cambio de puesto", """VAR ahora = MIN ( h_ranking_cultivo[puesto] )
+VAR antes = MIN ( h_ranking_cultivo[puesto_anterior] )
+RETURN
+    SWITCH (
+        TRUE (),
+        ISBLANK ( antes ), "nuevo",
+        antes > ahora, "▲ " & ( antes - ahora ),
+        antes < ahora, "▼ " & ( ahora - antes ),
+        "="
+    )""", None, "7 Ranking por cultivo", False),
+    ("Año del ranking", """VAR a = MAX ( h_ranking_cultivo[anio] )
+RETURN
+    a & " vs " & ( a - 1 )""", None, "7 Ranking por cultivo", False),
+    ("Top fruta fresca millones US$", "SUM ( h_top_fruta_fresca[valor_musd] )", "#,0.0", "7 Ranking por cultivo", False),
+    ("Producto principal", """VAR p = MAX ( h_top_fruta_fresca[producto_principal] )
+VAR s = MAX ( h_top_fruta_fresca[part_producto_principal] )
+RETURN
+    IF ( ISBLANK ( p ), "sin detalle en la fuente", p & " · " & FORMAT ( s, "0%" ) & " de sus ventas" )""",
+     None, "7 Ranking por cultivo", False),
+    ("Piura región fruta fresca", """VAR v = CALCULATE ( SUM ( h_region_fruta[valor_musd] ), h_region_fruta[region] = "Piura" )
+VAR p = CALCULATE ( MIN ( h_region_fruta[puesto] ), h_region_fruta[region] = "Piura" )
+RETURN
+    IF ( ISBLANK ( v ), "sin dato público ese año", FORMAT ( v, "#,0" ) & " M US$ · " & p & ".ª región" )""",
+     None, "6 Piura (Paita)", False),
 ]
 
 

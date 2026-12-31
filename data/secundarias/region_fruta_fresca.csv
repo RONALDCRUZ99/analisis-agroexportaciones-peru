@@ -1,0 +1,7 @@
+fuente_id,anio,puesto,region,valor_musd,volumen_mil_t,precision
+ADEX-2025-03,2024,1,La Libertad,1666.7,,millones con 1 decimal
+ADEX-2025-03,2024,2,Ica,1479.8,,millones con 1 decimal
+ADEX-2025-03,2024,3,Piura,1150.9,,millones con 1 decimal
+ADEX-2026-03,2025,1,La Libertad,1800,483.2,mil millones con 1 decimal
+ADEX-2026-03,2025,2,Ica,1700,700.5,mil millones con 1 decimal
+ADEX-2026-03,2025,3,Piura,1200,647.0,mil millones con 1 decimal

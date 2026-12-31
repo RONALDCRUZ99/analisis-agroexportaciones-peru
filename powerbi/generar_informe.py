@@ -272,25 +272,82 @@ def pagina_piura():
          *corte("Datos anuales hasta"),
          filtro_anio(20, 128, 260, 120, 3, ULTIMO_CERRADO),
          filtro_cultivo(20, 264, 260, 796, 4),
-         *tarjeta("kpiPaita", 300, 128, 520, "Exportado por Paita (millones US$, todo)", "Paita total millones US$",
+         *tarjeta("kpiPaita", 300, 128, 392, "Exportado por Paita (millones US$, todo)", "Paita total millones US$",
                   VERDE_OSCURO, 5, "barco"),
-         *tarjeta("kpiPeso", 836, 128, 520, "Peso de Paita en el Perú", "Peso de Paita en el Perú %", "#00838F", 6, "puerto"),
-         *tarjeta("kpiAgroPaita", 1372, 128, 528, "Cultivos elegidos por Paita (millones US$)",
+         *tarjeta("kpiPeso", 708, 128, 392, "Peso de Paita en el Perú", "Peso de Paita en el Perú %", "#00838F", 6, "puerto"),
+         *tarjeta("kpiAgroPaita", 1116, 128, 392, "Cultivos elegidos por Paita (millones US$)",
                   "Paita agro millones US$", "#6A1B9A", 7, "uva"),
-         grafico("lineaPaita", 300, 264, 1000, 520, 8, "lineChart", "Cultivos exportados por Paita (millones US$)",
+         *tarjeta("kpiRegion", 1524, 128, 376, "Fruta fresca de la región Piura (CIEN-ADEX)", "Piura región fruta fresca",
+                  TIERRA, 8, "hoja", tam="18D"),
+         grafico("lineaPaita", 300, 264, 1000, 520, 9, "lineChart", "Cultivos exportados por Paita (millones US$)",
                  proy(col("d_anio", "anio"), "Año"), proy(med("Paita agro millones US$")),
                  serie=proy(col("d_cultivo", "cultivo")), orden=col("d_anio", "anio")),
-         grafico("trimestresPaita", 1316, 264, 584, 520, 9, "clusteredColumnChart",
+         grafico("trimestresPaita", 1316, 264, 584, 520, 10, "clusteredColumnChart",
                  "Paita por trimestre del año elegido (millones US$, todo)",
                  proy(col("h_aduana", "Trimestre texto"), "Trimestre"), proy(med("Paita trimestral millones US$")),
                  orden=col("h_aduana", "Trimestre texto"), etiquetas=True, relleno="#F2A900"),
-         grafico("cultivosPaita", 300, 800, 790, 260, 10, "clusteredBarChart",
+         grafico("cultivosPaita", 300, 800, 790, 260, 11, "clusteredBarChart",
                  "Cultivos por Paita en el año elegido (millones US$)",
                  proy(col("d_cultivo", "cultivo"), "Cultivo"), proy(med("Paita agro millones US$")),
                  orden=med("Paita agro millones US$"), desc=True, etiquetas=True, relleno="#6A1B9A"),
-         grafico("pesoPaita", 1106, 800, 794, 260, 11, "lineChart", "Peso de Paita en las exportaciones del Perú",
+         grafico("pesoPaita", 1106, 800, 794, 260, 12, "lineChart", "Peso de Paita en las exportaciones del Perú",
                  proy(col("d_anio", "anio"), "Año"), proy(med("Peso de Paita en el Perú %")), orden=col("d_anio", "anio"))]
     return "piura", "Piura (Paita)", v, [("filtroAnio", "lineaPaita"), ("filtroAnio", "pesoPaita")]
+
+
+def col_tabla(nombre, x, y, w, h, z, titulo, columnas, orden):
+    return visual(nombre, x, y, w, h, z, {
+        "visualType": "tableEx",
+        "query": {"queryState": {"Values": {"projections": columnas}},
+                  "sortDefinition": {"sort": [{"field": orden, "direction": "Ascending"}]}},
+        "visualContainerObjects": contenedor(titulo)})
+
+
+def pagina_ranking():
+    """Ranking de empresas por cultivo (fuente secundaria, D-010). No usa el filtro de cultivos sincronizado:
+    tiene el suyo (un solo cultivo), porque la fuente publica top 10 solo de 6 frutas frescas."""
+    r = "h_ranking_cultivo"
+    filtro = visual("filtroRanking", 20, 128, 260, 932, 3, {
+        "visualType": "slicer",
+        "query": {"queryState": {"Values": {"projections": [proy(col(r, "cultivo"), "Cultivo")]}}},
+        "objects": {"data": [{"properties": {"mode": texto("Basic")}}],
+                    "selection": [{"properties": {"singleSelect": lit("true")}}],
+                    "general": [{"properties": {"filter": filtro_in(r, "cultivo", ["'Arándano'"])}}]},
+        "visualContainerObjects": contenedor("Cultivo")})
+    v = [*cabecera("Ranking de empresas por cultivo",
+                   "Fuente secundaria: Redagrícola con datos de Fresh Fruit Perú (2023 vs 2022) y CIEN-ADEX con SUNAT y "
+                   "ADEX Data Trade (2024 y 2025) · SUNAT no lo publica en datos abiertos",
+                   "medalla"),
+         *tarjeta("corte", 1500, 16, 400, "Año del ranking por cultivo", "Año del ranking", VERDE_OSCURO, 2, "campana",
+                  h=96, tam="18D"),
+         filtro,
+         *tarjeta("kpiLider", 300, 128, 600, "Líder del cultivo y su parte", "Líder del cultivo", ORO, 4, "medalla",
+                  tam="18D"),
+         *tarjeta("kpiTop10", 916, 128, 320, "Peso del top 10 en el cultivo", "Ranking % del cultivo", VERDE, 5, "objetivo"),
+         *tarjeta("kpiTotal", 1252, 128, 320, "Total del cultivo (millones US$)", "Total del cultivo millones US$",
+                  VERDE_OSCURO, 6, "monedas"),
+         *tarjeta("kpiVariacion", 1588, 128, 312, "Variación del top 10", "Ranking variación %", "#00838F", 7, "tendencia"),
+         grafico("barrasRanking", 300, 264, 700, 520, 8, "clusteredBarChart", "Top 10 del cultivo (millones US$)",
+                 proy(col(r, "empresa"), "Empresa"), proy(med("Ranking millones US$")),
+                 orden=med("Ranking millones US$"), desc=True, etiquetas=True, relleno=VERDE),
+         col_tabla("tablaRanking", 1016, 264, 884, 520, 9, "Detalle del top 10",
+                   [proy(col(r, "puesto"), "Puesto"), proy(med("Cambio de puesto"), "vs año anterior"),
+                    proy(col(r, "empresa"), "Empresa"), proy(med("Ranking millones US$"), "Millones US$"),
+                    proy(med("Ranking variación %"), "Variación"), proy(med("Ranking toneladas"), "Toneladas"),
+                    proy(med("Ranking precio US$/kg"), "US$/kg"), proy(med("Ranking % del cultivo"), "% del cultivo")],
+                   col(r, "puesto")),
+         grafico("topFruta", 300, 800, 860, 260, 10, "clusteredBarChart",
+                 "Mayores exportadoras de fruta fresca, todos los cultivos (millones US$)",
+                 proy(col("h_top_fruta_fresca", "empresa"), "Empresa"), proy(med("Top fruta fresca millones US$")),
+                 serie=proy(col("h_top_fruta_fresca", "anio"), "Año"), orden=med("Top fruta fresca millones US$"),
+                 desc=True),
+         col_tabla("tablaTopFruta", 1176, 800, 724, 260, 11, "Su producto principal (CIEN-ADEX)",
+                   [proy(col("h_top_fruta_fresca", "anio"), "Año"), proy(col("h_top_fruta_fresca", "puesto"), "Puesto"),
+                    proy(col("h_top_fruta_fresca", "empresa"), "Empresa"),
+                    proy(med("Top fruta fresca millones US$"), "Millones US$"),
+                    proy(med("Producto principal"), "Producto principal")],
+                   col("h_top_fruta_fresca", "anio"))]
+    return "ranking", "Ranking por cultivo", v, []
 
 
 def escribir(nombre: str, titulo: str, visuales: list, sin_filtro: list[tuple[str, str]]) -> None:
@@ -323,7 +380,7 @@ def registrar_iconos() -> None:
 
 if __name__ == "__main__":
     orden = []
-    for fn in (pagina_cultivos, pagina_mercados, pagina_empresas, pagina_piura):
+    for fn in (pagina_cultivos, pagina_mercados, pagina_empresas, pagina_ranking, pagina_piura):
         nombre, titulo, visuales, sin_filtro = fn()
         escribir(nombre, titulo, visuales, sin_filtro)
         orden.append(nombre)

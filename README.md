@@ -3,13 +3,14 @@
 Analítica con datos públicos del comercio exterior agrario del Perú, con foco en Piura: qué productos crecen, a
 qué mercados vendemos, qué empresas lideran y cómo se mueven precios y campañas.
 
-**Estado:** ✅ [Plan 0](docs/PLAN-0.md) preguntas y fuentes · ✅ [Plan 1](docs/PLAN-1.md) ETL · ✅ [Plan 2](docs/PLAN-2.md) análisis → [hallazgos](docs/HALLAZGOS.md) · 🔄 [Plan 3](docs/PLAN-3.md) Power BI ([guía](docs/POWERBI.md)) · decisiones en [docs/DECISIONES.md](docs/DECISIONES.md)
+**Estado:** ✅ [Plan 0](docs/PLAN-0.md) preguntas y fuentes · ✅ [Plan 1](docs/PLAN-1.md) ETL · ✅ [Plan 2](docs/PLAN-2.md) análisis → [hallazgos](docs/HALLAZGOS.md) · 🔄 [Plan 3](docs/PLAN-3.md) Power BI (5 páginas; ranking por cultivo con fuentes secundarias, D-010) ([guía](docs/POWERBI.md)) · decisiones en [docs/DECISIONES.md](docs/DECISIONES.md)
 
 ## Fuentes
 
 - SUNAT, Anuario Estadístico de Comercio Exterior (cuadros por sector, producto, país y empresa)
 - SUNAT, estadísticas mensuales de exportación
 - Banco Central de Reserva del Perú, BCRPData
+- Fuentes secundarias para el ranking de empresas por cultivo: Redagrícola (Fresh Fruit Perú) y CIEN-ADEX ([D-010](docs/DECISIONES.md))
 - Datos listos para Power BI: [diccionario](docs/DICCIONARIO.md) · [calidad](docs/CALIDAD.md) · [empresas](docs/EMPRESAS.md)
 
 ## Principios

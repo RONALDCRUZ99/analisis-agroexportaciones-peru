@@ -1,0 +1,251 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "tablaRanking",
+  "position": {
+    "x": 1016,
+    "y": 264,
+    "z": 9,
+    "width": 884,
+    "height": 520,
+    "tabOrder": 9
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "h_ranking_cultivo"
+                    }
+                  },
+                  "Property": "puesto"
+                }
+              },
+              "queryRef": "h_ranking_cultivo.puesto",
+              "nativeQueryRef": "puesto",
+              "displayName": "Puesto"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Cambio de puesto"
+                }
+              },
+              "queryRef": "_Medidas.Cambio de puesto",
+              "nativeQueryRef": "Cambio de puesto",
+              "displayName": "vs año anterior"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "h_ranking_cultivo"
+                    }
+                  },
+                  "Property": "empresa"
+                }
+              },
+              "queryRef": "h_ranking_cultivo.empresa",
+              "nativeQueryRef": "empresa",
+              "displayName": "Empresa"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Ranking millones US$"
+                }
+              },
+              "queryRef": "_Medidas.Ranking millones US$",
+              "nativeQueryRef": "Ranking millones US$",
+              "displayName": "Millones US$"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Ranking variación %"
+                }
+              },
+              "queryRef": "_Medidas.Ranking variación %",
+              "nativeQueryRef": "Ranking variación %",
+              "displayName": "Variación"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Ranking toneladas"
+                }
+              },
+              "queryRef": "_Medidas.Ranking toneladas",
+              "nativeQueryRef": "Ranking toneladas",
+              "displayName": "Toneladas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Ranking precio US$/kg"
+                }
+              },
+              "queryRef": "_Medidas.Ranking precio US$/kg",
+              "nativeQueryRef": "Ranking precio US$/kg",
+              "displayName": "US$/kg"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Medidas"
+                    }
+                  },
+                  "Property": "Ranking % del cultivo"
+                }
+              },
+              "queryRef": "_Medidas.Ranking % del cultivo",
+              "nativeQueryRef": "Ranking % del cultivo",
+              "displayName": "% del cultivo"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "h_ranking_cultivo"
+                  }
+                },
+                "Property": "puesto"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Detalle del top 10'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#1B3A1B'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
