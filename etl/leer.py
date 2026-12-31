@@ -84,13 +84,44 @@ def leer_cuadro(ruta: Path, edicion: int, cuadro: str) -> tuple[list[tuple], lis
     return datos, totales
 
 
+def leer_trimestral(ruta: Path, edicion: int) -> list[tuple]:
+    """Cuadro «Exportaciones FOB por aduanas»: por trimestre. Cabecera «Periodo 2024 | Periodo 2025» y debajo
+    «I Trim … IV Trim | TOTAL». Devuelve (edicion, aduana, anio, trimestre 1–4 o 0 = total, valor_fob)."""
+    hoja = openpyxl.load_workbook(ruta, read_only=True, data_only=True).worksheets[0]
+    filas = [f for f in hoja.iter_rows(values_only=True) if any(c is not None for c in f)]
+    i = next(k for k, f in enumerate(filas) if any(isinstance(c, str) and c.strip().startswith("Periodo") for c in f))
+    anios = {j: int(re.search(r"\d{4}", c).group()) for j, c in enumerate(filas[i]) if isinstance(c, str) and "Periodo" in c}
+    columnas = {}
+    for j, c in enumerate(filas[i + 1]):
+        if isinstance(c, str) and c.strip():
+            anio = anios[max(k for k in anios if k <= j)]
+            trimestre = 0 if c.strip().upper() == "TOTAL" else ["I", "II", "III", "IV"].index(c.split()[0]) + 1
+            columnas[j] = (anio, trimestre)
+    salida, vistos = [], set()
+    for f in filas[i + 2:]:
+        textos = [c.strip() for c in f[: min(columnas)] if isinstance(c, str) and c.strip()]
+        if not textos or PIE.match(textos[0]):
+            break
+        aduana = textos[-1]
+        if aduana in vistos:  # SUNAT repite algunas filas (p. ej. PAITA aparece dos veces)
+            continue
+        vistos.add(aduana)
+        for j, (anio, trimestre) in columnas.items():
+            if j < len(f) and _num(f[j]) is not None:
+                salida.append((edicion, aduana, anio, trimestre, _num(f[j])))
+    return salida
+
+
 def leer_todo() -> tuple[int, int]:
-    datos, totales = [], []
+    datos, totales, trimestral = [], [], []
     for carpeta in sorted((RAW / "sunat_anuario").iterdir()):
         edicion = int(carpeta.name)
+        ruta_t = carpeta / "aduanas.xlsx"
+        if ruta_t.exists():
+            trimestral += leer_trimestral(ruta_t, edicion)
         for clave in CUADROS:
             ruta = carpeta / f"{clave}.xlsx"
-            if ruta.exists():
+            if clave != "aduanas" and ruta.exists():
                 d, t = leer_cuadro(ruta, edicion, clave)
                 datos += d
                 totales += t
@@ -100,6 +131,7 @@ def leer_todo() -> tuple[int, int]:
         "anuario": ("edicion INT, cuadro VARCHAR, seccion VARCHAR, grupo VARCHAR, rango INT, codigo VARCHAR, "
                     "nombre VARCHAR, es_resto BOOLEAN, anio INT, valor_fob DOUBLE", datos),
         "totales": ("edicion INT, cuadro VARCHAR, seccion VARCHAR, nombre VARCHAR, anio INT, valor_fob DOUBLE", totales),
+        "aduanas_trimestral": ("edicion INT, aduana VARCHAR, anio INT, trimestre INT, valor_fob DOUBLE", trimestral),
     }
     con = duckdb.connect()
     for tabla, (esquema, filas) in esquemas.items():

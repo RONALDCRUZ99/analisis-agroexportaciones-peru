@@ -25,4 +25,7 @@ CUADROS = {
     "exportadores_nt_pais": {"titulo": r"exportadores no tradicionales por pa", "pregunta": "P3"},
     "paises": {"titulo": r"ranking principales pa[ií]ses destino", "pregunta": "P2"},
     "empresas_500": {"titulo": r"principales 500 empresas exportadoras", "pregunta": "P3"},
+    # Foco Piura (plan 2): el anuario no trae regiones, pero sí aduanas; Paita es la salida de la fruta de Piura.
+    "aduanas": {"titulo": r"exportaciones fob por aduanas", "pregunta": "Piura"},
+    "productos_aduana": {"titulo": r"principales productos exportados por aduanas", "pregunta": "Piura"},
 }

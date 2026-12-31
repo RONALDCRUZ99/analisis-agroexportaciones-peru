@@ -11,6 +11,8 @@ Hechos (valores FOB en US$, un año por fila):
   h_empresa_agro    anio, id_empresa, rango, valor_fob      (ranking del sector agropecuario, + «RESTO»)
   h_empresa_pais    anio, pais, id_empresa, valor_fob       (principales exportadores no tradicionales por país)
   h_agro_mensual    fecha, anio, mes, valor_musd            (BCRP, etl.bcrp)
+  h_aduana          anio, aduana, trimestre, valor_fob      (todas las exportaciones por aduana; trimestre 0 = año)
+  h_producto_aduana anio, aduana, codigo, valor_fob         (principales productos por aduana; agro) ← foco Piura (Paita)
 
 Cada año se toma de su propia edición (la edición 2010 aporta además 2009). Uso: python -m etl.oro
 """
@@ -60,6 +62,12 @@ def construir() -> dict[str, int]:
         JOIN mapa m USING (nombre) JOIN mapa_pais mp USING (grupo)
         WHERE a.cuadro = 'exportadores_nt_pais' AND NOT a.es_resto AND m.id_empresa <> 'PN' GROUP BY ALL""")
 
+    con.execute(f"""CREATE TABLE h_aduana AS SELECT anio, aduana, trimestre, valor_fob
+        FROM '{(INTERIM / 'aduanas_trimestral.parquet').as_posix()}' WHERE edicion = anio OR (edicion = 2010 AND anio = 2009)""")
+    con.execute("""CREATE TABLE h_producto_aduana AS
+        SELECT a.anio, a.grupo aduana, a.codigo, max(a.valor_fob) valor_fob FROM anuario a JOIN d_producto p USING (codigo)
+        WHERE a.cuadro = 'productos_aduana' GROUP BY ALL""")
+
     # Dimensiones finales
     con.execute(f"""CREATE TABLE d_empresa AS
         SELECT e.*, e.id_empresa IN (SELECT id_empresa FROM h_empresa_agro) es_agro
@@ -76,7 +84,7 @@ def construir() -> dict[str, int]:
         FROM c LEFT JOIN v USING (cultivo) ORDER BY orden""")
 
     tablas = ["d_cultivo", "d_producto", "d_empresa", "d_pais", "h_producto", "h_producto_pais", "h_empresa_agro",
-              "h_empresa_pais"]
+              "h_empresa_pais", "h_aduana", "h_producto_aduana"]
     filas = {}
     for t in tablas:
         orden = "ORDER BY ALL" if t.startswith("h_") else ""

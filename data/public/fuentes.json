@@ -879,7 +879,727 @@
       "bytes": 46699,
       "sha256": "358103cd768a8df67031f8ea7fa002f1e03cefd650d454b43128f60d26e74c7a",
       "descargado": "2026-12-31T02:49:35+00:00"
+    },
+    "sunat_anuario/2010/sectores.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2010,
+      "clave": "sectores",
+      "titulo": "Cuadro N°17: Exportación por sectores ecónomicos",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_17.xlsx",
+      "bytes": 13659,
+      "sha256": "d42d6ed442acf56f45c09e386528f1b2f5d76c4c1616f5db76fbeb663313246f",
+      "descargado": "2026-12-31T03:43:33+00:00"
+    },
+    "sunat_anuario/2010/empresas_sector.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2010,
+      "clave": "empresas_sector",
+      "titulo": "Cuadro N°18: Principales empresas por sectores ecónomicos",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_18.xlsx",
+      "bytes": 23445,
+      "sha256": "689de5f99924f157b9272ed75a7c9d75ff1e4f24dcec9b5862a2a1e3c5d96fa8",
+      "descargado": "2026-12-31T03:43:36+00:00"
+    },
+    "sunat_anuario/2010/productos_sector.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2010,
+      "clave": "productos_sector",
+      "titulo": "Cuadro N°19: Principales productos por sectores ecónomicos",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_19.xlsx",
+      "bytes": 26620,
+      "sha256": "a15fafcc5d20c3fc2657962e0a528528e406fbcb393c5bb896179d7b2f63a958",
+      "descargado": "2026-12-31T03:43:39+00:00"
+    },
+    "sunat_anuario/2010/productos_nt.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2010,
+      "clave": "productos_nt",
+      "titulo": "Cuadro N°23: Principales 500 productos no tradicionales",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_23.xlsx",
+      "bytes": 59711,
+      "sha256": "9e84b0617d8e7f3c8a34736a7a290a9714eb6c6344f7b617a8414d40171dba8c",
+      "descargado": "2026-12-31T03:43:45+00:00"
+    },
+    "sunat_anuario/2010/subpartidas_nt_pais.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2010,
+      "clave": "subpartidas_nt_pais",
+      "titulo": "Cuadro N°24: Principales subpartidas no tradicionales por país destino",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_24.xlsx",
+      "bytes": 129027,
+      "sha256": "2d8797ef8a9ad740b96fd0c4ac8d957a6365ff8c17e67adf5df532cf3cb424c7",
+      "descargado": "2026-12-31T03:43:56+00:00"
+    },
+    "sunat_anuario/2010/exportadores_nt_pais.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2010,
+      "clave": "exportadores_nt_pais",
+      "titulo": "Cuadro N°25: Principales exportadores no tradicionales por país destino",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_25.xlsx",
+      "bytes": 35097,
+      "sha256": "452e8ce878d3a8ee4af037295f33b6ebc90da6dd96641040251551d54a43b187",
+      "descargado": "2026-12-31T03:44:23+00:00"
+    },
+    "sunat_anuario/2010/paises.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2010,
+      "clave": "paises",
+      "titulo": "Cuadro N°27: Ranking principales paises destino",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_27.xlsx",
+      "bytes": 20636,
+      "sha256": "e2b811b9b58ccb7b080b932811b95907d95f1a2f0f6611d985b78c029a411cb8",
+      "descargado": "2026-12-31T03:44:28+00:00"
+    },
+    "sunat_anuario/2010/empresas_500.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2010,
+      "clave": "empresas_500",
+      "titulo": "Cuadro N°30: Principales 500 empresas exportadoras",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_30.xlsx",
+      "bytes": 46051,
+      "sha256": "4ff6eb5baafb6c5d30407df97c5dc1b683257d82cd54c7aaaea9c3615ac9e84c",
+      "descargado": "2026-12-31T03:44:31+00:00"
+    },
+    "sunat_anuario/2010/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2010,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_33.xlsx",
+      "bytes": 68092,
+      "sha256": "655a50ba2a4cdac88b800763e47065fcab2c4884c61913401c9fa64af1938296",
+      "descargado": "2026-12-31T03:44:33+00:00"
+    },
+    "sunat_anuario/2010/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2010,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2010/cdro_34.xlsx",
+      "bytes": 28402,
+      "sha256": "23b141f3e343ff7b095a3f90c648160acf4b9c8edffec098a9d2f0274f328629",
+      "descargado": "2026-12-31T03:44:35+00:00"
+    },
+    "sunat_anuario/2011/sectores.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2011,
+      "clave": "sectores",
+      "titulo": "Cuadro N°17: Exportación por sectores ecónomicos",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_17.xlsx",
+      "bytes": 13644,
+      "sha256": "8a867af5adf7e1183b4c8ccf4936dfb564e24937dde8fdaf68ac6d3166c0a8df",
+      "descargado": "2026-12-31T03:44:37+00:00"
+    },
+    "sunat_anuario/2011/empresas_sector.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2011,
+      "clave": "empresas_sector",
+      "titulo": "Cuadro N°18: Principales empresas por sectores ecónomicos",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_18.xlsx",
+      "bytes": 23420,
+      "sha256": "12aabb363873a5ab1092eb415a069d64962201e20bd9f24901f3e96484697b38",
+      "descargado": "2026-12-31T03:44:38+00:00"
+    },
+    "sunat_anuario/2011/productos_sector.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2011,
+      "clave": "productos_sector",
+      "titulo": "Cuadro N°19: Principales productos por sectores ecónomicos",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_19.xlsx",
+      "bytes": 26628,
+      "sha256": "887670e4971630c71ab44bb009de246d3a1d489a3f4a120a0f339d3a1c494946",
+      "descargado": "2026-12-31T03:44:39+00:00"
+    },
+    "sunat_anuario/2011/productos_nt.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2011,
+      "clave": "productos_nt",
+      "titulo": "Cuadro N°23: Principales 500 productos no tradicionales",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_23.xlsx",
+      "bytes": 59578,
+      "sha256": "ed8b7029e203437ae0176e11bdbc91ee1a18830b567e109db5166e66d4a5a6cb",
+      "descargado": "2026-12-31T03:44:41+00:00"
+    },
+    "sunat_anuario/2011/subpartidas_nt_pais.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2011,
+      "clave": "subpartidas_nt_pais",
+      "titulo": "Cuadro N°24: Principales subpartidas no tradicionales por país destino",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_24.xlsx",
+      "bytes": 133912,
+      "sha256": "bfe8999c4294aed72f793dc0869b351b727f75270c1ad4e4b05e3f20e7a0d54c",
+      "descargado": "2026-12-31T03:44:44+00:00"
+    },
+    "sunat_anuario/2011/exportadores_nt_pais.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2011,
+      "clave": "exportadores_nt_pais",
+      "titulo": "Cuadro N°25: Principales exportadores no tradicionales por país destino",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_25.xlsx",
+      "bytes": 35205,
+      "sha256": "32fee12081c2e744ac467455aaacfade64176d7b26d77c5945610cbefd3996cf",
+      "descargado": "2026-12-31T03:44:46+00:00"
+    },
+    "sunat_anuario/2011/paises.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2011,
+      "clave": "paises",
+      "titulo": "Cuadro N°27: Ranking principales paises destino",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_27.xlsx",
+      "bytes": 20647,
+      "sha256": "26efdc17b4fb69b70f4578df8fca3104da75b7779919f722087e632cbfaa67ef",
+      "descargado": "2026-12-31T03:44:47+00:00"
+    },
+    "sunat_anuario/2011/empresas_500.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2011,
+      "clave": "empresas_500",
+      "titulo": "Cuadro N°30: Principales 500 empresas exportadoras",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_30.xlsx",
+      "bytes": 46045,
+      "sha256": "a3ee52a703eb09759545f0b05317405d129f4569f43ef8d02a86a34a9fc1d4dd",
+      "descargado": "2026-12-31T03:44:49+00:00"
+    },
+    "sunat_anuario/2011/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2011,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_33.xlsx",
+      "bytes": 67868,
+      "sha256": "8e3b126e34ac8e39b4c0b40778de984852f239e74f15794fc693925dc17d3048",
+      "descargado": "2026-12-31T03:44:51+00:00"
+    },
+    "sunat_anuario/2011/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2011,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2011/cdro_34.xlsx",
+      "bytes": 29263,
+      "sha256": "768fe0141e359153ad824ecf6b1658d12d0e445bfe771e7efcb267d618e938b2",
+      "descargado": "2026-12-31T03:44:52+00:00"
+    },
+    "sunat_anuario/2012/sectores.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2012,
+      "clave": "sectores",
+      "titulo": "Cuadro N°17: Exportación por sectores ecónomicos",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_17.xlsx",
+      "bytes": 13665,
+      "sha256": "8a6cb6fc0d8bdf4922c24b7cfdaac6f4b9e71896814f39831f0355577c10a039",
+      "descargado": "2026-12-31T03:44:58+00:00"
+    },
+    "sunat_anuario/2012/empresas_sector.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2012,
+      "clave": "empresas_sector",
+      "titulo": "Cuadro N°18: Principales empresas por sectores ecónomicos",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_18.xlsx",
+      "bytes": 23526,
+      "sha256": "be16da0349b78d01c3d62d66421ecf894bc2ed45e27c4c23abb95c77e438f926",
+      "descargado": "2026-12-31T03:45:02+00:00"
+    },
+    "sunat_anuario/2012/productos_sector.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2012,
+      "clave": "productos_sector",
+      "titulo": "Cuadro N°19: Principales productos por sectores ecónomicos",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_19.xlsx",
+      "bytes": 26670,
+      "sha256": "b616e41a7ae7db38ef6edfe3ed790ca411ba932707abaa7877c1c10253d11b58",
+      "descargado": "2026-12-31T03:45:05+00:00"
+    },
+    "sunat_anuario/2012/productos_nt.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2012,
+      "clave": "productos_nt",
+      "titulo": "Cuadro N°23: Principales 500 productos no tradicionales",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_23.xlsx",
+      "bytes": 59415,
+      "sha256": "47b67b0344d6de7833b71b1990db589991adb83dfca908b2f6c1898267d31490",
+      "descargado": "2026-12-31T03:45:07+00:00"
+    },
+    "sunat_anuario/2012/subpartidas_nt_pais.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2012,
+      "clave": "subpartidas_nt_pais",
+      "titulo": "Cuadro N°24: Principales subpartidas no tradicionales por país destino",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_24.xlsx",
+      "bytes": 134882,
+      "sha256": "f5d1079c2a3d232e62c6a9c820ac50a0461cec5bc164ae6a044b275fb8313e18",
+      "descargado": "2026-12-31T03:45:13+00:00"
+    },
+    "sunat_anuario/2012/exportadores_nt_pais.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2012,
+      "clave": "exportadores_nt_pais",
+      "titulo": "Cuadro N°25: Principales exportadores no tradicionales por país destino",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_25.xlsx",
+      "bytes": 35292,
+      "sha256": "d291d5bf41136e624c70c9dc1db9ec2b6fd84194c98f40f24004b9033ef51b72",
+      "descargado": "2026-12-31T03:45:15+00:00"
+    },
+    "sunat_anuario/2012/paises.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2012,
+      "clave": "paises",
+      "titulo": "Cuadro N°27: Ranking principales paises destino",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_27.xlsx",
+      "bytes": 20761,
+      "sha256": "33a0a5ada7f230d6b9ffbe7d9cf6f06d517597b3109dfecdf64c0990d12ac473",
+      "descargado": "2026-12-31T03:45:18+00:00"
+    },
+    "sunat_anuario/2012/empresas_500.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2012,
+      "clave": "empresas_500",
+      "titulo": "Cuadro N°30: Principales 500 empresas exportadoras",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_30.xlsx",
+      "bytes": 46432,
+      "sha256": "a32cc40e3b47778725bf1400df13efcba02e70b1d1bdc6d867f24c87ab746402",
+      "descargado": "2026-12-31T03:45:20+00:00"
+    },
+    "sunat_anuario/2012/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2012,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_33.xlsx",
+      "bytes": 64998,
+      "sha256": "1594dbbaa12e95469ac32a2ab92eeee207ac6ba73e945a14d0705458d60424da",
+      "descargado": "2026-12-31T03:45:23+00:00"
+    },
+    "sunat_anuario/2012/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2012,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2012/cdro_34.xlsx",
+      "bytes": 29080,
+      "sha256": "385ab518ddfdf33d8418410140555d3fe311cf891366cd43dd8c981b5f043806",
+      "descargado": "2026-12-31T03:45:26+00:00"
+    },
+    "sunat_anuario/2013/sectores.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2013,
+      "clave": "sectores",
+      "titulo": "Cuadro N°17: Exportación por sectores ecónomicos",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_17.xlsx",
+      "bytes": 13678,
+      "sha256": "44724a2ca065d4636f5fa1e0b4290b15a5a380a345aaa4d400dcb4508fd37512",
+      "descargado": "2026-12-31T03:45:28+00:00"
+    },
+    "sunat_anuario/2013/empresas_sector.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2013,
+      "clave": "empresas_sector",
+      "titulo": "Cuadro N°18: Principales empresas por sectores ecónomicos",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_18.xlsx",
+      "bytes": 23558,
+      "sha256": "07ed27782585b7d17d5fcd23be2a441b01f9f758bef3f10c57e5a68642042851",
+      "descargado": "2026-12-31T03:45:30+00:00"
+    },
+    "sunat_anuario/2013/productos_sector.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2013,
+      "clave": "productos_sector",
+      "titulo": "Cuadro N°19: Principales productos por sectores ecónomicos",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_19.xlsx",
+      "bytes": 26780,
+      "sha256": "10b2a0886fd1734dc4204f073c1df0e4b85dcf7586d854876471097b7a64b989",
+      "descargado": "2026-12-31T03:45:33+00:00"
+    },
+    "sunat_anuario/2013/productos_nt.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2013,
+      "clave": "productos_nt",
+      "titulo": "Cuadro N°23: Principales 500 productos no tradicionales",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_23.xlsx",
+      "bytes": 59719,
+      "sha256": "d6e5cc3ea12ffb5138ed059e7cf31ec94f2787ade5b3d5b65a40e590991345ac",
+      "descargado": "2026-12-31T03:45:35+00:00"
+    },
+    "sunat_anuario/2013/subpartidas_nt_pais.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2013,
+      "clave": "subpartidas_nt_pais",
+      "titulo": "Cuadro N°24: Principales subpartidas no tradicionales por país destino",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_24.xlsx",
+      "bytes": 135913,
+      "sha256": "025f35396758ad9670b38b09ede5229a5a0b78827d5fe53a5b733cdfe99f0a92",
+      "descargado": "2026-12-31T03:45:37+00:00"
+    },
+    "sunat_anuario/2013/exportadores_nt_pais.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2013,
+      "clave": "exportadores_nt_pais",
+      "titulo": "Cuadro N°25: Principales exportadores no tradicionales por país destino",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_25.xlsx",
+      "bytes": 35009,
+      "sha256": "6c9f39f1a79c915527dfad72d76c707f9dd14b3dec8c5036f96dfe18d28d9749",
+      "descargado": "2026-12-31T03:45:39+00:00"
+    },
+    "sunat_anuario/2013/paises.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2013,
+      "clave": "paises",
+      "titulo": "Cuadro N°27: Ranking principales paises destino",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_27.xlsx",
+      "bytes": 20741,
+      "sha256": "dc7422fe4ae0f65c41f31ff169192aa1910be9f61f8bace4cfa6533353ee059f",
+      "descargado": "2026-12-31T03:45:41+00:00"
+    },
+    "sunat_anuario/2013/empresas_500.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2013,
+      "clave": "empresas_500",
+      "titulo": "Cuadro N°30: Principales 500 empresas exportadoras",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_30.xlsx",
+      "bytes": 46037,
+      "sha256": "f919c63881fd84af1385fa695c0bbe54fb154873164479dd8c58d2dc147c7621",
+      "descargado": "2026-12-31T03:45:42+00:00"
+    },
+    "sunat_anuario/2013/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2013,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_33.xlsx",
+      "bytes": 68005,
+      "sha256": "ae47173e331dd54765e894251547fbfbee37b91e351f8208cc5a4b5e6a55ecb6",
+      "descargado": "2026-12-31T03:45:45+00:00"
+    },
+    "sunat_anuario/2013/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2013,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2013/cdro_34.xlsx",
+      "bytes": 28168,
+      "sha256": "48067cc63eb49bad2394df56180c5292044e5996f8b4b54ddcff164b57df4513",
+      "descargado": "2026-12-31T03:45:46+00:00"
+    },
+    "sunat_anuario/2014/sectores.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2014,
+      "clave": "sectores",
+      "titulo": "Cuadro N°17: Exportación por sectores ecónomicos",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_17.xlsx",
+      "bytes": 13697,
+      "sha256": "3fae41c995746eed0eb7b6bc7c0d1f0431ecb1328d05b969a08a7a8d91b4e03d",
+      "descargado": "2026-12-31T03:45:47+00:00"
+    },
+    "sunat_anuario/2014/empresas_sector.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2014,
+      "clave": "empresas_sector",
+      "titulo": "Cuadro N°18: Principales empresas por sectores ecónomicos",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_18.xlsx",
+      "bytes": 23517,
+      "sha256": "76d29fc5713db8198061983f879d546a55fb5a892d161ef0aba16541a6898760",
+      "descargado": "2026-12-31T03:45:49+00:00"
+    },
+    "sunat_anuario/2014/productos_sector.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2014,
+      "clave": "productos_sector",
+      "titulo": "Cuadro N°19: Principales productos por sectores ecónomicos",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_19.xlsx",
+      "bytes": 26714,
+      "sha256": "7725b1d26868597dac5d755b975a615c9f889a3380b1ac65dece0e88e8a44c46",
+      "descargado": "2026-12-31T03:45:51+00:00"
+    },
+    "sunat_anuario/2014/productos_nt.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2014,
+      "clave": "productos_nt",
+      "titulo": "Cuadro N°23: Principales 500 productos no tradicionales",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_23.xlsx",
+      "bytes": 60117,
+      "sha256": "9af6c9a6ecd83b1f5a2a568cdcf5b1c9445d2665bfcdbd485b120db3cec2c6ba",
+      "descargado": "2026-12-31T03:45:52+00:00"
+    },
+    "sunat_anuario/2014/subpartidas_nt_pais.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2014,
+      "clave": "subpartidas_nt_pais",
+      "titulo": "Cuadro N°24: Principales subpartidas no tradicionales por país destino",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_24.xlsx",
+      "bytes": 136700,
+      "sha256": "5f1439410a3b05e035e24df9c8c27c8e31ba16611042f614943ee3789160cfbf",
+      "descargado": "2026-12-31T03:45:54+00:00"
+    },
+    "sunat_anuario/2014/exportadores_nt_pais.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2014,
+      "clave": "exportadores_nt_pais",
+      "titulo": "Cuadro N°25: Principales exportadores no tradicionales por país destino",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_25.xlsx",
+      "bytes": 35047,
+      "sha256": "a5ca0cb058877514232efb8df4dd2cbd0cb1d7bfaf1a377ed8a665d42526172e",
+      "descargado": "2026-12-31T03:45:55+00:00"
+    },
+    "sunat_anuario/2014/paises.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2014,
+      "clave": "paises",
+      "titulo": "Cuadro N°27: Ranking principales paises destino",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_27.xlsx",
+      "bytes": 20668,
+      "sha256": "7c09d37ae01c5e6af8d13731735473b1c9edad764916d2e00adb274f2d4df98d",
+      "descargado": "2026-12-31T03:45:57+00:00"
+    },
+    "sunat_anuario/2014/empresas_500.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2014,
+      "clave": "empresas_500",
+      "titulo": "Cuadro N°30: Principales 500 empresas exportadoras",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_30.xlsx",
+      "bytes": 46280,
+      "sha256": "0f7316e06c84c617886d27c8df6933e9cc79b9b3d133260f1ad1fdb3e13dee15",
+      "descargado": "2026-12-31T03:45:58+00:00"
+    },
+    "sunat_anuario/2014/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2014,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_33.xlsx",
+      "bytes": 68598,
+      "sha256": "b47b69e67346b355c02b109e4a32382d8fd76da2d492cf193cff3511ee69c1eb",
+      "descargado": "2026-12-31T03:46:00+00:00"
+    },
+    "sunat_anuario/2014/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2014,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2014/cdro_34.xlsx",
+      "bytes": 28572,
+      "sha256": "8817052282461301cdffadd4f89acb6812187bf8362329462b47732a3f5a195b",
+      "descargado": "2026-12-31T03:46:02+00:00"
+    },
+    "sunat_anuario/2015/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2015,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2015/cdro_33.xlsx",
+      "bytes": 68392,
+      "sha256": "1f98990d5634d92fa3556d0b73c15dd66e3a9df08e4a18903c432bb4745694f2",
+      "descargado": "2026-12-31T03:46:04+00:00"
+    },
+    "sunat_anuario/2015/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2015,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2015/cdro_34.xlsx",
+      "bytes": 28550,
+      "sha256": "e80abbecbb2273c1fc77bd165dc98acd7a9204d40c4ecdd6f5b1609cb04f78ab",
+      "descargado": "2026-12-31T03:46:06+00:00"
+    },
+    "sunat_anuario/2016/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2016,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2016/cdro_33.xlsx",
+      "bytes": 68700,
+      "sha256": "06a2bda500ac1ed21c3bc76635c1a6f76a1ed31ffd9ba8fd83ce5d4e1c275321",
+      "descargado": "2026-12-31T03:46:08+00:00"
+    },
+    "sunat_anuario/2016/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2016,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2016/cdro_34.xlsx",
+      "bytes": 28203,
+      "sha256": "0efacbadd5554c3b2e30540b2e972feac4de330f4cb5c7bcd6d3c68edf03a3ed",
+      "descargado": "2026-12-31T03:46:09+00:00"
+    },
+    "sunat_anuario/2017/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2017,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2017/cdro_33.xlsx",
+      "bytes": 69725,
+      "sha256": "fb5a1ec900286c55ebb8bf5c1ed20b539f836e0d741207e908f7f7c46e7d7782",
+      "descargado": "2026-12-31T03:46:12+00:00"
+    },
+    "sunat_anuario/2017/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2017,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2017/cdro_34.xlsx",
+      "bytes": 28376,
+      "sha256": "7a7a61a4285287113d65d7e8c42877860c9918cd743a33470ec10f587144d292",
+      "descargado": "2026-12-31T03:46:13+00:00"
+    },
+    "sunat_anuario/2018/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2018,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2018/cdro_33.xlsx",
+      "bytes": 70117,
+      "sha256": "e783bd4b4efc8e060e3913754a6f98b1b708a942522aaf0b288dc810c82db481",
+      "descargado": "2026-12-31T03:46:16+00:00"
+    },
+    "sunat_anuario/2018/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2018,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2018/cdro_34.xlsx",
+      "bytes": 28982,
+      "sha256": "e5b4d2a495cb24d2862f6290c514acbee39d57683d057beb64442fc7fa0386f2",
+      "descargado": "2026-12-31T03:46:17+00:00"
+    },
+    "sunat_anuario/2019/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2019,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2019/cdro_33.xlsx",
+      "bytes": 69908,
+      "sha256": "3c9180522d077cf7a222b07892b5b115e1aa93a488d5cde0fb19d2ae9586a47c",
+      "descargado": "2026-12-31T03:46:21+00:00"
+    },
+    "sunat_anuario/2019/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2019,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2019/cdro_34.xlsx",
+      "bytes": 29372,
+      "sha256": "c1eeb30d93097d1ddb1843b0c57c402059f1f11d9338b9a61d826d7c70071928",
+      "descargado": "2026-12-31T03:46:24+00:00"
+    },
+    "sunat_anuario/2020/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2020,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2020/cdro_33.xlsx",
+      "bytes": 69644,
+      "sha256": "6efba46e328fe58c489590833c00df09286cc2603b8d3d9777101c15ecb6d1cc",
+      "descargado": "2026-12-31T03:46:27+00:00"
+    },
+    "sunat_anuario/2020/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2020,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2020/cdro_34.xlsx",
+      "bytes": 28944,
+      "sha256": "d97f02f01bdd7e973b43afdd56d0aff0ed90ba6b1748b2639eb1817c015010a9",
+      "descargado": "2026-12-31T03:46:29+00:00"
+    },
+    "sunat_anuario/2021/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2021,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2021/cdro_33.xlsx",
+      "bytes": 70280,
+      "sha256": "1493e6ac458b453d4341528aea924b2671633ed376b6ca3d74969a5678dab17f",
+      "descargado": "2026-12-31T03:46:32+00:00"
+    },
+    "sunat_anuario/2021/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2021,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2021/cdro_34.xlsx",
+      "bytes": 27985,
+      "sha256": "9cf49f531ff4cc66c4aa7081a1d0d3db1db6b427ecab89c9b03fc6fb393eb488",
+      "descargado": "2026-12-31T03:46:33+00:00"
+    },
+    "sunat_anuario/2022/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2022,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2022/cdro_33.xlsx",
+      "bytes": 70351,
+      "sha256": "3c87e02642d5aa9800f9ee24e963eff0673594831d985222cc48a558e8c0dd8e",
+      "descargado": "2026-12-31T03:46:36+00:00"
+    },
+    "sunat_anuario/2022/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2022,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2022/cdro_34.xlsx",
+      "bytes": 27685,
+      "sha256": "71ffb4ecaf5e57346faf85c68c3f48c9982c9f3054860859b896b88ec76b5ae5",
+      "descargado": "2026-12-31T03:46:38+00:00"
+    },
+    "sunat_anuario/2023/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2023,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2023/cdro_33.xlsx",
+      "bytes": 68567,
+      "sha256": "b4fa0cb8229bab21091f313c3d48e93550478bcc102731ad0fbf5afa41f41a85",
+      "descargado": "2026-12-31T03:46:40+00:00"
+    },
+    "sunat_anuario/2023/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2023,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2023/cdro_34.xlsx",
+      "bytes": 27558,
+      "sha256": "0f1973a45d6b835426fb9adfacf8478a9a3f792584b35deb2354ef90ed660b5c",
+      "descargado": "2026-12-31T03:46:41+00:00"
+    },
+    "sunat_anuario/2024/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2024,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2024/cdro_33.xlsx",
+      "bytes": 70310,
+      "sha256": "d46f8bcec201f7d1bebee0480c587f4b0bfcfd0386af949264d8cb3877f5838a",
+      "descargado": "2026-12-31T03:46:43+00:00"
+    },
+    "sunat_anuario/2024/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2024,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2024/cdro_34.xlsx",
+      "bytes": 28282,
+      "sha256": "6dbae1dcd8cfecfc9e01d1e8b2b27556c752452ac6e7e09d6f4c3159e5d9faff",
+      "descargado": "2026-12-31T03:46:45+00:00"
+    },
+    "sunat_anuario/2025/aduanas.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2025,
+      "clave": "aduanas",
+      "titulo": "Cuadro N°33: Exportaciones Fob por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2025/cdro_33.xlsx",
+      "bytes": 69769,
+      "sha256": "dd9be9c17e86cd7d82fca27ea04ae9130126c213822e977f752e8c897ec9a458",
+      "descargado": "2026-12-31T03:46:47+00:00"
+    },
+    "sunat_anuario/2025/productos_aduana.xlsx": {
+      "fuente": "SUNAT, Anuario Estadístico de Comercio Exterior",
+      "edicion": 2025,
+      "clave": "productos_aduana",
+      "titulo": "Cuadro N°34: Principales productos exportados por aduanas",
+      "url": "https://www.sunat.gob.pe/estad-comExt/modelo_web/informes/anuarios/2025/cdro_34.xlsx",
+      "bytes": 28684,
+      "sha256": "4b3348409130f39b8b42098bc090f2fcd63055cab22426852312334948e1bf52",
+      "descargado": "2026-12-31T03:46:48+00:00"
     }
   },
-  "actualizado": "2026-12-31T02:49:36+00:00"
+  "actualizado": "2026-12-31T03:46:49+00:00"
 }

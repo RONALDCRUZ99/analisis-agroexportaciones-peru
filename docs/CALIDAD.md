@@ -13,6 +13,7 @@ En cada cuadro, edición, grupo (sector o país) y año, la suma de las filas, i
 | empresas_sector | 416 | 416 | 0 | 0.0 |
 | exportadores_nt_pais | 2,804 | 2,804 | 0 | 0.0 |
 | paises | 32 | 32 | 0 | 0.0001 |
+| productos_aduana | 602 | 602 | 0 | 0.0 |
 | productos_nt | 32 | 32 | 0 | 0.0 |
 | productos_sector | 416 | 416 | 0 | 0.0 |
 | sectores | 160 | 128 | 0 | 0.0 |
@@ -45,7 +46,7 @@ SUNAT no corrige las cifras totales. Lo que sí cambia son los **nombres de empr
 
 ## Q03 · Cobertura ✅
 
-16 ediciones con 8 cuadros y 2 años cada una: completa.
+16 ediciones con 9 cuadros (+ aduanas por trimestre) y 2 años cada una: completa.
 
 ## Q04 · Empresas entre ediciones (informativa)
 

@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T03:17:00+00:00",
+  "generado": "2026-12-31T03:48:32+00:00",
   "reglas": {
     "Q01_cuadre": {
       "descripcion": "Suma de filas (incl. RESTO) = Total de SUNAT, por cuadro, edición, grupo y año",
@@ -31,6 +31,13 @@
           "con_total": 32,
           "no_cuadran": 0,
           "max_dif_usd": 0.0001
+        },
+        {
+          "cuadro": "productos_aduana",
+          "grupos": 602,
+          "con_total": 602,
+          "no_cuadran": 0,
+          "max_dif_usd": 0.0
         },
         {
           "cuadro": "productos_nt",
@@ -160,86 +167,86 @@
       "aprobada": true
     },
     "Q03_cobertura": {
-      "descripcion": "16 ediciones con 8 cuadros y 2 años cada una",
+      "descripcion": "16 ediciones con 9 cuadros (+ aduanas por trimestre) y 2 años cada una",
       "detalle": [
         {
           "edicion": 2010,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         },
         {
           "edicion": 2011,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         },
         {
           "edicion": 2012,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         },
         {
           "edicion": 2013,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         },
         {
           "edicion": 2014,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         },
         {
           "edicion": 2015,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         },
         {
           "edicion": 2016,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         },
         {
           "edicion": 2017,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         },
         {
           "edicion": 2018,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         },
         {
           "edicion": 2019,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         },
         {
           "edicion": 2020,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         },
         {
           "edicion": 2021,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         },
         {
           "edicion": 2022,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         },
         {
           "edicion": 2023,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         },
         {
           "edicion": 2024,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         },
         {
           "edicion": 2025,
-          "cuadros": 8,
+          "cuadros": 9,
           "anios": 2
         }
       ],
@@ -270,6 +277,12 @@
             "edicion_siguiente": 6042089
           },
           {
+            "anio": 2015,
+            "empresa": "AGRICOLA SAN JOSE S.A.",
+            "edicion_anio": 32641232,
+            "edicion_siguiente": 15242545
+          },
+          {
             "anio": 2020,
             "empresa": "CORPORACION PESQUERA INCA S.A.C.",
             "edicion_anio": 223664425,
@@ -292,12 +305,6 @@
             "empresa": "CORPORACION PESQUERA INCA S.A.C.",
             "edicion_anio": 422651756,
             "edicion_siguiente": 367833657
-          },
-          {
-            "anio": 2015,
-            "empresa": "AGRICOLA SAN JOSE S.A.",
-            "edicion_anio": 32641232,
-            "edicion_siguiente": 15242545
           },
           {
             "anio": 2016,

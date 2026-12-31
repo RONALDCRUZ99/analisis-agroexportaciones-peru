@@ -19,6 +19,8 @@ import duckdb
 
 from etl.config import CUADROS, INTERIM, PUBLIC, RAIZ, SUNAT_ANIOS
 
+LARGOS = len(CUADROS) - 1  # «aduanas» (por trimestre) va en su propia tabla, aduanas_trimestral
+
 TOLERANCIA_USD = 1.0
 
 
@@ -66,9 +68,9 @@ def evaluar() -> dict:
             "aprobada": all(abs(v2 - v1) <= TOLERANCIA_USD for _, v1, v2 in revision),
         },
         "Q03_cobertura": {
-            "descripcion": f"{len(SUNAT_ANIOS)} ediciones con {len(CUADROS)} cuadros y 2 años cada una",
+            "descripcion": f"{len(SUNAT_ANIOS)} ediciones con {LARGOS} cuadros (+ aduanas por trimestre) y 2 años cada una",
             "detalle": [{"edicion": e, "cuadros": nc, "anios": na} for e, nc, na in cobertura],
-            "aprobada": len(cobertura) == len(SUNAT_ANIOS) and all(nc == len(CUADROS) and na == 2 for _, nc, na in cobertura),
+            "aprobada": len(cobertura) == len(SUNAT_ANIOS) and all(nc == LARGOS and na == 2 for _, nc, na in cobertura),
         },
         "Q04_empresas": {
             "descripcion": "Valor de cada empresa igual en un año repetido entre ediciones (informativa)",
