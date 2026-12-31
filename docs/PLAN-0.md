@@ -4,7 +4,7 @@
 > Mismo método y estándares que [Dengue en el Perú](https://github.com/RONALDCRUZ99/analisis-dengue-peru):
 > CRISP-DM, capas medallón, calidad documentada, decisiones escritas, cero datos inventados.
 >
-> Estado: 🔄 en curso · 2026-12-30
+> Estado: ✅ cerrado · 2026-12-30
 
 ## Preguntas
 
@@ -53,14 +53,17 @@
   se suplanta un navegador. Lo bloqueado (gob.pe, datosabiertos.gob.pe) se descarga a mano.
 - Sin información interna de ninguna empresa: solo fuentes públicas.
 
-## Decisiones propuestas (confirmar con el usuario)
+## Decisiones (confirmadas por el usuario)
 
-| # | Decisión | Propuesta |
+| # | Decisión | Elegido |
 |---|---|---|
-| 1 | Tablero | **Power BI** como producto principal (estándar del sector), con capturas y PDF en el repositorio |
-| 2 | Alcance | Todo el Perú, con foco en Piura (mango, uva, banano orgánico, limón) |
+| 1 | Tablero | **Power BI** como producto principal ([D-002](DECISIONES.md)) |
+| 2 | Alcance | Todo el Perú, con foco en Piura ([D-003](DECISIONES.md)) |
 | 3 | Repositorio | Público: `RONALDCRUZ99/analisis-agroexportaciones-peru` |
 | 4 | Actualización | Anual (anuario SUNAT) + mensual (BCRP y cuadros G de SUNAT) |
+
+Cobertura confirmada: anuarios SUNAT 2010–2025 (cada uno con dos años → serie 2009–2025), los 34 cuadros en todas
+las ediciones.
 
 ## Siguiente
 

@@ -3,7 +3,7 @@
 Analítica con datos públicos del comercio exterior agrario del Perú, con foco en Piura: qué productos crecen, a
 qué mercados vendemos, qué empresas lideran y cómo se mueven precios y campañas.
 
-**Estado:** 🔄 [Plan 0](docs/PLAN-0.md) preguntas y fuentes
+**Estado:** ✅ [Plan 0](docs/PLAN-0.md) preguntas y fuentes · 🔄 [Plan 1](docs/PLAN-1.md) ETL · decisiones en [docs/DECISIONES.md](docs/DECISIONES.md)
 
 ## Fuentes
 
