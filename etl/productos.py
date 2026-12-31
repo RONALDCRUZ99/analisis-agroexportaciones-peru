@@ -81,9 +81,15 @@ def clasificar(codigo: str) -> tuple[str, str]:
 
 def generar() -> list[tuple]:
     con = duckdb.connect()
-    filas = con.execute(f"""
+    filas = dict(con.execute(f"""
         SELECT codigo, arg_max(nombre, edicion) FROM '{(INTERIM / 'anuario.parquet').as_posix()}'
-        WHERE codigo IS NOT NULL GROUP BY 1 ORDER BY 1""").fetchall()
+        WHERE codigo IS NOT NULL GROUP BY 1""").fetchall())
+    catalogo = PUBLIC / "g9_catalogo.csv"  # todas las subpartidas (cuadro G9, etl.mensual): completa el catálogo
+    if catalogo.exists():
+        with catalogo.open(encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                filas.setdefault(r["codigo"], r["descripcion"])
+    filas = sorted(filas.items())
     salida = [(c, d, *clasificar(c), c[:2]) for c, d in filas if es_agro(c)]
     PUBLIC.mkdir(parents=True, exist_ok=True)
     cultivos = sorted({x[2] for x in salida}, key=lambda c: (c.startswith("Otros"), c))

@@ -1,7 +1,8 @@
 # Diccionario de datos · capa oro
 
 > Carpeta `data/public/oro/` (CSV, UTF-8, coma). Modelo en estrella para Power BI. Valores FOB en **US$**
-> (no en millones), salvo `h_agro_mensual`. Corte: anuarios SUNAT 2010–2025 (años 2009–2025) y BCRP a oct-2026.
+> (no en millones), salvo `h_agro_mensual`. Se actualiza solo el día 20 de cada mes ([D-009](DECISIONES.md)).
+> Corte actual: SUNAT mensual a set-2026, anuarios 2010–2025 (años 2009–2025), BCRP a oct-2026.
 
 ## Dimensiones
 
@@ -30,12 +31,17 @@
 | **h_producto_pais** | año × país × subpartida | anio, pais, codigo, valor_fob | SUNAT «principales subpartidas no tradicionales por país»: solo las primeras de cada país (no suma el total) |
 | **h_empresa_agro** | año × empresa | anio, id_empresa, rango, valor_fob | SUNAT «principales empresas por sector», sector agropecuario no tradicional: las 10 primeras + `RESTO` (suma el total agro) |
 | **h_empresa_pais** | año × país × empresa | anio, pais, id_empresa, valor_fob | SUNAT «principales exportadores no tradicionales por país»: todos los sectores; filtrar con `d_empresa.es_agro` |
+| **h_producto_mensual** | año × mes × subpartida | anio, mes, codigo, valor_fob | SUNAT cuadro G7 (principales subpartidas por mes), 2005 → último mes cerrado: **campañas por cultivo** |
+| **h_producto_peso** | año × subpartida | anio, codigo, valor_fob, peso_kg | SUNAT cuadro G9 (todas las subpartidas), 2005–2025: **precio por kilo** = valor_fob / peso_kg |
 | **h_agro_mensual** | mes | fecha, anio, mes, valor_musd | BCRP, serie PN38830BM, agroexportaciones no tradicionales en **millones** de US$ |
+| **h_aduana** | año × aduana × trimestre | anio, aduana, trimestre, valor_fob | SUNAT, exportaciones por aduana (trimestre 0 = año) |
+| **h_producto_aduana** | año × aduana × subpartida | anio, aduana, codigo, valor_fob | SUNAT, principales productos por aduana (foco Piura: PAITA) |
 
 ## Relaciones para Power BI
 
 ```
-d_cultivo (cultivo) 1 ── * d_producto (cultivo) 1 ── * h_producto / h_producto_pais (codigo)
+d_cultivo (cultivo) 1 ── * d_producto (cultivo) 1 ── * h_producto / h_producto_pais / h_producto_mensual /
+                                                     h_producto_peso / h_producto_aduana (codigo)
 d_empresa (id_empresa) 1 ── * h_empresa_agro / h_empresa_pais (id_empresa)
 d_pais (pais) 1 ── * h_producto_pais / h_empresa_pais (pais)
 ```
@@ -43,5 +49,14 @@ d_pais (pais) 1 ── * h_producto_pais / h_empresa_pais (pais)
 ## Lo que estos datos NO tienen
 
 - Empresa × producto (qué empresa exporta qué cultivo): no está en los cuadros públicos ([D-008](DECISIONES.md)).
-- Peso (kilos) y precio por kilo: el anuario publica solo valor FOB.
 - Personas naturales: SUNAT oculta su nombre (Ley 29733); van a `PN`, fuera de los rankings.
+
+## Conexión desde Power BI (se actualiza sola)
+
+Cada tabla se lee desde GitHub con **Obtener datos → Web**:
+
+```
+https://raw.githubusercontent.com/RONALDCRUZ99/analisis-agroexportaciones-peru/main/data/public/oro/<tabla>.csv
+```
+
+Al pulsar **Actualizar**, Power BI trae el último mes publicado por la tarea mensual.

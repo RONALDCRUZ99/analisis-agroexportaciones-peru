@@ -57,3 +57,15 @@ agrega otra que la corrige.
   que el filtro de Power BI se ordene y arranque con los principales.
 - **Descartado:** consultar Aduanet (cruce empresa × producto); la consulta histórica tiene CAPTCHA y se prefirió
   no depender de descargas manuales. El ranking de empresas se muestra por sector y por país destino.
+
+## D-009 · Actualización mensual (2026-12-30)
+
+- **Pedido del usuario:** que los datos se actualicen mes a mes, porque las campañas van mes a mes.
+- **Fuentes mensuales:** SUNAT cuadro **G7** (principales subpartidas, valor FOB por mes, 2005 al último mes cerrado)
+  y BCRP (serie mensual). Anuales: SUNAT **G9** (todas las subpartidas con peso neto → precio por kilo) y el anuario
+  (empresas, países, aduanas), que se refrescan solos cuando SUNAT publica el año.
+- **Automatización:** GitHub Actions el día 20 de cada mes (`.github/workflows/mensual.yml`): extrae, transforma,
+  corre calidad y pruebas y publica solo si todo pasa y hay datos nuevos.
+- **Power BI:** lee los CSV desde GitHub (raw.githubusercontent.com); «Actualizar» trae el último mes publicado.
+- **Formato:** en G7/G9 la subpartida viene como número entero (se rellena a 10 dígitos) y los títulos dicen «miles de
+  US$» y «toneladas», pero las celdas están en US$ y kilos (validado contra el anuario: arándano 2025 = 2 438 M).

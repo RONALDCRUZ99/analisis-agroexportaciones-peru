@@ -1,0 +1,62 @@
+# Actualización mensual de la capa oro (D-009): SUNAT publica el cuadro G7 (exportaciones por subpartida y mes) cada
+# mes; el BCRP, su serie mensual. Corre el día 20 de cada mes a las 08:00 de Lima (13:00 UTC) y a pedido.
+name: Actualización mensual
+
+on:
+  schedule:
+    - cron: "0 13 20 * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write  # solo para guardar la capa oro actualizada en este repositorio
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  etl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Dependencias
+        run: pip install -r requirements.txt
+
+      - name: Extraer (anuarios SUNAT, cuadros mensuales, BCRP)
+        run: |
+          python -m etl.extraer
+          python -m etl.mensual
+          python -m etl.bcrp
+
+      - name: Transformar y construir la capa oro
+        run: |
+          python -m etl.leer
+          python -m etl.empresas
+          python -m etl.productos
+          python -m etl.oro
+
+      - name: Calidad y pruebas (si fallan, no se publica)
+        run: |
+          python -m etl.calidad
+          python -m pytest -q
+
+      - name: Publicar si hay cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/public docs/CALIDAD.md
+          if git diff --cached --quiet; then
+            echo "Sin cambios: SUNAT y BCRP aún no publican un mes nuevo."
+          else
+            MES=$(python -c "import csv;f=list(csv.DictReader(open('data/public/oro/h_producto_mensual.csv')));m=max((int(r['anio']),int(r['mes'])) for r in f);print(f'{m[1]:02d}/{m[0]}')")
+            git commit -m "Datos: actualización mensual (SUNAT hasta $MES)"
+            git push
+          fi
