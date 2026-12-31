@@ -5,6 +5,7 @@ Dimensiones (catálogos, una fila por elemento):
   d_producto  codigo, descripcion, cultivo, presentacion, capitulo
   d_empresa   id_empresa, empresa, variantes, regla, es_agro                  ← resolución D-006
   d_pais      pais
+  d_aduana    aduana, es_paita                                              ← foco Piura
 Hechos (valores FOB en US$, un año por fila):
   h_producto        anio, codigo, valor_fob                 (500 productos no tradicionales; agro)
   h_producto_pais   anio, pais, codigo, valor_fob           (principales subpartidas por país destino; agro)
@@ -72,7 +73,13 @@ def construir() -> dict[str, int]:
     con.execute(f"""CREATE TABLE d_empresa AS
         SELECT e.*, e.id_empresa IN (SELECT id_empresa FROM h_empresa_agro) es_agro
         FROM read_csv('{(PUBLIC / 'empresas.csv').as_posix()}') e""")
+    # Fila para el «RESTO» del ranking agro (las empresas fuera del top 10), para que Power BI no lo deje en blanco
+    con.execute("""INSERT INTO d_empresa SELECT 'RESTO', 'Resto de empresas (fuera del top 10)', '', '', true
+                   WHERE NOT EXISTS (SELECT 1 FROM d_empresa WHERE id_empresa = 'RESTO')""")
     con.execute("CREATE TABLE d_pais AS SELECT DISTINCT pais FROM mapa_pais ORDER BY 1")
+    con.execute("""CREATE TABLE d_aduana AS
+        SELECT DISTINCT aduana, aduana = 'PAITA' es_paita FROM (SELECT aduana FROM h_aduana UNION SELECT aduana FROM h_producto_aduana)
+        ORDER BY 1""")
     # Orden del filtro: los 4 principales primero; luego secundarios por valor del último año (mayor primero).
     con.execute(f"""CREATE TABLE d_cultivo AS
         WITH v AS (SELECT p.cultivo, sum(h.valor_fob) FILTER (h.anio = (SELECT max(anio) FROM h_producto)) ultimo
@@ -83,7 +90,7 @@ def construir() -> dict[str, int]:
                                   CASE WHEN c.grupo = 'Principal' THEN c.orden END, v.ultimo DESC NULLS LAST) orden
         FROM c LEFT JOIN v USING (cultivo) ORDER BY orden""")
 
-    tablas = ["d_cultivo", "d_producto", "d_empresa", "d_pais", "h_producto", "h_producto_pais", "h_empresa_agro",
+    tablas = ["d_cultivo", "d_producto", "d_empresa", "d_pais", "d_aduana", "h_producto", "h_producto_pais", "h_empresa_agro",
               "h_empresa_pais", "h_aduana", "h_producto_aduana"]
     filas = {}
     for t in tablas:
