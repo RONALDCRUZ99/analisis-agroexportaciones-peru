@@ -7,7 +7,8 @@ gana. Lo que no está en la tabla cae en «Otros agro» con su capítulo, para q
 Alcance agro (aproximación al sector agropecuario de SUNAT): capítulos 01–24 del arancel, sin pesca ni sus
 derivados (cap. 03, 1604, 1605, 2301) ni algas (1212.2).
 
-Salida: data/public/productos.csv (codigo, descripcion, cultivo, presentacion, capitulo).
+Salidas: data/public/productos.csv (codigo, descripcion, cultivo, presentacion, capitulo) y
+data/public/cultivos.csv (cultivo, grupo Principal/Secundario/Otros agro, orden) para el filtro del tablero (D-008).
 Uso: python -m etl.productos
 """
 from __future__ import annotations
@@ -60,6 +61,9 @@ PRESENTACIONES = {
 
 EXCLUIR = ("03", "1604", "1605", "2301", "12122")
 
+# D-008: el filtro del tablero arranca con estos cuatro; el resto son secundarios (selección múltiple).
+PRINCIPALES = ["Uva", "Arándano", "Palta", "Mango"]
+
 
 def _mejor(codigo: str, tabla: dict[str, str]) -> str | None:
     candidatos = [p for p in tabla if codigo.startswith(p)]
@@ -82,6 +86,13 @@ def generar() -> list[tuple]:
         WHERE codigo IS NOT NULL GROUP BY 1 ORDER BY 1""").fetchall()
     salida = [(c, d, *clasificar(c), c[:2]) for c, d in filas if es_agro(c)]
     PUBLIC.mkdir(parents=True, exist_ok=True)
+    cultivos = sorted({x[2] for x in salida}, key=lambda c: (c.startswith("Otros"), c))
+    with (PUBLIC / "cultivos.csv").open("w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["cultivo", "grupo", "orden"])
+        orden = PRINCIPALES + [c for c in cultivos if c not in PRINCIPALES]
+        for i, c in enumerate(orden, 1):
+            w.writerow([c, "Principal" if c in PRINCIPALES else "Otros agro" if c.startswith("Otros") else "Secundario", i])
     with (PUBLIC / "productos.csv").open("w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)
         w.writerow(["codigo", "descripcion", "cultivo", "presentacion", "capitulo"])

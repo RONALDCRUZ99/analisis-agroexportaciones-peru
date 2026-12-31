@@ -48,3 +48,12 @@ agrega otra que la corrige.
   fresco, congelado y en conserva suman al cultivo «Mango». Lo no listado cae en «Otros agro (cap. XX)».
 - **Alcance agro:** capítulos 01–24 sin pesca ni derivados (03, 1604, 1605, 2301) ni algas. Validación: cubre
   entre el 96,2 % y el 99,9 % del total agropecuario no tradicional que publica SUNAT (2010–2025).
+
+## D-008 · Filtro por cultivo con cuatro principales por defecto (2026-12-30)
+
+- **Decisión del usuario:** el tablero filtra por cultivo; por defecto muestra **uva, arándano, palta y mango**
+  (los cuatro principales de la fruta fresca); el resto son secundarios y se agregan con selección múltiple.
+- **Implementación:** la dimensión de cultivos lleva `grupo` (Principal / Secundario / Otros agro) y `orden`, para
+  que el filtro de Power BI se ordene y arranque con los principales.
+- **Descartado:** consultar Aduanet (cruce empresa × producto); la consulta histórica tiene CAPTCHA y se prefirió
+  no depender de descargas manuales. El ranking de empresas se muestra por sector y por país destino.
