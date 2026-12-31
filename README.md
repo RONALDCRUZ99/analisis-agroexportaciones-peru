@@ -3,7 +3,12 @@
 Analítica con datos públicos del comercio exterior agrario del Perú, con foco en Piura: qué productos crecen, a
 qué mercados vendemos, qué empresas lideran y cómo se mueven precios y campañas.
 
-**Estado:** ✅ [Plan 0](docs/PLAN-0.md) preguntas y fuentes · ✅ [Plan 1](docs/PLAN-1.md) ETL · ✅ [Plan 2](docs/PLAN-2.md) análisis → [hallazgos](docs/HALLAZGOS.md) · 🔄 [Plan 3](docs/PLAN-3.md) Power BI (5 páginas; ranking por cultivo con fuentes secundarias, D-010) ([guía](docs/POWERBI.md)) · decisiones en [docs/DECISIONES.md](docs/DECISIONES.md)
+**Estado:** ✅ [Plan 0](docs/PLAN-0.md) preguntas y fuentes · ✅ [Plan 1](docs/PLAN-1.md) ETL · ✅ [Plan 2](docs/PLAN-2.md) análisis → [hallazgos](docs/HALLAZGOS.md) · 🔄 [Plan 3](docs/PLAN-3.md) Power BI (5 páginas; ranking por cultivo con fuentes secundarias, D-010) ([guía](docs/POWERBI.md)) · 🔄 [Plan 4](docs/PLAN-4.md) publicación web y documentación · decisiones en [docs/DECISIONES.md](docs/DECISIONES.md)
+
+## Documentación
+
+- [Metodología](docs/METODOLOGIA.md): de la fuente al tablero (fuentes, ETL, calidad, modelo, diseño y límites)
+- [Fichas de indicadores](docs/INDICADORES.md): las 47 medidas con su tipo (KRI, RI…), fórmula y por qué se calculan así
 
 ## Fuentes
 

@@ -1,37 +1,43 @@
 table _Medidas
-	lineageTag: 1840e6b5-3f45-4949-a0f8-3cd0612e4a81
+	lineageTag: 7ce64749-ed56-4b16-ac4e-af86f4ca259e
 
+	/// [KRI · Suma] ¿Cuánto vendió el Perú al exterior, en dólares, en el periodo y los cultivos elegidos? Suma del valor FOB de las subpartidas agro del cuadro mensual G7 de SUNAT.
 	measure 'Exportación US$' = SUM ( h_producto_mensual[valor_fob] )
 		formatString: #,0
 		displayFolder: 1 Valor
-		lineageTag: 59340419-2d2e-4698-80c3-ea3d87819f53
+		lineageTag: 56e04574-2a77-4822-bb42-4c16448ac01d
 
+	/// [KRI · Suma] Lo mismo que Exportación US$, en millones para leerlo de un vistazo. Exportación US$ ÷ 1 000 000.
 	measure 'Exportación millones US$' = DIVIDE ( [Exportación US$], 1e6 )
 		formatString: #,0.0
 		displayFolder: 1 Valor
-		lineageTag: 1dddad09-6dd1-4744-9b88-ce28ac4c8e41
+		lineageTag: ec410ff6-9ce1-4a07-b3fc-52463c202d31
 
+	/// [RI · Suma] ¿Cómo se reparte la venta a lo largo del año? Es la curva de la campaña. La misma Exportación millones US$, puesta en un eje de meses.
 	measure 'Exportación mensual millones US$' = [Exportación millones US$]
 		formatString: #,0.0
 		displayFolder: 1 Valor
-		lineageTag: 9bab116f-7167-4333-959f-021f8614b572
+		lineageTag: b88279a0-176c-43cf-bb19-a20b35a5385f
 
+	/// [Cálculo · Posición] ¿Hasta qué mes hay datos del año elegido? El mayor mes con datos en el G7 para ese año, sin importar los demás filtros.
 	measure 'Último mes del año' =
 			VAR anio = MAX ( d_anio[anio] )
 			RETURN
 			    CALCULATE ( MAX ( h_producto_mensual[mes] ), ALL ( h_producto_mensual ), h_producto_mensual[anio] = anio )
 		formatString: 0
 		displayFolder: 1 Valor
-		lineageTag: d42b4abd-db77-4459-9f19-46b7ff284a0a
+		lineageTag: 63e5065d-8d1f-4da6-976f-c9087bfc9731
 
+	/// [Formato · Texto] ¿Qué periodo se está comparando? (p. ej. «Ene–set 2026»). Si el año está completo, «Año 2025»; si no, «Ene–<último mes> <año>».
 	measure 'Periodo' =
 			VAR anio = MAX ( d_anio[anio] )
 			VAR mes = [Último mes del año]
 			RETURN
 			    IF ( ISBLANK ( mes ), BLANK (), IF ( mes = 12, "Año " & anio, "Ene–" & FORMAT ( DATE ( anio, mes, 1 ), "mmm" ) & " " & anio ) )
 		displayFolder: 1 Valor
-		lineageTag: b7b8dfdc-90ac-459c-9064-08333f2a4300
+		lineageTag: 4257a2ca-abe3-40c9-9e15-d283b57f716d
 
+	/// [Cálculo · Suma] ¿Cuánto se vendió en el mismo periodo del año anterior? Exportación US$ del año − 1, solo de enero hasta el Último mes del año elegido.
 	measure 'Exportación año anterior' =
 			VAR anio = MAX ( d_anio[anio] )
 			VAR mes = [Último mes del año]
@@ -39,66 +45,77 @@ table _Medidas
 			    CALCULATE ( [Exportación US$], FILTER ( ALL ( d_anio ), d_anio[anio] = anio - 1 ), FILTER ( ALL ( d_mes ), d_mes[mes] <= mes ) )
 		formatString: #,0
 		displayFolder: 1 Valor
-		lineageTag: b4077050-0d4e-4352-be17-cf7237988a8f
+		lineageTag: 9a8305c1-453f-4861-9dcf-514550add230
 
+	/// [KRI · Variación] ¿Cuánto creció o cayó la exportación frente al mismo periodo del año anterior? (Exportación US$ − Exportación año anterior) ÷ Exportación año anterior.
 	measure 'Variación %' = DIVIDE ( [Exportación US$] - [Exportación año anterior], [Exportación año anterior] )
 		formatString: 0.0%
 		displayFolder: 1 Valor
-		lineageTag: c6af6770-86c2-40ab-bfb8-d9316f82b536
+		lineageTag: e899abdd-1eb0-4e9e-9261-4de0f95eb7d7
 
+	/// [RI · Proporción] ¿Qué parte de toda la agroexportación es este cultivo o producto? Exportación US$ del cultivo ÷ Exportación US$ de todos los cultivos (ALL quita el filtro de cultivo).
 	measure 'Participación %' = DIVIDE ( [Exportación US$], CALCULATE ( [Exportación US$], ALL ( d_cultivo ), ALL ( d_producto ) ) )
 		formatString: 0.0%
 		displayFolder: 1 Valor
-		lineageTag: 827f3f7e-c914-403c-abf1-91d1078ad783
+		lineageTag: c5f0f1cc-6609-4021-93b3-366f9a279487
 
+	/// [KRI · Suma] ¿Cuánto suma la agroexportación no tradicional según el Banco Central? Suma de la serie mensual PN38830BM del BCRP (ya viene en millones).
 	measure 'Agro total BCRP millones US$' = SUM ( h_agro_mensual[valor_musd] )
 		formatString: #,0.0
 		displayFolder: 1 Valor
-		lineageTag: 407838d7-a981-40a0-bc74-13c000abe6df
+		lineageTag: 62d0db90-f597-4fdc-8fb8-c6bf9acee25f
 
+	/// [Formato · Texto] ¿Cuál es el último mes publicado por SUNAT? El mes más reciente del G7, sin filtros, como texto («setiembre 2026»).
 	measure 'Último mes SUNAT' =
 			VAR anio = CALCULATE ( MAX ( h_producto_mensual[anio] ), ALL ( h_producto_mensual ) )
 			VAR mes = CALCULATE ( MAX ( h_producto_mensual[mes] ), ALL ( h_producto_mensual ), h_producto_mensual[anio] = anio )
 			RETURN
 			    FORMAT ( DATE ( anio, mes, 1 ), "mmmm yyyy" )
 		displayFolder: 1 Valor
-		lineageTag: a8c4cfe6-7cd6-4757-a3a0-740e315a9414
+		lineageTag: ff24877a-0c62-42a0-99d9-acc03cdd2c38
 
+	/// [RI · Suma] ¿Cuántas toneladas se exportaron? Suma del peso neto (kg) del cuadro anual G9 ÷ 1 000.
 	measure 'Peso toneladas' = DIVIDE ( SUM ( h_producto_peso[peso_kg] ), 1000 )
 		formatString: #,0
 		displayFolder: 2 Peso y precio
-		lineageTag: 4aa2972e-4e7e-4bb5-9867-4369a2232f0d
+		lineageTag: db144dc7-fe28-472c-bb65-2b02d8929979
 
+	/// [RI · Razón] ¿A cuánto se vendió en promedio cada kilo? Σ valor FOB ÷ Σ peso neto, ambos del G9 (suma de dólares sobre suma de kilos).
 	measure 'Precio US$/kg' = DIVIDE ( SUM ( h_producto_peso[valor_fob] ), SUM ( h_producto_peso[peso_kg] ) )
 		formatString: 0.00
 		displayFolder: 2 Peso y precio
-		lineageTag: ea509841-d142-41d4-b75e-806fa339801b
+		lineageTag: d18b19c5-1bbd-4e83-878f-e52047523cfb
 
+	/// [Formato · Texto] Peso toneladas para la tarjeta («<n> mil t» o «al cierre del año»). Peso toneladas ÷ 1 000 con el sufijo «mil t»; si no hay dato, el aviso.
 	measure 'Volumen texto' =
 			VAR t = [Peso toneladas]
 			RETURN
 			    IF ( ISBLANK ( t ), "al cierre del año", FORMAT ( t / 1000, "#,0" ) & " mil t" )
 		displayFolder: 2 Peso y precio
-		lineageTag: 08937d75-aec4-4392-844a-8d58df28bb35
+		lineageTag: 2e99c267-d497-4a04-bc3d-557f2b1a9633
 
+	/// [Formato · Texto] Precio US$/kg para la tarjeta, o «al cierre del año». Precio con dos decimales y «US$/kg»; si no hay dato, el aviso.
 	measure 'Precio texto' =
 			VAR p = [Precio US$/kg]
 			RETURN
 			    IF ( ISBLANK ( p ), "al cierre del año", FORMAT ( p, "0.00" ) & " US$/kg" )
 		displayFolder: 2 Peso y precio
-		lineageTag: 04666a61-6ff9-487a-a015-d7ed698d2782
+		lineageTag: c42cef97-fcb3-4809-9221-feadce9ffe97
 
+	/// [Formato · Texto] Verde si la variación es positiva o cero; rojo si es negativa. Condición sobre Variación %.
 	measure 'Color variación' = IF ( [Variación %] >= 0, "#2E7D32", "#C62828" )
 		displayFolder: 3 Formato
-		lineageTag: aae03f00-13ee-42d8-9200-4bab319f3408
+		lineageTag: dd9be372-7849-40cb-b271-ad9c639f8ff2
 
+	/// [Formato · Texto] La variación con flecha («▲ 15,4 %»). Flecha según el signo + valor absoluto con un decimal.
 	measure 'Variación texto' =
 			VAR v = [Variación %]
 			RETURN
 			    IF ( ISBLANK ( v ), BLANK (), IF ( v >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( v ), "0.0%" ) )
 		displayFolder: 3 Formato
-		lineageTag: e751531b-d578-4069-a885-1c3dddc3e8cb
+		lineageTag: 5caec02f-e53d-49dc-84b8-eefc746de0ed
 
+	/// [Formato · Texto] Ficha visual de cada cultivo: ícono, valor, variación, precio y participación. Arma una imagen SVG con las medidas del cultivo y la entrega como dirección de imagen (ImageUrl).
 	measure 'SVG Cultivo' =
 			VAR cultivo = SELECTEDVALUE ( d_cultivo[cultivo] )
 			VAR icono = SWITCH ( cultivo, "Uva", "<path d='M12 6.8V3M12 4.5c1.4-1.3 3.4-1.4 5-.3'/><circle cx='8' cy='9' r='1.9'/><circle cx='12' cy='9' r='1.9'/><circle cx='16' cy='9' r='1.9'/><circle cx='10' cy='12.8' r='1.9'/><circle cx='14' cy='12.8' r='1.9'/><circle cx='12' cy='16.6' r='1.9'/>", "Arándano", "<circle cx='12' cy='13.5' r='7'/><path d='M9 8.2 10 5.6l2 1.6 2-1.6 1 2.6'/><path d='M8.6 15.2a3.6 3.6 0 0 0 2.2 1.9'/>", "Palta", "<path d='M12 3c-2.6 0-4.1 3-5 6.5C6 13.3 5 14.8 5 16.6a7 7 0 0 0 14 0c0-1.8-1-3.3-2-7.1C16.1 6 14.6 3 12 3z'/><circle cx='12' cy='15.8' r='2.8'/>", "Mango", "<path d='M5.2 17.8C3.4 13.6 5.6 7.6 10.6 5.6c4.4-1.8 8.6.4 8.9 4.6.4 5.4-4.6 10.4-9.8 10.8-2.2.2-3.7-.9-4.5-3.2z'/><path d='M16.4 6.4c.2-1.6 1.4-2.8 3.2-3 .1 1.6-1.1 2.8-3.2 3'/>", "Cacao", "<path d='M12 2.5c3.4 2.5 5 6 5 9.5s-1.6 7-5 9.5c-3.4-2.5-5-6-5-9.5s1.6-7 5-9.5z'/><path d='M12 3v18M9.6 5.6c-.9 4-.9 8.8 0 12.8M14.4 5.6c.9 4 .9 8.8 0 12.8'/>", "Café", "<path d='M7.4 4.6c4-2.6 10 .4 11.6 5.4s-1 9.6-5 10.1S4.4 18 3.5 13.5 4.4 6.5 7.4 4.6z'/><path d='M7.6 5.2c2.6 3.4 1.6 6 4.1 8.6s5.1 3 5.6 6'/>", "Banano", "<path d='M4.5 6.5c.8 7.2 6.2 11.8 13.6 10.8 1.4-.2 2.4-.9 2.9-1.9-6 .4-11-3.1-13.6-9.4z'/><path d='M4.5 6.5 4 4.5M7.4 6c1.6 4.8 5.2 8 10.3 9'/>", "Limón", "<circle cx='12' cy='12' r='8.5'/><circle cx='12' cy='12' r='5.5'/><path d='M12 6.5v11M6.5 12h11M8.1 8.1l7.8 7.8M15.9 8.1l-7.8 7.8'/>", "Mandarina", "<circle cx='12' cy='12' r='8.5'/><circle cx='12' cy='12' r='5.5'/><path d='M12 6.5v11M6.5 12h11M8.1 8.1l7.8 7.8M15.9 8.1l-7.8 7.8'/>", "Naranja", "<circle cx='12' cy='12' r='8.5'/><circle cx='12' cy='12' r='5.5'/><path d='M12 6.5v11M6.5 12h11M8.1 8.1l7.8 7.8M15.9 8.1l-7.8 7.8'/>", "Espárrago", "<path d='M12 21V9M12 9c-1.6-1.4-1.6-4.6 0-6 1.6 1.4 1.6 4.6 0 6M9.6 12.5 12 14l2.4-1.5M9.8 16.5 12 18l2.2-1.5'/><path d='M7 21h10'/>", "<path d='M12 20v-8M12 12C12 8.5 9.5 6 5.5 6c0 3.5 2.5 6 6.5 6M12 10.5c0-3 2-5.5 6-5.5 0 3-2 5.5-6 5.5'/><path d='M5 20.5h14'/>" )
@@ -121,34 +138,40 @@ table _Medidas
 			RETURN
 			    IF ( ISBLANK ( fob ), BLANK (), "data:image/svg+xml;utf8," & SUBSTITUTE ( SUBSTITUTE ( svg, "%", "%25" ), "#", "%23" ) )
 		displayFolder: 3 Formato
-		lineageTag: c42ce036-c426-4687-801c-7c17f0ca4537
+		lineageTag: 1d1f8176-fab2-416a-a9e4-361b59f61d3e
 		dataCategory: ImageUrl
 
+	/// [RI · Suma] ¿Cuánto exportó cada empresa en el sector agropecuario no tradicional? Suma del valor FOB del cuadro «principales empresas por sector» del anuario SUNAT.
 	measure 'Exportación empresa US$' = SUM ( h_empresa_agro[valor_fob] )
 		formatString: #,0
 		displayFolder: 4 Empresas
-		lineageTag: 0aa69fc0-78f4-4b0c-ae4a-456e608438cf
+		lineageTag: ba508970-4a0b-4291-8507-b56f1805168f
 
+	/// [RI · Suma] Exportación empresa US$ en millones. Exportación empresa US$ ÷ 1 000 000.
 	measure 'Exportación empresa millones US$' = DIVIDE ( [Exportación empresa US$], 1e6 )
 		formatString: #,0.0
 		displayFolder: 4 Empresas
-		lineageTag: dbb45378-cdf4-4fe2-a8bf-e98339d0ae78
+		lineageTag: 5d84bf39-2a50-45f2-b978-2586998f018d
 
+	/// [RI · Suma] La venta de cada una de las 10 primeras, sin la fila RESTO. Exportación empresa millones US$, en blanco cuando la fila es RESTO.
 	measure 'Top 10 millones US$' = IF ( SELECTEDVALUE ( d_empresa[id_empresa] ) = "RESTO", BLANK (), [Exportación empresa millones US$] )
 		formatString: #,0.0
 		displayFolder: 4 Empresas
-		lineageTag: b1541ef4-62c3-4068-87b0-6304bc5f33f9
+		lineageTag: dc80b8c6-355f-4de5-acd8-b9b64a65c724
 
+	/// [RI · Posición] ¿En qué lugar del ranking agro quedó la empresa ese año? El rango que publica SUNAT (MIN para que una empresa unificada muestre su mejor puesto).
 	measure 'Puesto' = MIN ( h_empresa_agro[rango] )
 		formatString: 0
 		displayFolder: 4 Empresas
-		lineageTag: 5a31bf38-8f93-4348-99b2-c25c037441ea
+		lineageTag: bb014ed3-3879-4451-85cf-08b75d1677fd
 
+	/// [RI · Proporción] ¿Qué parte de toda la agroexportación hizo esta empresa? Exportación de la empresa ÷ exportación de todas las empresas (incluido RESTO).
 	measure 'Participación empresa %' = DIVIDE ( [Exportación empresa US$], CALCULATE ( [Exportación empresa US$], ALL ( d_empresa ) ) )
 		formatString: 0.0%
 		displayFolder: 4 Empresas
-		lineageTag: bdf29fc5-f59a-4d03-a7fd-d166847594ae
+		lineageTag: 679bb8fe-6ace-4b02-b484-27db114e3364
 
+	/// [KRI · Proporción] ¿Qué tan concentrado está el sector? Parte del agro que hacen las 10 primeras. Exportación de todas menos RESTO ÷ exportación total.
 	measure 'Top 10 % del agro' =
 			DIVIDE (
 			    CALCULATE ( [Exportación empresa US$], d_empresa[id_empresa] <> "RESTO" ),
@@ -156,57 +179,67 @@ table _Medidas
 			)
 		formatString: 0.0%
 		displayFolder: 4 Empresas
-		lineageTag: 3a3c03cc-3f96-4bf4-bd9c-d0021db10272
+		lineageTag: 29f77841-d46b-4bfd-a45a-e2d287331146
 
+	/// [Formato · Texto] ¿Qué empresa ocupó el puesto 1? La empresa cuyo rango es 1 en el año elegido.
 	measure 'Líder del año' =
 			VAR lider = FILTER ( ALL ( d_empresa ), CALCULATE ( MIN ( h_empresa_agro[rango] ) ) = 1 )
 			RETURN
 			    MAXX ( lider, d_empresa[empresa] )
 		displayFolder: 4 Empresas
-		lineageTag: 6339544b-151d-4801-b46e-e346cd6b5d88
+		lineageTag: 8441bb43-a578-45cb-8304-8ec5a52b62c8
 
+	/// [KRI · Suma] Total del sector según el cuadro de empresas. Exportación empresa millones US$ sin filtro de empresa.
 	measure 'Total agro empresas millones US$' = CALCULATE ( [Exportación empresa millones US$], ALL ( d_empresa ) )
 		formatString: #,0.0
 		displayFolder: 4 Empresas
-		lineageTag: fedb2cad-8e35-48b1-b375-c75fdd38e6e0
+		lineageTag: 2c25f03b-e317-4186-b73d-571a6c0949b7
 
+	/// [RI · Suma] ¿Cuánto exportó la empresa a cada país? Suma del cuadro «principales exportadores no tradicionales por país» ÷ 1 000 000.
 	measure 'Exportación empresa a destino millones US$' = DIVIDE ( SUM ( h_empresa_pais[valor_fob] ), 1e6 )
 		formatString: #,0.0
 		displayFolder: 4 Empresas
-		lineageTag: edffe1cc-4a1c-42eb-af8d-906bc5cdf003
+		lineageTag: 7fa51b7e-faaf-45b0-88b9-4f5472f3b80b
 
+	/// [RI · Suma] ¿Cuánto compró cada país de los cultivos elegidos? Suma del cuadro «principales subpartidas no tradicionales por país» ÷ 1 000 000.
 	measure 'Exportación a destino millones US$' = DIVIDE ( SUM ( h_producto_pais[valor_fob] ), 1e6 )
 		formatString: #,0.0
 		displayFolder: 5 Mercados
-		lineageTag: c22cd02a-ad7c-4058-bd43-2dddc887e1fa
+		lineageTag: c126910b-2486-464a-9162-36e14234df94
 
+	/// [RI · Proporción] ¿Qué parte de lo exportado fue a cada país? Venta al país ÷ venta a todos los países (ALL sobre d_pais).
 	measure 'Participación destino %' = DIVIDE ( SUM ( h_producto_pais[valor_fob] ), CALCULATE ( SUM ( h_producto_pais[valor_fob] ), ALL ( d_pais ) ) )
 		formatString: 0.0%
 		displayFolder: 5 Mercados
-		lineageTag: f0daec88-32f3-44bb-9960-37152efedfd1
+		lineageTag: 6ea16792-7247-4f58-92e3-ee0620cc47ac
 
+	/// [RI · Conteo] ¿A cuántos países se vendió? Conteo de países distintos con valor mayor que cero.
 	measure 'Países de destino' = CALCULATE ( DISTINCTCOUNT ( h_producto_pais[pais] ), h_producto_pais[valor_fob] > 0 )
 		formatString: 0
 		displayFolder: 5 Mercados
-		lineageTag: bc59c551-d4e7-4b2a-8f51-6c9502237363
+		lineageTag: 8f710ac3-e34d-414d-80ad-1fe8794854dc
 
+	/// [Formato · Texto] País que más compró y su parte («<país> · <n> %»). TOPN 1 por venta al destino, con su participación.
 	measure 'Principal destino' =
 			VAR top = TOPN ( 1, FILTER ( ALL ( d_pais ), [Exportación a destino millones US$] > 0 ), [Exportación a destino millones US$], DESC )
 			RETURN
 			    MAXX ( top, d_pais[pais] ) & " · " & FORMAT ( MAXX ( top, [Participación destino %] ), "0%" )
 		displayFolder: 5 Mercados
-		lineageTag: e5b5b989-8c63-4336-9df7-bfb778406cb1
+		lineageTag: 21234a89-74b3-4772-93f4-bca23eceb32d
 
+	/// [KRI · Suma] ¿Cuánto se exportó por la aduana de Paita en el año, de todos los sectores? Valor FOB de la aduana PAITA, fila anual (trimestre 0) ÷ 1 000 000.
 	measure 'Paita total millones US$' = DIVIDE ( CALCULATE ( SUM ( h_aduana[valor_fob] ), d_aduana[aduana] = "PAITA", h_aduana[trimestre] = 0 ), 1e6 )
 		formatString: #,0.0
 		displayFolder: 6 Piura (Paita)
-		lineageTag: 56c648aa-091c-4ef1-ac20-315a6554b14a
+		lineageTag: aec0ca0e-97c0-4178-af8d-5eefca936734
 
+	/// [RI · Suma] ¿Cómo se reparte el año de Paita por trimestre? Valor FOB de PAITA en las filas de trimestre 1 a 4.
 	measure 'Paita trimestral millones US$' = DIVIDE ( CALCULATE ( SUM ( h_aduana[valor_fob] ), d_aduana[aduana] = "PAITA", h_aduana[trimestre] > 0 ), 1e6 )
 		formatString: #,0.0
 		displayFolder: 6 Piura (Paita)
-		lineageTag: 61ca06e5-0685-4680-88fd-95264f300806
+		lineageTag: 2f96eb34-6014-4948-b855-da8f66fa970d
 
+	/// [KRI · Proporción] ¿Qué parte de toda la exportación peruana sale por Paita? Paita anual ÷ todas las aduanas, anual.
 	measure 'Peso de Paita en el Perú %' =
 			DIVIDE (
 			    CALCULATE ( SUM ( h_aduana[valor_fob] ), d_aduana[aduana] = "PAITA", h_aduana[trimestre] = 0 ),
@@ -214,23 +247,27 @@ table _Medidas
 			)
 		formatString: 0.0%
 		displayFolder: 6 Piura (Paita)
-		lineageTag: fc72875b-6bd8-4b04-8a65-102bc64ba061
+		lineageTag: 49b2fe4d-f437-4b2f-9dbe-6cdae792967f
 
+	/// [RI · Suma] ¿Cuánto de los principales productos agro sale por Paita? Suma del cuadro «principales productos por aduana», aduana PAITA ÷ 1 000 000.
 	measure 'Paita agro millones US$' = DIVIDE ( CALCULATE ( SUM ( h_producto_aduana[valor_fob] ), d_aduana[aduana] = "PAITA" ), 1e6 )
 		formatString: #,0.0
 		displayFolder: 6 Piura (Paita)
-		lineageTag: d9ed9f03-bdeb-4f6c-8ed1-bab3d7348e7a
+		lineageTag: a2cf5f1d-fdf0-4013-9c99-096868400fe6
 
+	/// [RI · Suma] ¿Cuánto exportó cada empresa del top 10 de un cultivo? Valor FOB publicado por Redagrícola / Fresh Fruit Perú ÷ 1 000 000.
 	measure 'Ranking millones US$' = DIVIDE ( SUM ( h_ranking_cultivo[valor_fob] ), 1e6 )
 		formatString: #,0.0
 		displayFolder: 7 Ranking por cultivo
-		lineageTag: c63cd797-7974-48b2-9cfb-075093aa13c5
+		lineageTag: 034851ab-81d4-403f-bfa3-d90a32522dca
 
+	/// [Cálculo · Suma] Venta de la empresa en el cultivo el año anterior, según la misma fuente. Valor FOB del año anterior publicado ÷ 1 000 000.
 	measure 'Ranking año anterior millones US$' = DIVIDE ( SUM ( h_ranking_cultivo[valor_fob_anterior] ), 1e6 )
 		formatString: #,0.0
 		displayFolder: 7 Ranking por cultivo
-		lineageTag: c83f1447-fd9a-4c02-9ae6-f6da201c28bf
+		lineageTag: 34544e7c-91d7-401d-ac8d-0061e6dc2c7f
 
+	/// [RI · Variación] ¿Cuánto creció la empresa (o el top 10) en ese cultivo? (Σ valor − Σ valor anterior) ÷ Σ valor anterior.
 	measure 'Ranking variación %' =
 			DIVIDE (
 			    SUM ( h_ranking_cultivo[valor_fob] ) - SUM ( h_ranking_cultivo[valor_fob_anterior] ),
@@ -238,36 +275,42 @@ table _Medidas
 			)
 		formatString: 0.0%
 		displayFolder: 7 Ranking por cultivo
-		lineageTag: 1e56704d-db73-4fe7-a7b3-440c1a410a4f
+		lineageTag: 04fa406c-a925-4640-a774-c484acf2a6ec
 
+	/// [RI · Suma] ¿Cuántas toneladas exportó cada empresa en el cultivo? Volumen publicado (kg) ÷ 1 000.
 	measure 'Ranking toneladas' = DIVIDE ( SUM ( h_ranking_cultivo[volumen_kg] ), 1000 )
 		formatString: #,0
 		displayFolder: 7 Ranking por cultivo
-		lineageTag: 632f0b4b-a4fb-4f9e-9c17-f3e0e8a61122
+		lineageTag: 55abd174-a16c-47c0-9461-203bf015a795
 
+	/// [RI · Razón] ¿A cuánto vendió cada empresa el kilo de ese cultivo? Σ valor ÷ Σ kilos de la misma fuente.
 	measure 'Ranking precio US$/kg' = DIVIDE ( SUM ( h_ranking_cultivo[valor_fob] ), SUM ( h_ranking_cultivo[volumen_kg] ) )
 		formatString: 0.00
 		displayFolder: 7 Ranking por cultivo
-		lineageTag: 9a7af83c-2c8e-4a21-a052-6af2067ec22b
+		lineageTag: 44a8bab2-c422-4223-94d1-054565422ead
 
+	/// [RI · Proporción] ¿Qué parte del cultivo exportó la empresa? Valor de la empresa ÷ total del cultivo publicado por la MISMA fuente (calculado en el ETL).
 	measure 'Ranking % del cultivo' = SUM ( h_ranking_cultivo[part_cultivo] )
 		formatString: 0.0%
 		displayFolder: 7 Ranking por cultivo
-		lineageTag: a17b24fe-d256-4e06-b4a3-a31572cb6ddd
+		lineageTag: 934b56be-d9b8-41f1-95e0-b1a49610c184
 
+	/// [KRI · Suma] ¿Cuánto exportó el cultivo en total, según la fuente del ranking? Total del cultivo publicado por Redagrícola ÷ 1 000 000.
 	measure 'Total del cultivo millones US$' = DIVIDE ( MAX ( h_ranking_cultivo[total_cultivo_fob] ), 1e6 )
 		formatString: #,0.0
 		displayFolder: 7 Ranking por cultivo
-		lineageTag: a86cef74-78d6-4af4-b3ce-fdd5118aaee8
+		lineageTag: 7b095e64-4d09-4770-bb32-e0d867ce7252
 
+	/// [Formato · Texto] Empresa en el puesto 1 del cultivo y su parte («Camposol · 14 %»). Empresa con puesto 1 y su % del cultivo; pide elegir un cultivo si hay varios.
 	measure 'Líder del cultivo' =
 			VAR lider = CALCULATE ( MAX ( h_ranking_cultivo[empresa] ), h_ranking_cultivo[puesto] = 1 )
 			VAR parte = CALCULATE ( SUM ( h_ranking_cultivo[part_cultivo] ), h_ranking_cultivo[puesto] = 1 )
 			RETURN
 			    IF ( HASONEVALUE ( h_ranking_cultivo[cultivo] ), lider & " · " & FORMAT ( parte, "0%" ), "elige un cultivo" )
 		displayFolder: 7 Ranking por cultivo
-		lineageTag: 6edb22bc-12aa-4ef4-b073-690476701474
+		lineageTag: 385ba865-5295-48bc-b147-8e085c9378f9
 
+	/// [Formato · Texto] ¿Subió, bajó o entró nueva la empresa al top 10? Puesto anterior − puesto actual: ▲ n si subió, ▼ n si bajó, «nuevo» si no estaba.
 	measure 'Cambio de puesto' =
 			VAR ahora = MIN ( h_ranking_cultivo[puesto] )
 			VAR antes = MIN ( h_ranking_cultivo[puesto_anterior] )
@@ -280,40 +323,44 @@ table _Medidas
 			        "="
 			    )
 		displayFolder: 7 Ranking por cultivo
-		lineageTag: 5c8bcf76-b8fe-4001-bf82-734fc00df465
+		lineageTag: 4363e49b-5402-491d-b8cd-deac1428adf4
 
+	/// [Formato · Texto] Años que compara el ranking («2023 vs 2022»). Año del ranking y el anterior.
 	measure 'Año del ranking' =
 			VAR a = MAX ( h_ranking_cultivo[anio] )
 			RETURN
 			    a & " vs " & ( a - 1 )
 		displayFolder: 7 Ranking por cultivo
-		lineageTag: 1176413f-05ef-43c8-9690-53301c4cd11a
+		lineageTag: 96b597ce-5991-40b5-b43a-dd1e05d47bdf
 
+	/// [RI · Suma] ¿Cuánto exportaron de fruta fresca las 5 mayores empresas en 2024 y 2025? Valor publicado por CIEN-ADEX (ya en millones).
 	measure 'Top fruta fresca millones US$' = SUM ( h_top_fruta_fresca[valor_musd] )
 		formatString: #,0.0
 		displayFolder: 7 Ranking por cultivo
-		lineageTag: a32c542a-66b9-447e-ba70-99f12c2321e1
+		lineageTag: cb651c1f-3908-44aa-9997-98e12fc03f79
 
+	/// [Formato · Texto] ¿Qué fruta vende sobre todo cada empresa del top 5 y cuánto pesa en sus ventas? Producto principal y su % publicado por CIEN-ADEX.
 	measure 'Producto principal' =
 			VAR p = MAX ( h_top_fruta_fresca[producto_principal] )
 			VAR s = MAX ( h_top_fruta_fresca[part_producto_principal] )
 			RETURN
 			    IF ( ISBLANK ( p ), "sin detalle en la fuente", p & " · " & FORMAT ( s, "0%" ) & " de sus ventas" )
 		displayFolder: 7 Ranking por cultivo
-		lineageTag: 2eeb16fd-6664-49c3-b4c7-df7516c4fa5a
+		lineageTag: b18994ea-35a5-44ce-a8ea-bfcf2e30bc0b
 
+	/// [KRI · Texto] ¿Cuánta fruta fresca exportó la región Piura y en qué puesto quedó? Valor y puesto de Piura en la tabla regional de CIEN-ADEX (fuente secundaria, D-010).
 	measure 'Piura región fruta fresca' =
 			VAR v = CALCULATE ( SUM ( h_region_fruta[valor_musd] ), h_region_fruta[region] = "Piura" )
 			VAR p = CALCULATE ( MIN ( h_region_fruta[puesto] ), h_region_fruta[region] = "Piura" )
 			RETURN
 			    IF ( ISBLANK ( v ), "sin dato público ese año", FORMAT ( v, "#,0" ) & " M US$ · " & p & ".ª región" )
 		displayFolder: 6 Piura (Paita)
-		lineageTag: b37da631-4012-4345-840e-16004bd12c38
+		lineageTag: 29906bfd-793a-40e9-9640-29bfbb7534ea
 
 	column Medidas
 		dataType: string
 		isHidden
-		lineageTag: 75a362b7-3739-418b-a77d-f6a173de0f83
+		lineageTag: 9076bd35-a6c2-4f4e-9e0b-c74e1a65c558
 		summarizeBy: none
 		isNameInferred
 		sourceColumn: [Medidas]

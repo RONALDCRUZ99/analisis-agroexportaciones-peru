@@ -13,6 +13,7 @@ from __future__ import annotations
 import uuid
 from pathlib import Path
 
+from fichas import FICHAS, descripcion
 from iconos import DE_CULTIVO, glifo
 
 DESTINO = Path(__file__).parent / "AGRO.SemanticModel" / "definition" / "tables" / "_Medidas.tmdl"
@@ -174,8 +175,12 @@ RETURN
 def tmdl() -> str:
     g = lambda: str(uuid.uuid4())  # noqa: E731
     s = f"table _Medidas\n\tlineageTag: {g()}\n\n"
+    faltan = [m[0] for m in MEDIDAS if m[0] not in FICHAS]
+    if faltan:
+        raise SystemExit(f"Medidas sin ficha en fichas.py: {faltan}")
     for nombre, dax, formato, carpeta, imagen in MEDIDAS:
         lineas = dax.strip("\n").split("\n")
+        s += f"\t/// {descripcion(nombre)}\n"  # descripción que Power BI muestra al pasar el mouse
         s += (f"\tmeasure '{nombre}' = {lineas[0]}\n" if len(lineas) == 1
               else f"\tmeasure '{nombre}' =\n" + "".join(f"\t\t\t{x}\n" for x in lineas))
         if formato:
